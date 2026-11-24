@@ -225,7 +225,10 @@ class OptimalControlExpert:
         half_length = 0.5 * cfg.vehicle_length_m
         obstacle_a_physical = 0.5 * (cfg.vehicle_length_m + geo.obstacle_length) + cfg.obstacle_margin_m
         obstacle_a = obstacle_a_physical + cfg.pass_longitudinal_tracking_buffer_m
-        obstacle_b = 0.5 * (cfg.vehicle_width_m + geo.obstacle_width) + cfg.obstacle_margin_m
+        obstacle_b_physical = (
+            0.5 * (cfg.vehicle_width_m + geo.obstacle_width) + cfg.obstacle_margin_m
+        )
+        obstacle_b = obstacle_b_physical
         # The expansion makes the eighth-order superellipse enclose the axis-aligned
         # combined rectangle rather than cutting through its corners.
         expansion = 2.0 ** (1.0 / 8.0)
@@ -270,6 +273,19 @@ class OptimalControlExpert:
                 separation = (obstacle_dx / obstacle_a) ** 8 + (obstacle_dy / obstacle_b) ** 8 - 1.0
                 opti.subject_to(separation >= 0)
                 constraints_for_audit.append(separation)
+                # The old pass-side setting only shaped the initial guess, so
+                # Ipopt could converge to the opposite side.  Select a branch
+                # continuously: close to the obstacle, the vehicle center must
+                # lie on the requested side with the full physical lateral
+                # clearance.  The requirement decays smoothly along x, avoiding
+                # a mixed-integer left/right disjunction.
+                side_gate = ca.exp(-((obstacle_dx / obstacle_a) ** 8))
+                side_margin = (
+                    self.pass_side * obstacle_dy
+                    - obstacle_b_physical * side_gate
+                )
+                opti.subject_to(side_margin >= 0)
+                constraints_for_audit.append(side_margin)
             else:
                 raise ValueError(f"Unknown expert maneuver: {cfg.maneuver}")
 
@@ -473,6 +489,10 @@ class OptimalControlExpert:
             "tracking_buffer_rule": "fixed closed-loop stopping buffer; replanning is suppressed after committing to the stop point",
             "obstacle_zone_speed_limit_mps": cfg.obstacle_zone_speed_limit_mps,
             "pass_side": "right" if self.pass_side == -1 else "left",
+            "pass_side_constraint": (
+                "hard smooth branch constraint: signed obstacle-frame lateral "
+                "separation reaches physical clearance at obstacle center"
+            ),
             "obstacle_local_pose": [geo.obstacle_x, geo.obstacle_y, geo.obstacle_heading],
             "obstacle_dimensions_m": [geo.obstacle_length, geo.obstacle_width],
             "execution_validation": "unchanged nuPlan LQR followed by OCD double-track MF5.2",

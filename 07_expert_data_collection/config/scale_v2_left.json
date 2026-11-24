@@ -1,0 +1,25 @@
+{
+  "contract_version": "expert_dataset_v2",
+  "scenario_tokens": ["81f400b414215325-s0"],
+  "initial_speeds_mps": [12, 8, 10, 14],
+  "ocd_internal_mf52_peak_scales": [1.0, 0.85, 0.7],
+  "obstacle_longitudinal_offsets_m": [0, -8, 8],
+  "obstacle_lateral_offsets_m": [-4, -3, -2, -1, 0],
+  "expert_replan_period_s": 0.1,
+  "lqr_ocd_period_s": 0.1,
+  "retained_sample_interval_s": 0.5,
+  "candidates": [
+    {
+      "maneuver_type": "safe_stop",
+      "optimizer_maneuver": "safe_stop",
+      "pass_side": null,
+      "ipopt_max_iterations": 1200
+    },
+    {
+      "maneuver_type": "pass_left",
+      "optimizer_maneuver": "pass",
+      "pass_side": "left",
+      "ipopt_max_iterations": 700
+    }
+  ]
+}
