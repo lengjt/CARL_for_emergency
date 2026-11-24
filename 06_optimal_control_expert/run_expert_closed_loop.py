@@ -48,6 +48,7 @@ class ExpertTrajectoryPlanner:
         self.solve_log = []
         self.call_log = []
         self.successful_plans = []
+        self.successful_contexts = []
         self.suppressed_replans = 0
 
     def initialize(self, initialization):
@@ -158,7 +159,47 @@ class ExpertTrajectoryPlanner:
             "reference_age_s": age_s,
             "latest_solve_success": self.solve_log[-1]["success"],
         })
+        if replanned and self.solve_log[-1]["success"]:
+            self.successful_contexts.append(self._serialize_context(planner_input))
         return InterpolatedTrajectory(states)
+
+    @staticmethod
+    def _serialize_context(planner_input):
+        def ego_record(state):
+            return {
+                "timestamp_us": state.time_point.time_us,
+                "rear_axle_x_m": state.rear_axle.x,
+                "rear_axle_y_m": state.rear_axle.y,
+                "heading_rad": state.rear_axle.heading,
+                "rear_axle_vx_mps": state.dynamic_car_state.rear_axle_velocity_2d.x,
+                "rear_axle_vy_mps": state.dynamic_car_state.rear_axle_velocity_2d.y,
+                "yaw_rate_radps": state.dynamic_car_state.angular_velocity,
+                "tire_steering_angle_rad": state.tire_steering_angle,
+            }
+
+        observation_history = []
+        for observation in planner_input.history.observations:
+            objects = getattr(getattr(observation, "tracked_objects", None), "tracked_objects", [])
+            observation_history.append([{
+                "token": item.token,
+                "type": item.tracked_object_type.name,
+                "x_m": item.center.x,
+                "y_m": item.center.y,
+                "heading_rad": item.center.heading,
+                "vx_mps": item.velocity.x if hasattr(item, "velocity") else 0.0,
+                "vy_mps": item.velocity.y if hasattr(item, "velocity") else 0.0,
+                "length_m": item.box.length,
+                "width_m": item.box.width,
+            } for item in objects])
+        traffic_lights = [item.serialize() for item in (planner_input.traffic_light_data or [])]
+        return {
+            "iteration": planner_input.iteration.index,
+            "timestamp_us": planner_input.iteration.time_point.time_us,
+            "history_sample_interval_s": planner_input.history.sample_interval,
+            "ego_history": [ego_record(state) for state in planner_input.history.ego_states],
+            "tracked_object_history": observation_history,
+            "traffic_light_data": traffic_lights,
+        }
 
 
 def _local_footprint(geometry, footprint):
@@ -176,6 +217,8 @@ def run(
     maneuver: str = "safe_stop",
     pass_side: int = -1,
     scenario_token: str = "81f400b414215325-s0",
+    stopped_vehicle_override: list[list[float]] | None = None,
+    ipopt_max_iterations: int = 500,
 ):
     result_id = output_name or f"replan_{str(period_s).replace('.', 'p')}s"
     root = output_root or HERE / "results"
@@ -185,11 +228,15 @@ def run(
 
     if pass_side not in (-1, 1):
         raise ValueError("pass_side must be -1 (right) or 1 (left)")
-    scenario, cfg = build_scenario(scenario_token)
+    scenario, cfg = build_scenario(scenario_token, stopped_vehicle_override)
     apply_initial_speed_override(scenario, initial_speed_mps)
     obstacle_poses = stopped_vehicle_poses(scenario)
     geometry = SceneGeometry(scenario, obstacle_poses[0])
-    expert_config = ExpertConfig(capability_scale=peak_scale, maneuver=maneuver)
+    expert_config = ExpertConfig(
+        capability_scale=peak_scale,
+        maneuver=maneuver,
+        ipopt_max_iterations=ipopt_max_iterations,
+    )
     planner = ExpertTrajectoryPlanner(geometry, expert_config, period_s, pass_side=pass_side)
 
     original_controller = build_controller(scenario, cfg)
@@ -206,12 +253,22 @@ def run(
     )
     planner.initialize(simulation.initialize())
 
-    references = []
+    references, detailed_references = [], []
     started = time.perf_counter()
     while simulation.is_simulation_running():
         planner_input = simulation.get_planner_input()
         trajectory = planner.compute_trajectory(planner_input)
         references.append(trajectory_array(trajectory))
+        detailed_references.append(np.asarray([[
+            state.time_point.time_us,
+            state.rear_axle.x,
+            state.rear_axle.y,
+            state.rear_axle.heading,
+            state.dynamic_car_state.speed,
+            state.dynamic_car_state.rear_axle_acceleration_2d.x,
+            state.tire_steering_angle,
+            state.dynamic_car_state.angular_velocity,
+        ] for state in trajectory.get_sampled_trajectory()], dtype=np.float64))
         simulation.propagate(trajectory)
     wall_time_s = time.perf_counter() - started
 
@@ -279,6 +336,14 @@ def run(
     save_csv(out / "planner_call_log.csv", planner.call_log)
     np.savez_compressed(out / "reference_trajectories_global.npz", trajectories=np.stack(references),
                         columns=np.asarray(["timestamp_us", "rear_axle_x_m", "rear_axle_y_m", "heading_rad", "speed_mps"]))
+    np.savez_compressed(
+        out / "reference_trajectories_detailed_global.npz",
+        trajectories=np.stack(detailed_references),
+        columns=np.asarray([
+            "timestamp_us", "rear_axle_x_m", "rear_axle_y_m", "heading_rad", "speed_mps",
+            "acceleration_mps2", "tire_steering_angle_rad", "yaw_rate_radps",
+        ]),
+    )
     np.savez_compressed(out / "expert_optimized_trajectories_local.npz",
                         trajectories=np.stack(planner.successful_plans) if planner.successful_plans else np.empty((0, 91, 7)),
                         columns=np.asarray(["relative_time_s", "rear_axle_x_m", "rear_axle_y_m", "heading_rad",
@@ -286,6 +351,9 @@ def run(
     np.savez_compressed(out / "stopped_vehicle_tracks.npz",
                         **{f"vehicle_{i}": np.asarray(track) for i, track in enumerate(obstacle_tracks)})
     (out / "traffic_tracks.json").write_text(json.dumps(traffic_frames) + "\n")
+    with (out / "successful_planning_contexts.jsonl").open("w") as stream:
+        for context in planner.successful_contexts:
+            stream.write(json.dumps(context, sort_keys=True) + "\n")
 
     solve_times = np.asarray([item["solve_time_s"] for item in planner.solve_log], dtype=float)
     successes = sum(item["success"] for item in planner.solve_log)
@@ -313,6 +381,8 @@ def run(
         "maneuver": maneuver,
         "pass_side": None if maneuver == "safe_stop" else ("right" if pass_side == -1 else "left"),
         "scenario_token": scenario_token,
+        "stopped_vehicle_override": stopped_vehicle_override,
+        "ipopt_max_iterations": ipopt_max_iterations,
         "frames": len(rows),
         "duration_s": rows[-1]["time_s"],
         "first_collision_time_s": min(collision_times) if collision_times else None,

@@ -1,13 +1,14 @@
 {
-  "contract_version": "expert_dataset_v1",
+  "contract_version": "expert_dataset_v2",
   "scenario_token": "81f400b414215325-s0",
   "initial_speed_mps": 12.0,
   "ocd_internal_mf52_peak_scale": 1.0,
   "expert_replan_period_s": 0.1,
   "lqr_ocd_period_s": 0.1,
+  "retained_sample_interval_s": 0.5,
   "candidates": [
-    {"maneuver_type": "safe_stop", "optimizer_maneuver": "safe_stop", "pass_side": null},
-    {"maneuver_type": "pass_left", "optimizer_maneuver": "pass", "pass_side": "left"},
-    {"maneuver_type": "pass_right", "optimizer_maneuver": "pass", "pass_side": "right"}
+    {"maneuver_type": "safe_stop", "optimizer_maneuver": "safe_stop", "pass_side": null, "ipopt_max_iterations": 1200},
+    {"maneuver_type": "pass_left", "optimizer_maneuver": "pass", "pass_side": "left", "ipopt_max_iterations": 500},
+    {"maneuver_type": "pass_right", "optimizer_maneuver": "pass", "pass_side": "right", "ipopt_max_iterations": 500}
   ]
 }

@@ -1,48 +1,68 @@
-# Expert dataset contract v1
+# Expert dataset contract v2
 
-## Identity and grouping
+## Hierarchy
 
-- `condition_id` is a stable hash of scene, initial state, obstacle geometry,
-  execution periods, tracker, and OCD environment parameters.
-- All alternative solutions for exactly the same condition share one
-  `condition_id`.
-- `solution_id` combines the condition with one maneuver family. The pilot
-  families are `safe_stop`, `pass_left`, and `pass_right`.
-- Rejected solutions remain in the manifest for audit but are not listed as
-  accepted training labels.
+```text
+episode_id
+  planning_sample_id
+    solution_id
+```
 
-## Condition
+- `episode_id` identifies one scene, obstacle configuration, initial state,
+  vehicle, OCD environment, and closed-loop execution configuration. Dataset
+  train/validation/test splits must be grouped by this identifier.
+- `planning_sample_id` identifies one complete planner input: timestamped ego
+  history, tracked-object history, traffic lights, map, route, current measured
+  dynamic state, and environment parameters. It is independent of maneuver.
+- `solution_id` identifies one future expert reference for that exact planning
+  input. Thus safe stop and passing can coexist under one planning sample.
+- `rollout_id` is an audit container for one maneuver executed through LQR+OCD;
+  it is not a training-sample identity.
 
-`conditions/<condition_id>/condition.json` stores the real nuPlan scenario
-identifier, initial ego state, obstacle pose and size, vehicle parameters,
-tracker/execution periods, and the OCD MF5.2 internal peak scale. The scale is
-explicitly not described as a calibrated road-friction coefficient.
+## Planner input and dynamics
 
-## Reference labels
+Each retained planning sample stores the full 2 s nuPlan history used to
+reconstruct Flow Planner inputs, including ego states, tracked objects, traffic
+lights, map name, and route roadblocks. The current dynamics condition contains
+longitudinal velocity, lateral velocity, yaw rate, tire steering angle, and the
+OCD MF5.2 internal peak scale. The latter is not called a calibrated friction
+coefficient.
 
-`solutions/<solution_id>/reference_labels.npz` contains only planning instants
-where the optimizer returned a new successful solution. Reused references after
-a failed solve are not duplicated as new labels.
+Coordinates use the rear axle as reference. Global values use the nuPlan map
+frame. Local trajectory values use the query rear-axle frame with `x` forward,
+`y` left, radians, metres, seconds, and SI derivatives.
 
-- `query_state_global`: rear-axle pose and measured dynamic state at the query.
-- `dynamics_condition`: longitudinal/lateral velocity, yaw rate, tire steering
-  angle, and the internal MF5.2 peak scale.
-- `reference_local`: future timestamped rear-axle reference in the query ego
-  frame, with columns `relative_time_s, x_m, y_m, heading_rad, speed_mps`.
-- `reference_global`: the same nuPlan reference in global coordinates for audit.
+## Expert reference solution
 
-The reference is the training target. It is never replaced by the executed
-trajectory.
+`reference_solutions.npz` stores an 8 s future reference at 0.1 s spacing. Each
+point contains:
 
-## Closed-loop validation
+1. relative time;
+2. rear-axle x and y;
+3. heading;
+4. speed;
+5. reference longitudinal acceleration;
+6. reference tire steering angle;
+7. reference yaw rate.
 
-`solutions/<solution_id>/executed_trajectory.npz` separately stores the actual
-LQR + OCD trajectory and safety flags. `solution.json` records solver statistics,
-collision, road departure, obstacle clearance, behavior completion, and the
-admission decision.
+Acceleration, steering, and yaw rate are expert prediction/reference values,
+not measured closed-loop states. Global and query-local copies are retained.
 
-For a side-specific pass, admission also requires the executed vehicle center
-to cross the obstacle longitudinal station on the declared side. A side used
-only as an optimizer initial guess does not determine the stored maneuver type.
+## Validation and admission
 
-The raw reproducibility logs are retained under `raw_runs/<solution_id>/`.
+The actual LQR+OCD trajectory is stored separately in
+`executed_trajectory.npz`. A rollout is admitted only when it is collision-free,
+remains on road, completes its declared stop/pass behavior, and passes actual
+side classification. Optimizer feasibility alone is insufficient.
+
+Only fresh successful solves create solutions. Failed-solve reference reuse is
+not duplicated. Successful replans are retained at 0.5 s spacing, with the first
+and last successful solve always kept. Within the same planning input,
+near-identical references are deduplicated using position, heading, and speed
+RMS thresholds; rejected and duplicate records remain auditable.
+
+## Provenance
+
+Episode and rollout manifests record source scenario, obstacle override, vehicle
+and environment configuration, code revision, solver configuration and timing,
+interface chain, sampling policy, closed-loop metrics, and rejection reasons.
