@@ -72,8 +72,19 @@ def main():
     ax.add_patch(ego_patch)
     status = ax.text(0.015, 0.97, "", transform=ax.transAxes, va="top", fontsize=10,
                      bbox=dict(facecolor="white", alpha=0.9, edgecolor="none"), zorder=9)
-    ax.set(xlabel="Forward from initial rear axle (m)", ylabel="Lateral, left positive (m)",
-           title="12 m/s | obstacle lateral 0 m | expert pass_right → LQR → OCD")
+    grid = episode["grid"]
+    verdict = "admitted" if rollout["admitted_as_training_label"] else "rejected"
+    ax.set(
+        xlabel="Forward from initial rear axle (m)",
+        ylabel="Lateral, left positive (m)",
+        title=(
+            f"{grid['initial_speeds_mps']:g} m/s | peak scale "
+            f"{grid['ocd_internal_mf52_peak_scales']:g} | obstacle "
+            f"(long {grid['obstacle_longitudinal_offsets_m']:+g} m, "
+            f"lat {grid['obstacle_lateral_offsets_m']:+g} m)\n"
+            f"expert {rollout['maneuver_type']} → LQR → OCD | {verdict}"
+        ),
+    )
     ax.grid(alpha=0.18); ax.legend(loc="lower right", frameon=False)
 
     def update(index):
