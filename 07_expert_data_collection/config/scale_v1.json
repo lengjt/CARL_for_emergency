@@ -10,7 +10,12 @@
   "retained_sample_interval_s": 0.5,
   "candidates": [
     {"maneuver_type": "safe_stop", "optimizer_maneuver": "safe_stop", "pass_side": null, "ipopt_max_iterations": 1200},
-    {"maneuver_type": "pass_left", "optimizer_maneuver": "pass", "pass_side": "left", "ipopt_max_iterations": 500},
     {"maneuver_type": "pass_right", "optimizer_maneuver": "pass", "pass_side": "right", "ipopt_max_iterations": 500}
+  ],
+  "deferred_candidates": [
+    {
+      "maneuver_type": "pass_left",
+      "reason": "requires a hard side constraint and a scene with sufficient left-side road space"
+    }
   ]
 }

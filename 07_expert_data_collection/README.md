@@ -10,6 +10,10 @@ the same official LQR and OCD chain. A candidate is admitted only after the OCD
 closed loop is collision-free, remains within the route polygon, and completes
 its declared behavior (stop or pass).
 
+The current `scale_v1` grid collects safe-stop and right-pass solutions. Left
+pass remains in the pilot audit but is deferred for scale collection until a
+hard side constraint and suitable road geometry are available.
+
 Generated output lives under `outputs/` and is intentionally excluded from Git.
 The fixed schema is documented in `DATA_CONTRACT.md`.
 
