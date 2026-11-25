@@ -1,0 +1,53 @@
+{
+  "accepted_samples": 16247,
+  "baseline_validation": {
+    "checks": {
+      "dataset_names": true,
+      "scale_v1:accepted_count": true,
+      "scale_v1:sha256": true,
+      "selection_sha256": true,
+      "three_lane_low_adhesion_v1:accepted_count": true,
+      "three_lane_low_adhesion_v1:sha256": true,
+      "three_lane_scale_v1:accepted_count": true,
+      "three_lane_scale_v1:sha256": true,
+      "total_accepted": true
+    },
+    "datasets": {
+      "scale_v1": {
+        "accepted_solution_count": 1905,
+        "expected_sha256": "05eed51f9dbbbee88a8c5c44834394f5dd5622d1ba468b292d0347dfe0c5e3f0",
+        "manifest_sha256": "05eed51f9dbbbee88a8c5c44834394f5dd5622d1ba468b292d0347dfe0c5e3f0",
+        "path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/scale_v1/dataset"
+      },
+      "three_lane_low_adhesion_v1": {
+        "accepted_solution_count": 7620,
+        "expected_sha256": "9623073c24b42ba82f0fde1f239d9e8281fc076dc4cbfb1014276322ec53de29",
+        "manifest_sha256": "9623073c24b42ba82f0fde1f239d9e8281fc076dc4cbfb1014276322ec53de29",
+        "path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset"
+      },
+      "three_lane_scale_v1": {
+        "accepted_solution_count": 6722,
+        "expected_sha256": "af3fc17c2ff130f7e59cbc8597b3baac018cca9a88e90849570d8c59fcb7097a",
+        "manifest_sha256": "af3fc17c2ff130f7e59cbc8597b3baac018cca9a88e90849570d8c59fcb7097a",
+        "path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/dataset"
+      }
+    },
+    "passed": true
+  },
+  "episodes_with_accepted_samples": 497,
+  "leakage": {
+    "episode_counts": {
+      "test": 79,
+      "train": 370,
+      "validation": 79
+    },
+    "episode_overlap": 0,
+    "planning_sample_counts": {
+      "test": 2348,
+      "train": 11155,
+      "validation": 2323
+    },
+    "planning_sample_overlap": 0
+  },
+  "selected_episodes": 528
+}

@@ -1,0 +1,13 @@
+{
+  "checked_date": "2026-11-25",
+  "gpu_formal_training_available": false,
+  "nvidia_smi": "failed: could not communicate with the NVIDIA driver",
+  "python": "3.9.25 (repository virtual environment)",
+  "pytorch": "2.3.0+cu121",
+  "pytorch_cuda_runtime": "12.1",
+  "torch_cuda_available": false,
+  "torch_cuda_device_count": 0,
+  "formal_sft_nodyn_training_run": false,
+  "closed_loop_comparison_run": false,
+  "reason": "No CUDA device/driver is visible in this execution environment. CPU adapter, model, overfit, checkpoint, and offline-evaluation smoke checks were completed instead."
+}

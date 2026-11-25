@@ -1,0 +1,26 @@
+{
+  "completed": true,
+  "device": "cpu",
+  "scope": "2 train batches, 1 validation batch, batch size 2, one epoch",
+  "pretrained_load": {
+    "source": "flat_state_dict",
+    "tensor_count": 338,
+    "missing_keys": [],
+    "unexpected_keys": []
+  },
+  "train": {
+    "ego_planning_loss": 0.46294743567705154,
+    "consistency_loss": 0.00018835698392649647,
+    "total_loss": 0.46304162591695786,
+    "gradient_norm_before_clip": 12.165160894393921
+  },
+  "validation": {
+    "ego_planning_loss": 0.0048245517536997795,
+    "consistency_loss": 0.000011585305401240475,
+    "total_loss": 0.004830344580113888
+  },
+  "backward_pass": true,
+  "ema_updated": true,
+  "checkpoint_saved": true,
+  "note": "This is a pipeline smoke test, not a model-quality result. Formal training was not started because CUDA is unavailable."
+}

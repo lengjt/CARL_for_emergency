@@ -1,0 +1,102 @@
+{
+  "checkpoint_load": {
+    "missing_keys": [],
+    "path": "01_flow_planner/checkpoints/model.pth",
+    "source": "flat_state_dict",
+    "tensor_count": 338,
+    "unexpected_keys": []
+  },
+  "flow_matching_loss": {
+    "consistency_loss": 6.727317577315262e-05,
+    "ego_planning_loss": 0.015336833006585948,
+    "total_loss": 0.015370469860499725
+  },
+  "grouped": {
+    "initial_lane": {
+      "unknown": {
+        "collision_candidate_rate": 1.0,
+        "count": 2,
+        "diversity_pairwise_ADE_m": 0.9780125617980957,
+        "minADE_m": 18.38847064971924,
+        "minFDE_m": 43.646554946899414,
+        "route_departure_candidate_rate": 0.0
+      }
+    },
+    "initial_speed_mps": {
+      "10.0": {
+        "collision_candidate_rate": 1.0,
+        "count": 2,
+        "diversity_pairwise_ADE_m": 0.9780125617980957,
+        "minADE_m": 18.38847064971924,
+        "minFDE_m": 43.646554946899414,
+        "route_departure_candidate_rate": 0.0
+      }
+    },
+    "maneuver_type": {
+      "safe_stop": {
+        "collision_candidate_rate": 1.0,
+        "count": 2,
+        "diversity_pairwise_ADE_m": 0.9780125617980957,
+        "minADE_m": 18.38847064971924,
+        "minFDE_m": 43.646554946899414,
+        "route_departure_candidate_rate": 0.0
+      }
+    },
+    "peak_scale": {
+      "1.0": {
+        "collision_candidate_rate": 1.0,
+        "count": 2,
+        "diversity_pairwise_ADE_m": 0.9780125617980957,
+        "minADE_m": 18.38847064971924,
+        "minFDE_m": 43.646554946899414,
+        "route_departure_candidate_rate": 0.0
+      }
+    }
+  },
+  "overall": {
+    "collision_candidate_rate": 1.0,
+    "count": 2,
+    "diversity_pairwise_ADE_m": 0.9780125617980957,
+    "minADE_m": 18.38847064971924,
+    "minFDE_m": 43.646554946899414,
+    "route_departure_candidate_rate": 0.0
+  },
+  "rows": [
+    {
+      "any_geometric_collision_screen": true,
+      "any_route_centerline_departure_screen": false,
+      "collision_candidate_rate": 1.0,
+      "diversity_pairwise_ADE_m": 1.1990035772323608,
+      "episode_id": "episode_deb3b60b19ce12d6",
+      "initial_lane": "unknown",
+      "initial_speed_mps": 10.0,
+      "maneuver_types": [
+        "safe_stop"
+      ],
+      "minADE_m": 16.282236099243164,
+      "minFDE_m": 40.5033073425293,
+      "peak_scale": 1.0,
+      "planning_sample_id": "planning_28dca2eb4c70921e",
+      "route_departure_candidate_rate": 0.0
+    },
+    {
+      "any_geometric_collision_screen": true,
+      "any_route_centerline_departure_screen": false,
+      "collision_candidate_rate": 1.0,
+      "diversity_pairwise_ADE_m": 0.7570215463638306,
+      "episode_id": "episode_deb3b60b19ce12d6",
+      "initial_lane": "unknown",
+      "initial_speed_mps": 10.0,
+      "maneuver_types": [
+        "safe_stop"
+      ],
+      "minADE_m": 20.494705200195312,
+      "minFDE_m": 46.78980255126953,
+      "peak_scale": 1.0,
+      "planning_sample_id": "planning_b091526b1da3dd84",
+      "route_departure_candidate_rate": 0.0
+    }
+  ],
+  "screening_note": "Collision and route checks are conservative geometric initial screens, not closed-loop metrics.",
+  "split": "validation"
+}
