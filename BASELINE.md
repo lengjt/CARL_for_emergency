@@ -37,10 +37,15 @@ were present. The nuPlan and interPlan checkouts were clean.
 The detailed implementation and reproduction commands are documented in
 `06_optimal_control_expert/README.md`.
 
-## Scope of the next branch
+## Expert-data collection baseline
 
-The development branch created from this baseline is limited to scalable
-expert-data collection: scenario parameterization, multiple expert maneuver
-families, closed-loop validation, data contracts, resumable execution, and
-dataset auditing. Dynamics-condition injection and supervised fine-tuning are
-out of scope until the expert dataset is validated.
+The `expert-data-collection` branch now contains the scalable collector,
+three-lane scene parameterization, multiple expert maneuver families,
+closed-loop validation, fixed data contract, resumable execution, and dataset
+auditing. The frozen lightweight dataset record is
+`07_expert_data_collection/DATASET_BASELINE.json`; generated raw data remains
+outside Git.
+
+Supervised fine-tuning and dynamics-condition injection are intentionally left
+for a new branch created from the expert-data collection commit containing this
+record.

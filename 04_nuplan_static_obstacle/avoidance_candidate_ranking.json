@@ -1,0 +1,2874 @@
+[
+  {
+    "token": "002a6fe2270f5a00",
+    "type": "traversing_intersection",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01894_02311",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01894_02311.db",
+    "duration_s": 14.999647,
+    "initial_speed_mps": 11.419044019849162,
+    "target_distance_m": 49.89202080413488,
+    "heading_range_first_60m_deg": 0.3429944732668783,
+    "ego_lane_id": "67633",
+    "roadblock_id": "65689",
+    "same_direction_lane_ids": [
+      "67633",
+      "67738",
+      "67817"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 11.453597632887963,
+    "obstacle_pose": {
+      "center_x_m": 664481.2893526321,
+      "center_y_m": 3996622.962710723,
+      "heading_rad": 1.5954085493653287
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 1,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 0,
+    "moving_within_5m": 1,
+    "moving_within_10m": 1,
+    "nearest_moving_clearance_m": 0.38068959418918036,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "002a6fe2270f5a00",
+    "type": "traversing_intersection",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01894_02311",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01894_02311.db",
+    "duration_s": 14.999647,
+    "initial_speed_mps": 11.419044019849162,
+    "target_distance_m": 55.109201741129425,
+    "heading_range_first_60m_deg": 0.3429944732668783,
+    "ego_lane_id": "67633",
+    "roadblock_id": "65689",
+    "same_direction_lane_ids": [
+      "67633",
+      "67738",
+      "67817"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 11.451714456538165,
+    "obstacle_pose": {
+      "center_x_m": 664481.1609611473,
+      "center_y_m": 3996628.1782312975,
+      "heading_rad": 1.5954085495980888
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 1,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 0,
+    "moving_within_5m": 1,
+    "moving_within_10m": 1,
+    "nearest_moving_clearance_m": 0.9035266939869687,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "002a6fe2270f5a00",
+    "type": "traversing_intersection",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01894_02311",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01894_02311.db",
+    "duration_s": 14.999647,
+    "initial_speed_mps": 11.419044019849162,
+    "target_distance_m": 59.94043139147781,
+    "heading_range_first_60m_deg": 0.3429944732668783,
+    "ego_lane_id": "67633",
+    "roadblock_id": "65689",
+    "same_direction_lane_ids": [
+      "67633",
+      "67738",
+      "67817"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 11.449890500699567,
+    "obstacle_pose": {
+      "center_x_m": 664481.0491095927,
+      "center_y_m": 3996633.007945478,
+      "heading_rad": 1.59140700253529
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 1,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 0,
+    "moving_within_5m": 1,
+    "moving_within_10m": 1,
+    "nearest_moving_clearance_m": 1.1528219471496246,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "00582006ff305c02",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 14.900694,
+    "initial_speed_mps": 10.027843806383572,
+    "target_distance_m": 59.81914932035737,
+    "heading_range_first_60m_deg": 0.7521223434109243,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 9.91498711772322,
+    "obstacle_pose": {
+      "center_x_m": 664810.4803658356,
+      "center_y_m": 3999576.131862244,
+      "heading_rad": -2.053910834836008
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 0,
+    "moving_within_5m": 2,
+    "moving_within_10m": 2,
+    "nearest_moving_clearance_m": 0.08801574740046543,
+    "nearest_initial_static_clearance_m": 51.30572168829835
+  },
+  {
+    "token": "00500940cd425b27",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 14.999285,
+    "initial_speed_mps": 8.633802723303905,
+    "target_distance_m": 55.256604937878826,
+    "heading_range_first_60m_deg": 1.3855325140127062,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.034857604210726,
+    "obstacle_pose": {
+      "center_x_m": 664820.4335269375,
+      "center_y_m": 3999595.4892312274,
+      "heading_rad": -2.0431476251058394
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 0,
+    "moving_within_5m": 2,
+    "moving_within_10m": 2,
+    "nearest_moving_clearance_m": 1.2978531478594086,
+    "nearest_initial_static_clearance_m": 57.31259072516028
+  },
+  {
+    "token": "00500940cd425b27",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 14.999285,
+    "initial_speed_mps": 8.633802723303905,
+    "target_distance_m": 59.539406182106006,
+    "heading_range_first_60m_deg": 1.3855325140127062,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.010856135795171,
+    "obstacle_pose": {
+      "center_x_m": 664818.4850146847,
+      "center_y_m": 3999591.6755541945,
+      "heading_rad": -2.0431476219776754
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 0,
+    "moving_within_5m": 2,
+    "moving_within_10m": 2,
+    "nearest_moving_clearance_m": 1.3121976637253427,
+    "nearest_initial_static_clearance_m": 61.588925044994674
+  },
+  {
+    "token": "00619aeddc575d59",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 19.999901,
+    "initial_speed_mps": 8.42472949546931,
+    "target_distance_m": 55.496399518522026,
+    "heading_range_first_60m_deg": 1.8297064379592969,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.049682434835532,
+    "obstacle_pose": {
+      "center_x_m": 664821.6370518138,
+      "center_y_m": 3999597.8448002883,
+      "heading_rad": -2.0431476255114487
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 0,
+    "moving_within_5m": 2,
+    "moving_within_10m": 2,
+    "nearest_moving_clearance_m": 1.267958204643121,
+    "nearest_initial_static_clearance_m": 54.67979122327873
+  },
+  {
+    "token": "00619aeddc575d59",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 19.999901,
+    "initial_speed_mps": 8.42472949546931,
+    "target_distance_m": 59.74099614459557,
+    "heading_range_first_60m_deg": 1.8297064379592969,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.02589566461292,
+    "obstacle_pose": {
+      "center_x_m": 664819.7059694058,
+      "center_y_m": 3999594.065237383,
+      "heading_rad": -2.043147624474769
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 0,
+    "moving_within_5m": 2,
+    "moving_within_10m": 2,
+    "nearest_moving_clearance_m": 1.3278304813517428,
+    "nearest_initial_static_clearance_m": 58.91708197187051
+  },
+  {
+    "token": "00582006ff305c02",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 14.900694,
+    "initial_speed_mps": 10.027843806383572,
+    "target_distance_m": 55.38713126036968,
+    "heading_range_first_60m_deg": 0.7521223434109243,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 9.938715477966289,
+    "obstacle_pose": {
+      "center_x_m": 664812.5301409296,
+      "center_y_m": 3999580.062177734,
+      "heading_rad": -2.049553202146431
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 1,
+    "moving_barrier_overlaps": 0,
+    "moving_within_5m": 2,
+    "moving_within_10m": 2,
+    "nearest_moving_clearance_m": 0.36548580865224606,
+    "nearest_initial_static_clearance_m": 46.89574567802722
+  },
+  {
+    "token": "00500940cd425b27",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 14.999285,
+    "initial_speed_mps": 8.633802723303905,
+    "target_distance_m": 49.97284924049364,
+    "heading_range_first_60m_deg": 1.3855325140127062,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.064468119265326,
+    "obstacle_pose": {
+      "center_x_m": 664822.8373986676,
+      "center_y_m": 3999600.194149243,
+      "heading_rad": -2.0431476253131753
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 0,
+    "moving_within_5m": 2,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 1.2397974233484677,
+    "nearest_initial_static_clearance_m": 52.03831872291947
+  },
+  {
+    "token": "00619aeddc575d59",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 19.999901,
+    "initial_speed_mps": 8.42472949546931,
+    "target_distance_m": 50.23928447200017,
+    "heading_range_first_60m_deg": 1.8297064379592969,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.079144115945905,
+    "obstacle_pose": {
+      "center_x_m": 664824.0288407567,
+      "center_y_m": 3999602.526069574,
+      "heading_rad": -2.043147624474769
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 0,
+    "moving_within_5m": 2,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 1.1924569435199552,
+    "nearest_initial_static_clearance_m": 49.433261864688646
+  },
+  {
+    "token": "00582006ff305c02",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 14.900694,
+    "initial_speed_mps": 10.027843806383572,
+    "target_distance_m": 49.927543733531245,
+    "heading_range_first_60m_deg": 0.7521223434109243,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 9.968287389554872,
+    "obstacle_pose": {
+      "center_x_m": 664815.0310503913,
+      "center_y_m": 3999584.915916201,
+      "heading_rad": -2.0440930353880247
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 1,
+    "moving_barrier_overlaps": 0,
+    "moving_within_5m": 2,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 0.7540644863709747,
+    "nearest_initial_static_clearance_m": 41.466143006375454
+  },
+  {
+    "token": "00500940cd425b27",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 14.999285,
+    "initial_speed_mps": 8.633802723303905,
+    "target_distance_m": 44.745614260681975,
+    "heading_range_first_60m_deg": 1.3855325140127062,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.093762717194167,
+    "obstacle_pose": {
+      "center_x_m": 664825.2156232815,
+      "center_y_m": 3999604.848870086,
+      "heading_rad": -2.043147624060097
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 0,
+    "moving_within_5m": 3,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 1.165965948374858,
+    "nearest_initial_static_clearance_m": 46.82235511024511
+  },
+  {
+    "token": "00619aeddc575d59",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 19.999901,
+    "initial_speed_mps": 8.42472949546931,
+    "target_distance_m": 45.02512441079061,
+    "heading_range_first_60m_deg": 1.8297064379592969,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.110916416475623,
+    "obstacle_pose": {
+      "center_x_m": 664826.401141027,
+      "center_y_m": 3999607.169195138,
+      "heading_rad": -2.0431476269809252
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 0,
+    "moving_within_5m": 3,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 1.1428172996244181,
+    "nearest_initial_static_clearance_m": 44.231913377088915
+  },
+  {
+    "token": "00582006ff305c02",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 14.900694,
+    "initial_speed_mps": 10.027843806383572,
+    "target_distance_m": 44.48768104948693,
+    "heading_range_first_60m_deg": 0.7521223434109243,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 9.998799473455911,
+    "obstacle_pose": {
+      "center_x_m": 664817.5062181527,
+      "center_y_m": 3999589.7598290793,
+      "heading_rad": -2.0431476253131753
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 1,
+    "moving_barrier_overlaps": 0,
+    "moving_within_5m": 3,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 0.2766452896614911,
+    "nearest_initial_static_clearance_m": 36.058315138261314
+  },
+  {
+    "token": "004e5805b997598c",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01894_02311",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01894_02311.db",
+    "duration_s": 14.899459,
+    "initial_speed_mps": 12.655784586883886,
+    "target_distance_m": 24.4610217138787,
+    "heading_range_first_60m_deg": 0.30517722695600474,
+    "ego_lane_id": "67633",
+    "roadblock_id": "65689",
+    "same_direction_lane_ids": [
+      "67633",
+      "67738",
+      "67817"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 11.487991441250923,
+    "obstacle_pose": {
+      "center_x_m": 664483.5786363264,
+      "center_y_m": 3996528.791709575,
+      "heading_rad": 1.5880519740757788
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 1,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 1,
+    "moving_within_10m": 1,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "004e5805b997598c",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01894_02311",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01894_02311.db",
+    "duration_s": 14.899459,
+    "initial_speed_mps": 12.655784586883886,
+    "target_distance_m": 30.47690670707673,
+    "heading_range_first_60m_deg": 0.30517722695600474,
+    "ego_lane_id": "67633",
+    "roadblock_id": "65689",
+    "same_direction_lane_ids": [
+      "67633",
+      "67738",
+      "67817"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 11.485453149858506,
+    "obstacle_pose": {
+      "center_x_m": 664483.4582296959,
+      "center_y_m": 3996534.8069882137,
+      "heading_rad": 1.5940684721822864
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 1,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 1,
+    "moving_within_10m": 1,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "004e5805b997598c",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01894_02311",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01894_02311.db",
+    "duration_s": 14.899459,
+    "initial_speed_mps": 12.655784586883886,
+    "target_distance_m": 35.23780379750144,
+    "heading_range_first_60m_deg": 0.30517722695600474,
+    "ego_lane_id": "67633",
+    "roadblock_id": "65689",
+    "same_direction_lane_ids": [
+      "67633",
+      "67738",
+      "67817"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 11.483709676945661,
+    "obstacle_pose": {
+      "center_x_m": 664483.3423361196,
+      "center_y_m": 3996539.5663890378,
+      "heading_rad": 1.5954085512274097
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 1,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 1,
+    "moving_within_10m": 1,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "004e5805b997598c",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01894_02311",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01894_02311.db",
+    "duration_s": 14.899459,
+    "initial_speed_mps": 12.655784586883886,
+    "target_distance_m": 39.9637651535376,
+    "heading_range_first_60m_deg": 0.30517722695600474,
+    "ego_lane_id": "67633",
+    "roadblock_id": "65689",
+    "same_direction_lane_ids": [
+      "67633",
+      "67738",
+      "67817"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 11.482003884667087,
+    "obstacle_pose": {
+      "center_x_m": 664483.2260383589,
+      "center_y_m": 3996544.2906381846,
+      "heading_rad": 1.5954085502963693
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 1,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 1,
+    "moving_within_10m": 1,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "004e5805b997598c",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01894_02311",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01894_02311.db",
+    "duration_s": 14.899459,
+    "initial_speed_mps": 12.655784586883886,
+    "target_distance_m": 44.67250965292358,
+    "heading_range_first_60m_deg": 0.30517722695600474,
+    "ego_lane_id": "67633",
+    "roadblock_id": "65689",
+    "same_direction_lane_ids": [
+      "67633",
+      "67738",
+      "67817"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 11.480304288217374,
+    "obstacle_pose": {
+      "center_x_m": 664483.110163015,
+      "center_y_m": 3996548.997727851,
+      "heading_rad": 1.5954085495980888
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 1,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 1,
+    "moving_within_10m": 1,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "004e5805b997598c",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01894_02311",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01894_02311.db",
+    "duration_s": 14.899459,
+    "initial_speed_mps": 12.655784586883886,
+    "target_distance_m": 50.51344091327785,
+    "heading_range_first_60m_deg": 0.30517722695600474,
+    "ego_lane_id": "67633",
+    "roadblock_id": "65689",
+    "same_direction_lane_ids": [
+      "67633",
+      "67738",
+      "67817"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 11.478195941425714,
+    "obstacle_pose": {
+      "center_x_m": 664482.9664198279,
+      "center_y_m": 3996554.836865474,
+      "heading_rad": 1.59540855169293
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 1,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 1,
+    "moving_within_10m": 1,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "004e5805b997598c",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01894_02311",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01894_02311.db",
+    "duration_s": 14.899459,
+    "initial_speed_mps": 12.655784586883886,
+    "target_distance_m": 55.13071716823626,
+    "heading_range_first_60m_deg": 0.30517722695600474,
+    "ego_lane_id": "67633",
+    "roadblock_id": "65689",
+    "same_direction_lane_ids": [
+      "67633",
+      "67738",
+      "67817"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 11.47652927927354,
+    "obstacle_pose": {
+      "center_x_m": 664482.8527898837,
+      "center_y_m": 3996559.4527425184,
+      "heading_rad": 1.5954085500865287
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 1,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 1,
+    "moving_within_10m": 1,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "004e5805b997598c",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01894_02311",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01894_02311.db",
+    "duration_s": 14.899459,
+    "initial_speed_mps": 12.655784586883886,
+    "target_distance_m": 59.70530991316506,
+    "heading_range_first_60m_deg": 0.30517722695600474,
+    "ego_lane_id": "67633",
+    "roadblock_id": "65689",
+    "same_direction_lane_ids": [
+      "67633",
+      "67738",
+      "67817"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 11.474878025885905,
+    "obstacle_pose": {
+      "center_x_m": 664482.7402104891,
+      "center_y_m": 3996564.0259441924,
+      "heading_rad": 1.5954085530894908
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 1,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 1,
+    "moving_within_10m": 1,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "002a6fe2270f5a00",
+    "type": "traversing_intersection",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01894_02311",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01894_02311.db",
+    "duration_s": 14.999647,
+    "initial_speed_mps": 11.419044019849162,
+    "target_distance_m": 25.277818518176037,
+    "heading_range_first_60m_deg": 0.3429944732668783,
+    "ego_lane_id": "67633",
+    "roadblock_id": "65689",
+    "same_direction_lane_ids": [
+      "67633",
+      "67738",
+      "67817"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 11.462482361878456,
+    "obstacle_pose": {
+      "center_x_m": 664481.8950970334,
+      "center_y_m": 3996598.356153888,
+      "heading_rad": 1.595408550784809
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 1,
+    "initial_moving_tracks": 1,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 1,
+    "moving_within_10m": 1,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "002a6fe2270f5a00",
+    "type": "traversing_intersection",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01894_02311",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01894_02311.db",
+    "duration_s": 14.999647,
+    "initial_speed_mps": 11.419044019849162,
+    "target_distance_m": 29.490610416207833,
+    "heading_range_first_60m_deg": 0.3429944732668783,
+    "ego_lane_id": "67633",
+    "roadblock_id": "65689",
+    "same_direction_lane_ids": [
+      "67633",
+      "67738",
+      "67817"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 11.460961729013505,
+    "obstacle_pose": {
+      "center_x_m": 664481.7914230862,
+      "center_y_m": 3996602.5675982917,
+      "heading_rad": 1.595408550063609
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 1,
+    "initial_moving_tracks": 1,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 1,
+    "moving_within_10m": 1,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "002a6fe2270f5a00",
+    "type": "traversing_intersection",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01894_02311",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01894_02311.db",
+    "duration_s": 14.999647,
+    "initial_speed_mps": 11.419044019849162,
+    "target_distance_m": 34.62000096413808,
+    "heading_range_first_60m_deg": 0.3429944732668783,
+    "ego_lane_id": "67633",
+    "roadblock_id": "65689",
+    "same_direction_lane_ids": [
+      "67633",
+      "67738",
+      "67817"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 11.459110227215053,
+    "obstacle_pose": {
+      "center_x_m": 664481.66519113,
+      "center_y_m": 3996607.6953944564,
+      "heading_rad": 1.595408549830849
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 1,
+    "initial_moving_tracks": 1,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 1,
+    "moving_within_10m": 1,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "002a6fe2270f5a00",
+    "type": "traversing_intersection",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01894_02311",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01894_02311.db",
+    "duration_s": 14.999647,
+    "initial_speed_mps": 11.419044019849162,
+    "target_distance_m": 39.5742378573321,
+    "heading_range_first_60m_deg": 0.3429944732668783,
+    "ego_lane_id": "67633",
+    "roadblock_id": "65689",
+    "same_direction_lane_ids": [
+      "67633",
+      "67738",
+      "67817"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 11.45732194260236,
+    "obstacle_pose": {
+      "center_x_m": 664481.5432691858,
+      "center_y_m": 3996612.648109245,
+      "heading_rad": 1.5954085517158496
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 1,
+    "initial_moving_tracks": 1,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 1,
+    "moving_within_10m": 1,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "002a6fe2270f5a00",
+    "type": "traversing_intersection",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01894_02311",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01894_02311.db",
+    "duration_s": 14.999647,
+    "initial_speed_mps": 11.419044019849162,
+    "target_distance_m": 45.29914071363201,
+    "heading_range_first_60m_deg": 0.3429944732668783,
+    "ego_lane_id": "67633",
+    "roadblock_id": "65689",
+    "same_direction_lane_ids": [
+      "67633",
+      "67738",
+      "67817"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 11.455255471620388,
+    "obstacle_pose": {
+      "center_x_m": 664481.4023810173,
+      "center_y_m": 3996618.3712702156,
+      "heading_rad": 1.5954085503192887
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 1,
+    "initial_moving_tracks": 1,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 1,
+    "moving_within_10m": 1,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "00500940cd425b27",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 14.999285,
+    "initial_speed_mps": 8.633802723303905,
+    "target_distance_m": 25.20052194281576,
+    "heading_range_first_60m_deg": 1.3855325140127062,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.283554214195027,
+    "obstacle_pose": {
+      "center_x_m": 664834.1073515598,
+      "center_y_m": 3999622.251983604,
+      "heading_rad": -2.0431476232307535
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 3,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": 27.358481927025263
+  },
+  {
+    "token": "00500940cd425b27",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 14.999285,
+    "initial_speed_mps": 8.633802723303905,
+    "target_distance_m": 30.290372799850477,
+    "heading_range_first_60m_deg": 1.3855325140127062,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.220628792767139,
+    "obstacle_pose": {
+      "center_x_m": 664831.792080301,
+      "center_y_m": 3999617.720476649,
+      "heading_rad": -2.0431476219776754
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 3,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": 32.41740572777476
+  },
+  {
+    "token": "00500940cd425b27",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 14.999285,
+    "initial_speed_mps": 8.633802723303905,
+    "target_distance_m": 35.423276002529896,
+    "heading_range_first_60m_deg": 1.3855325140127062,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.196917849478654,
+    "obstacle_pose": {
+      "center_x_m": 664829.4569821118,
+      "center_y_m": 3999613.1501639266,
+      "heading_rad": -2.043147625727847
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 3,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": 37.52781257364098
+  },
+  {
+    "token": "00500940cd425b27",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 14.999285,
+    "initial_speed_mps": 8.633802723303905,
+    "target_distance_m": 39.55097474267105,
+    "heading_range_first_60m_deg": 1.3855325140127062,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.133019351456738,
+    "obstacle_pose": {
+      "center_x_m": 664827.5790314238,
+      "center_y_m": 3999609.4745917553,
+      "heading_rad": -2.043147625935183
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 3,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": 41.64164945473394
+  },
+  {
+    "token": "00619aeddc575d59",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 19.999901,
+    "initial_speed_mps": 8.42472949546931,
+    "target_distance_m": 24.54556133218472,
+    "heading_range_first_60m_deg": 1.8297064379592969,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.298067561898321,
+    "obstacle_pose": {
+      "center_x_m": 664835.7176265407,
+      "center_y_m": 3999625.4036541674,
+      "heading_rad": -2.043147624267433
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 3,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": 23.85895310526028
+  },
+  {
+    "token": "00619aeddc575d59",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 19.999901,
+    "initial_speed_mps": 8.42472949546931,
+    "target_distance_m": 29.600543266594936,
+    "heading_range_first_60m_deg": 1.8297064379592969,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.270443218718377,
+    "obstacle_pose": {
+      "center_x_m": 664833.4182978831,
+      "center_y_m": 3999620.9033504697,
+      "heading_rad": -2.0431476253131753
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 3,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": 28.873414340422826
+  },
+  {
+    "token": "00619aeddc575d59",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 19.999901,
+    "initial_speed_mps": 8.42472949546931,
+    "target_distance_m": 34.710742374752776,
+    "heading_range_first_60m_deg": 1.8297064379592969,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.217152820066392,
+    "obstacle_pose": {
+      "center_x_m": 664831.0937255801,
+      "center_y_m": 3999616.353639279,
+      "heading_rad": -2.0431476253131753
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 3,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": 33.95475005141647
+  },
+  {
+    "token": "00619aeddc575d59",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 19.999901,
+    "initial_speed_mps": 8.42472949546931,
+    "target_distance_m": 39.860994123979225,
+    "heading_range_first_60m_deg": 1.8297064379592969,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.171770918408617,
+    "obstacle_pose": {
+      "center_x_m": 664828.7506431431,
+      "center_y_m": 3999611.7676995876,
+      "heading_rad": -2.043147626142519
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 0,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 3,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": 39.08388959982532
+  },
+  {
+    "token": "00582006ff305c02",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 14.900694,
+    "initial_speed_mps": 10.027843806383572,
+    "target_distance_m": 25.46772604293552,
+    "heading_range_first_60m_deg": 0.7521223434109243,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.106384216393455,
+    "obstacle_pose": {
+      "center_x_m": 664826.1596149537,
+      "center_y_m": 3999606.6964742537,
+      "heading_rad": -2.043147626349855
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 1,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 3,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": 17.30065899943027
+  },
+  {
+    "token": "00582006ff305c02",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 14.900694,
+    "initial_speed_mps": 10.027843806383572,
+    "target_distance_m": 29.6241555751412,
+    "heading_range_first_60m_deg": 0.7521223434109243,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.082096817554392,
+    "obstacle_pose": {
+      "center_x_m": 664824.2685500691,
+      "center_y_m": 3999602.995234648,
+      "heading_rad": -2.043147627188261
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 1,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 3,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": 21.360386866227792
+  },
+  {
+    "token": "00582006ff305c02",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 14.900694,
+    "initial_speed_mps": 10.027843806383572,
+    "target_distance_m": 34.878355187261064,
+    "heading_range_first_60m_deg": 0.7521223434109243,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.052651331487917,
+    "obstacle_pose": {
+      "center_x_m": 664821.8780758786,
+      "center_y_m": 3999598.3165386305,
+      "heading_rad": -2.043147625520511
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 1,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 3,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": 26.535093150487786
+  },
+  {
+    "token": "00582006ff305c02",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.07.16.00.51.05_veh-17_01352_01901",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.07.16.00.51.05_veh-17_01352_01901.db",
+    "duration_s": 14.900694,
+    "initial_speed_mps": 10.027843806383572,
+    "target_distance_m": 40.18708231121517,
+    "heading_range_first_60m_deg": 0.7521223434109243,
+    "ego_lane_id": "67519",
+    "roadblock_id": "47219",
+    "same_direction_lane_ids": [
+      "67519",
+      "67490",
+      "67547"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.022901081031273,
+    "obstacle_pose": {
+      "center_x_m": 664819.4628600016,
+      "center_y_m": 3999593.5894175614,
+      "heading_rad": -2.043147625935183
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 3,
+    "initial_moving_tracks": 1,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 3,
+    "moving_within_10m": 3,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": 31.789788456248093
+  },
+  {
+    "token": "007687a9bf385bef",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_01133_01535",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_01133_01535.db",
+    "duration_s": 14.901329,
+    "initial_speed_mps": 13.077139058674382,
+    "target_distance_m": 24.652012897182438,
+    "heading_range_first_60m_deg": 0.627634318390337,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.229034608901108,
+    "obstacle_pose": {
+      "center_x_m": 664431.9731111142,
+      "center_y_m": 3998093.2756684255,
+      "heading_rad": -1.5886625299416202
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 5,
+    "initial_moving_tracks": 2,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 4,
+    "moving_within_10m": 5,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "007687a9bf385bef",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_01133_01535",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_01133_01535.db",
+    "duration_s": 14.901329,
+    "initial_speed_mps": 13.077139058674382,
+    "target_distance_m": 29.71754487669121,
+    "heading_range_first_60m_deg": 0.627634318390337,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.209803590991344,
+    "obstacle_pose": {
+      "center_x_m": 664431.882620664,
+      "center_y_m": 3998088.2113117184,
+      "heading_rad": -1.588662528794291
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 5,
+    "initial_moving_tracks": 2,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 5,
+    "moving_within_10m": 5,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "007687a9bf385bef",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_01133_01535",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_01133_01535.db",
+    "duration_s": 14.901329,
+    "initial_speed_mps": 13.077139058674382,
+    "target_distance_m": 34.71534462990622,
+    "heading_range_first_60m_deg": 0.627634318390337,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.202324494348185,
+    "obstacle_pose": {
+      "center_x_m": 664431.7933431295,
+      "center_y_m": 3998083.2148365844,
+      "heading_rad": -1.5886625264497178
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 5,
+    "initial_moving_tracks": 2,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 5,
+    "moving_within_10m": 5,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "007687a9bf385bef",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_01133_01535",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_01133_01535.db",
+    "duration_s": 14.901329,
+    "initial_speed_mps": 13.077139058674382,
+    "target_distance_m": 44.63163629940068,
+    "heading_range_first_60m_deg": 0.627634318390337,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.201634692024665,
+    "obstacle_pose": {
+      "center_x_m": 664431.6161923064,
+      "center_y_m": 3998073.3004758116,
+      "heading_rad": -1.5886625301744137
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 5,
+    "initial_moving_tracks": 2,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 5,
+    "moving_within_10m": 5,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "007687a9bf385bef",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_01133_01535",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_01133_01535.db",
+    "duration_s": 14.901329,
+    "initial_speed_mps": 13.077139058674382,
+    "target_distance_m": 39.67529550560263,
+    "heading_range_first_60m_deg": 0.627634318390337,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.1983527106442,
+    "obstacle_pose": {
+      "center_x_m": 664431.7047367893,
+      "center_y_m": 3998078.255925221,
+      "heading_rad": -1.5886625294760333
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 5,
+    "initial_moving_tracks": 2,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 5,
+    "moving_within_10m": 5,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "007687a9bf385bef",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_01133_01535",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_01133_01535.db",
+    "duration_s": 14.901329,
+    "initial_speed_mps": 13.077139058674382,
+    "target_distance_m": 49.599735627630224,
+    "heading_range_first_60m_deg": 0.627634318390337,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.17891674428701,
+    "obstacle_pose": {
+      "center_x_m": 664431.5274364759,
+      "center_y_m": 3998068.333198197,
+      "heading_rad": -1.5886625304072073
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 5,
+    "initial_moving_tracks": 2,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 5,
+    "moving_within_10m": 5,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "007687a9bf385bef",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_01133_01535",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_01133_01535.db",
+    "duration_s": 14.901329,
+    "initial_speed_mps": 13.077139058674382,
+    "target_distance_m": 54.602055871073645,
+    "heading_range_first_60m_deg": 0.627634318390337,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.162281815591697,
+    "obstacle_pose": {
+      "center_x_m": 664431.4380706585,
+      "center_y_m": 3998063.3317822753,
+      "heading_rad": -1.5886625283287041
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 5,
+    "initial_moving_tracks": 2,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 5,
+    "moving_within_10m": 5,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "007687a9bf385bef",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_01133_01535",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_01133_01535.db",
+    "duration_s": 14.901329,
+    "initial_speed_mps": 13.077139058674382,
+    "target_distance_m": 59.57328783375363,
+    "heading_range_first_60m_deg": 0.627634318390337,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.143247228622103,
+    "obstacle_pose": {
+      "center_x_m": 664431.349260656,
+      "center_y_m": 3998058.361472839,
+      "heading_rad": -1.5886625308894324
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 5,
+    "initial_moving_tracks": 2,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 5,
+    "moving_within_10m": 5,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "004a5f987d995331",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_02035_02387",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_02035_02387.db",
+    "duration_s": 14.900251,
+    "initial_speed_mps": 11.647711071132003,
+    "target_distance_m": 24.80683614400207,
+    "heading_range_first_60m_deg": 0.35355631216314043,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.26108596932405,
+    "obstacle_pose": {
+      "center_x_m": 664432.0600944768,
+      "center_y_m": 3998098.143748744,
+      "heading_rad": -1.5886625278464788
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 9,
+    "initial_moving_tracks": 5,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 7,
+    "moving_within_10m": 7,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "00217352023b57e1",
+    "type": "near_high_speed_vehicle",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.22.28.35_veh-35_00620_01164",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.22.28.35_veh-35_00620_01164.db",
+    "duration_s": 14.899825,
+    "initial_speed_mps": 10.0519029969639,
+    "target_distance_m": 40.47131866685232,
+    "heading_range_first_60m_deg": 0.3052466745915128,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.14740022489524,
+    "obstacle_pose": {
+      "center_x_m": 664431.0404893894,
+      "center_y_m": 3998040.126144763,
+      "heading_rad": -1.5874327151577328
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 12,
+    "initial_moving_tracks": 8,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 8,
+    "moving_within_10m": 9,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "00217352023b57e1",
+    "type": "near_high_speed_vehicle",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.22.28.35_veh-35_00620_01164",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.22.28.35_veh-35_00620_01164.db",
+    "duration_s": 14.899825,
+    "initial_speed_mps": 10.0519029969639,
+    "target_distance_m": 29.814619937664386,
+    "heading_range_first_60m_deg": 0.3052466745915128,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.168934558373078,
+    "obstacle_pose": {
+      "center_x_m": 664431.2177692802,
+      "center_y_m": 3998050.7813125798,
+      "heading_rad": -1.5874327188825075
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 12,
+    "initial_moving_tracks": 9,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 8,
+    "moving_within_10m": 9,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "00217352023b57e1",
+    "type": "near_high_speed_vehicle",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.22.28.35_veh-35_00620_01164",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.22.28.35_veh-35_00620_01164.db",
+    "duration_s": 14.899825,
+    "initial_speed_mps": 10.0519029969639,
+    "target_distance_m": 34.641981696759466,
+    "heading_range_first_60m_deg": 0.3052466745915128,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.140048798202503,
+    "obstacle_pose": {
+      "center_x_m": 664431.1374637078,
+      "center_y_m": 3998045.95465489,
+      "heading_rad": -1.587432717951314
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 12,
+    "initial_moving_tracks": 9,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 8,
+    "moving_within_10m": 9,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "00217352023b57e1",
+    "type": "near_high_speed_vehicle",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.22.28.35_veh-35_00620_01164",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.22.28.35_veh-35_00620_01164.db",
+    "duration_s": 14.899825,
+    "initial_speed_mps": 10.0519029969639,
+    "target_distance_m": 45.26831864042034,
+    "heading_range_first_60m_deg": 0.3052466745915128,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.15390371179169,
+    "obstacle_pose": {
+      "center_x_m": 664430.9606883506,
+      "center_y_m": 3998035.3298113155,
+      "heading_rad": -1.587432717485717
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 12,
+    "initial_moving_tracks": 8,
+    "moving_barrier_overlaps": 1,
+    "moving_within_5m": 9,
+    "moving_within_10m": 9,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "005615fae50654a5",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_00152_00504",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_00152_00504.db",
+    "duration_s": 19.900075,
+    "initial_speed_mps": 10.197748041688916,
+    "target_distance_m": 54.62241524319271,
+    "heading_range_first_60m_deg": 3.57865572251585,
+    "ego_lane_id": "67470",
+    "roadblock_id": "47054",
+    "same_direction_lane_ids": [
+      "67470",
+      "67237"
+    ],
+    "same_direction_lane_count": 2,
+    "lane_union_width_m": 6.567480404949062,
+    "obstacle_pose": {
+      "center_x_m": 664450.9207577909,
+      "center_y_m": 3998592.2191939447,
+      "heading_rad": 1.5057009191013722
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 8,
+    "initial_moving_tracks": 4,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 5,
+    "moving_within_10m": 6,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "005615fae50654a5",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_00152_00504",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_00152_00504.db",
+    "duration_s": 19.900075,
+    "initial_speed_mps": 10.197748041688916,
+    "target_distance_m": 60.32359792027375,
+    "heading_range_first_60m_deg": 3.57865572251585,
+    "ego_lane_id": "67470",
+    "roadblock_id": "47054",
+    "same_direction_lane_ids": [
+      "67470",
+      "67237"
+    ],
+    "same_direction_lane_count": 2,
+    "lane_union_width_m": 6.559820964039073,
+    "obstacle_pose": {
+      "center_x_m": 664451.3063717155,
+      "center_y_m": 3998597.906740509,
+      "heading_rad": 1.5000002988548282
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 8,
+    "initial_moving_tracks": 4,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 5,
+    "moving_within_10m": 6,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "005615fae50654a5",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_00152_00504",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_00152_00504.db",
+    "duration_s": 19.900075,
+    "initial_speed_mps": 10.197748041688916,
+    "target_distance_m": 24.687479743923255,
+    "heading_range_first_60m_deg": 3.57865572251585,
+    "ego_lane_id": "67470",
+    "roadblock_id": "47054",
+    "same_direction_lane_ids": [
+      "67470",
+      "67237"
+    ],
+    "same_direction_lane_count": 2,
+    "lane_union_width_m": 6.548104633666799,
+    "obstacle_pose": {
+      "center_x_m": 664449.5737607757,
+      "center_y_m": 3998562.31817742,
+      "heading_rad": 1.5484683409708522
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 8,
+    "initial_moving_tracks": 4,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 5,
+    "moving_within_10m": 6,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "005615fae50654a5",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_00152_00504",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_00152_00504.db",
+    "duration_s": 19.900075,
+    "initial_speed_mps": 10.197748041688916,
+    "target_distance_m": 29.531665902100773,
+    "heading_range_first_60m_deg": 3.57865572251585,
+    "ego_lane_id": "67470",
+    "roadblock_id": "47054",
+    "same_direction_lane_ids": [
+      "67470",
+      "67237"
+    ],
+    "same_direction_lane_count": 2,
+    "lane_union_width_m": 6.6044458242915445,
+    "obstacle_pose": {
+      "center_x_m": 664449.6985256991,
+      "center_y_m": 3998567.1609153026,
+      "heading_rad": 1.5408196991419918
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 8,
+    "initial_moving_tracks": 4,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 6,
+    "moving_within_10m": 7,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "005615fae50654a5",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_00152_00504",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_00152_00504.db",
+    "duration_s": 19.900075,
+    "initial_speed_mps": 10.197748041688916,
+    "target_distance_m": 49.80671034951762,
+    "heading_range_first_60m_deg": 3.57865572251585,
+    "ego_lane_id": "67470",
+    "roadblock_id": "47054",
+    "same_direction_lane_ids": [
+      "67470",
+      "67237"
+    ],
+    "same_direction_lane_count": 2,
+    "lane_union_width_m": 6.566765939621365,
+    "obstacle_pose": {
+      "center_x_m": 664450.6203042126,
+      "center_y_m": 3998587.413346702,
+      "heading_rad": 1.510516157683137
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 8,
+    "initial_moving_tracks": 4,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 6,
+    "moving_within_10m": 7,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "004a5f987d995331",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_02035_02387",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_02035_02387.db",
+    "duration_s": 14.900251,
+    "initial_speed_mps": 11.647711071132003,
+    "target_distance_m": 54.441646716958935,
+    "heading_range_first_60m_deg": 0.35355631216314043,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.180552587309478,
+    "obstacle_pose": {
+      "center_x_m": 664431.5306647324,
+      "center_y_m": 3998068.513869665,
+      "heading_rad": -1.5886625304072073
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 10,
+    "initial_moving_tracks": 5,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 6,
+    "moving_within_10m": 8,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "005615fae50654a5",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_00152_00504",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_00152_00504.db",
+    "duration_s": 19.900075,
+    "initial_speed_mps": 10.197748041688916,
+    "target_distance_m": 44.99667771582872,
+    "heading_range_first_60m_deg": 3.57865572251585,
+    "ego_lane_id": "67470",
+    "roadblock_id": "47054",
+    "same_direction_lane_ids": [
+      "67470",
+      "67237"
+    ],
+    "same_direction_lane_count": 2,
+    "lane_union_width_m": 6.640750644366884,
+    "obstacle_pose": {
+      "center_x_m": 664450.3445898273,
+      "center_y_m": 3998582.611702579,
+      "heading_rad": 1.5164028878536384
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 8,
+    "initial_moving_tracks": 4,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 7,
+    "moving_within_10m": 7,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "004a5f987d995331",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_02035_02387",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_02035_02387.db",
+    "duration_s": 14.900251,
+    "initial_speed_mps": 11.647711071132003,
+    "target_distance_m": 29.701707514541408,
+    "heading_range_first_60m_deg": 0.35355631216314043,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.228955778343925,
+    "obstacle_pose": {
+      "center_x_m": 664431.9726465462,
+      "center_y_m": 3998093.2496685684,
+      "heading_rad": -1.5886625304072073
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 10,
+    "initial_moving_tracks": 5,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 7,
+    "moving_within_10m": 7,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "004a5f987d995331",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_02035_02387",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_02035_02387.db",
+    "duration_s": 14.900251,
+    "initial_speed_mps": 11.647711071132003,
+    "target_distance_m": 34.58384805831213,
+    "heading_range_first_60m_deg": 0.35355631216314043,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.209977090247005,
+    "obstacle_pose": {
+      "center_x_m": 664431.8854260378,
+      "center_y_m": 3998088.368316252,
+      "heading_rad": -1.588662529725465
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 10,
+    "initial_moving_tracks": 5,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 7,
+    "moving_within_10m": 7,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "004a5f987d995331",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_02035_02387",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_02035_02387.db",
+    "duration_s": 14.900251,
+    "initial_speed_mps": 11.647711071132003,
+    "target_distance_m": 39.4921593399241,
+    "heading_range_first_60m_deg": 0.35355631216314043,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.20283052982532,
+    "obstacle_pose": {
+      "center_x_m": 664431.797738261,
+      "center_y_m": 3998083.46081295,
+      "heading_rad": -1.588662528312066
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 10,
+    "initial_moving_tracks": 5,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 7,
+    "moving_within_10m": 7,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "004a5f987d995331",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_02035_02387",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_02035_02387.db",
+    "duration_s": 14.900251,
+    "initial_speed_mps": 11.647711071132003,
+    "target_distance_m": 49.45918631024236,
+    "heading_range_first_60m_deg": 0.35355631216314043,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.201562766813373,
+    "obstacle_pose": {
+      "center_x_m": 664431.6196756392,
+      "center_y_m": 3998073.49542282,
+      "heading_rad": -1.5886625280792723
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 10,
+    "initial_moving_tracks": 5,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 7,
+    "moving_within_10m": 7,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "004a5f987d995331",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_02035_02387",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_02035_02387.db",
+    "duration_s": 14.900251,
+    "initial_speed_mps": 11.647711071132003,
+    "target_distance_m": 44.4599773499837,
+    "heading_range_first_60m_deg": 0.35355631216314043,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.198129679252434,
+    "obstacle_pose": {
+      "center_x_m": 664431.7089871074,
+      "center_y_m": 3998078.493797033,
+      "heading_rad": -1.5886625299416202
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 10,
+    "initial_moving_tracks": 5,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 7,
+    "moving_within_10m": 7,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "004a5f987d995331",
+    "type": "high_magnitude_speed",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_02035_02387",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_02035_02387.db",
+    "duration_s": 14.900251,
+    "initial_speed_mps": 11.647711071132003,
+    "target_distance_m": 60.61576581793443,
+    "heading_range_first_60m_deg": 0.35355631216314043,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.163380331172307,
+    "obstacle_pose": {
+      "center_x_m": 664431.4203645518,
+      "center_y_m": 3998062.3408485386,
+      "heading_rad": -1.5886625290104464
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 10,
+    "initial_moving_tracks": 5,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 7,
+    "moving_within_10m": 8,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "00217352023b57e1",
+    "type": "near_high_speed_vehicle",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.22.28.35_veh-35_00620_01164",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.22.28.35_veh-35_00620_01164.db",
+    "duration_s": 14.899825,
+    "initial_speed_mps": 10.0519029969639,
+    "target_distance_m": 24.983351338068832,
+    "heading_range_first_60m_deg": 0.3052466745915128,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.139450285753885,
+    "obstacle_pose": {
+      "center_x_m": 664431.3001314284,
+      "center_y_m": 3998055.6119238264,
+      "heading_rad": -1.5886625285448592
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 12,
+    "initial_moving_tracks": 9,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 8,
+    "moving_within_10m": 8,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "00217352023b57e1",
+    "type": "near_high_speed_vehicle",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.22.28.35_veh-35_00620_01164",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.22.28.35_veh-35_00620_01164.db",
+    "duration_s": 14.899825,
+    "initial_speed_mps": 10.0519029969639,
+    "target_distance_m": 54.65313083308998,
+    "heading_range_first_60m_deg": 0.3052466745915128,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.118108503328628,
+    "obstacle_pose": {
+      "center_x_m": 664430.8045669326,
+      "center_y_m": 3998025.9463448515,
+      "heading_rad": -1.5874327146921359
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 12,
+    "initial_moving_tracks": 7,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 8,
+    "moving_within_10m": 10,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "00217352023b57e1",
+    "type": "near_high_speed_vehicle",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.22.28.35_veh-35_00620_01164",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.22.28.35_veh-35_00620_01164.db",
+    "duration_s": 14.899825,
+    "initial_speed_mps": 10.0519029969639,
+    "target_distance_m": 49.90331290792004,
+    "heading_range_first_60m_deg": 0.3052466745915128,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.15386761963433,
+    "obstacle_pose": {
+      "center_x_m": 664430.8835829599,
+      "center_y_m": 3998030.6954962383,
+      "heading_rad": -1.5874327151577328
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 12,
+    "initial_moving_tracks": 7,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 9,
+    "moving_within_10m": 9,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "00217352023b57e1",
+    "type": "near_high_speed_vehicle",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.22.28.35_veh-35_00620_01164",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.22.28.35_veh-35_00620_01164.db",
+    "duration_s": 14.899825,
+    "initial_speed_mps": 10.0519029969639,
+    "target_distance_m": 60.15119431777304,
+    "heading_range_first_60m_deg": 0.3052466745915128,
+    "ego_lane_id": "67456",
+    "roadblock_id": "47186",
+    "same_direction_lane_ids": [
+      "67456",
+      "67398",
+      "67345"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 10.110434495145594,
+    "obstacle_pose": {
+      "center_x_m": 664430.7131034288,
+      "center_y_m": 3998020.449054759,
+      "heading_rad": -1.587432715856128
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 12,
+    "initial_moving_tracks": 7,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 9,
+    "moving_within_10m": 10,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "0054da31da0851b1",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01095_01484",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01095_01484.db",
+    "duration_s": 20.0,
+    "initial_speed_mps": 12.819344364068616,
+    "target_distance_m": 25.389123991257442,
+    "heading_range_first_60m_deg": 0.8602536588157765,
+    "ego_lane_id": "67809",
+    "roadblock_id": "65702",
+    "same_direction_lane_ids": [
+      "67809",
+      "67803",
+      "67713"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 12.22175069668449,
+    "obstacle_pose": {
+      "center_x_m": 664481.5784322092,
+      "center_y_m": 3996786.922251798,
+      "heading_rad": 1.586410187408986
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 13,
+    "initial_moving_tracks": 7,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 9,
+    "moving_within_10m": 10,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "0054da31da0851b1",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01095_01484",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01095_01484.db",
+    "duration_s": 20.0,
+    "initial_speed_mps": 12.819344364068616,
+    "target_distance_m": 30.515849105605668,
+    "heading_range_first_60m_deg": 0.8602536588157765,
+    "ego_lane_id": "67809",
+    "roadblock_id": "65702",
+    "same_direction_lane_ids": [
+      "67809",
+      "67803",
+      "67713"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 12.19306725448423,
+    "obstacle_pose": {
+      "center_x_m": 664481.489385867,
+      "center_y_m": 3996792.04780954,
+      "heading_rad": 1.5889021805409431
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 13,
+    "initial_moving_tracks": 7,
+    "moving_barrier_overlaps": 2,
+    "moving_within_5m": 10,
+    "moving_within_10m": 11,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "005615fae50654a5",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_00152_00504",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_00152_00504.db",
+    "duration_s": 19.900075,
+    "initial_speed_mps": 10.197748041688916,
+    "target_distance_m": 40.13314792977731,
+    "heading_range_first_60m_deg": 3.57865572251585,
+    "ego_lane_id": "67470",
+    "roadblock_id": "47054",
+    "same_direction_lane_ids": [
+      "67470",
+      "67237"
+    ],
+    "same_direction_lane_count": 2,
+    "lane_union_width_m": 6.637442922621725,
+    "obstacle_pose": {
+      "center_x_m": 664450.1007682926,
+      "center_y_m": 3998577.7546700262,
+      "heading_rad": 1.524081215838288
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 8,
+    "initial_moving_tracks": 4,
+    "moving_barrier_overlaps": 3,
+    "moving_within_5m": 7,
+    "moving_within_10m": 7,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "005615fae50654a5",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.05.12.23.36.44_veh-35_00152_00504",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.05.12.23.36.44_veh-35_00152_00504.db",
+    "duration_s": 19.900075,
+    "initial_speed_mps": 10.197748041688916,
+    "target_distance_m": 35.30175855906871,
+    "heading_range_first_60m_deg": 3.57865572251585,
+    "ego_lane_id": "67470",
+    "roadblock_id": "47054",
+    "same_direction_lane_ids": [
+      "67470",
+      "67237"
+    ],
+    "same_direction_lane_count": 2,
+    "lane_union_width_m": 6.621316345469689,
+    "obstacle_pose": {
+      "center_x_m": 664449.8954697575,
+      "center_y_m": 3998572.9278056826,
+      "heading_rad": 1.53170914672278
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 8,
+    "initial_moving_tracks": 4,
+    "moving_barrier_overlaps": 3,
+    "moving_within_5m": 7,
+    "moving_within_10m": 7,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "0054da31da0851b1",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01095_01484",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01095_01484.db",
+    "duration_s": 20.0,
+    "initial_speed_mps": 12.819344364068616,
+    "target_distance_m": 59.46478057540484,
+    "heading_range_first_60m_deg": 0.8602536588157765,
+    "ego_lane_id": "67809",
+    "roadblock_id": "65702",
+    "same_direction_lane_ids": [
+      "67809",
+      "67803",
+      "67713"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 12.057097055906718,
+    "obstacle_pose": {
+      "center_x_m": 664480.965282615,
+      "center_y_m": 3996820.991264298,
+      "heading_rad": 1.588902182403283
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 13,
+    "initial_moving_tracks": 5,
+    "moving_barrier_overlaps": 3,
+    "moving_within_5m": 11,
+    "moving_within_10m": 11,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "0054da31da0851b1",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01095_01484",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01095_01484.db",
+    "duration_s": 20.0,
+    "initial_speed_mps": 12.819344364068616,
+    "target_distance_m": 54.51141268696614,
+    "heading_range_first_60m_deg": 0.8602536588157765,
+    "ego_lane_id": "67809",
+    "roadblock_id": "65702",
+    "same_direction_lane_ids": [
+      "67809",
+      "67803",
+      "67713"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 12.099568070178309,
+    "obstacle_pose": {
+      "center_x_m": 664481.0549574068,
+      "center_y_m": 3996816.0389991505,
+      "heading_rad": 1.5889021833344528
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 13,
+    "initial_moving_tracks": 5,
+    "moving_barrier_overlaps": 3,
+    "moving_within_5m": 11,
+    "moving_within_10m": 12,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "0054da31da0851b1",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01095_01484",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01095_01484.db",
+    "duration_s": 20.0,
+    "initial_speed_mps": 12.819344364068616,
+    "target_distance_m": 34.36849220955814,
+    "heading_range_first_60m_deg": 0.8602536588157765,
+    "ego_lane_id": "67809",
+    "roadblock_id": "65702",
+    "same_direction_lane_ids": [
+      "67809",
+      "67803",
+      "67713"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 12.195859896138252,
+    "obstacle_pose": {
+      "center_x_m": 664481.4196345074,
+      "center_y_m": 3996795.8998087114,
+      "heading_rad": 1.5889021812393205
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 13,
+    "initial_moving_tracks": 7,
+    "moving_barrier_overlaps": 3,
+    "moving_within_5m": 11,
+    "moving_within_10m": 12,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "0054da31da0851b1",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01095_01484",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01095_01484.db",
+    "duration_s": 20.0,
+    "initial_speed_mps": 12.819344364068616,
+    "target_distance_m": 49.54147941440981,
+    "heading_range_first_60m_deg": 0.8602536588157765,
+    "ego_lane_id": "67809",
+    "roadblock_id": "65702",
+    "same_direction_lane_ids": [
+      "67809",
+      "67803",
+      "67713"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 12.142182135373401,
+    "obstacle_pose": {
+      "center_x_m": 664481.1449342397,
+      "center_y_m": 3996811.070053778,
+      "heading_rad": 1.588902181937698
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 13,
+    "initial_moving_tracks": 5,
+    "moving_barrier_overlaps": 3,
+    "moving_within_5m": 12,
+    "moving_within_10m": 12,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "0054da31da0851b1",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01095_01484",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01095_01484.db",
+    "duration_s": 20.0,
+    "initial_speed_mps": 12.819344364068616,
+    "target_distance_m": 39.464426543300156,
+    "heading_range_first_60m_deg": 0.8602536588157765,
+    "ego_lane_id": "67809",
+    "roadblock_id": "65702",
+    "same_direction_lane_ids": [
+      "67809",
+      "67803",
+      "67713"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 12.199553711627628,
+    "obstacle_pose": {
+      "center_x_m": 664481.3273746842,
+      "center_y_m": 3996800.994831554,
+      "heading_rad": 1.5889021805409431
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 13,
+    "initial_moving_tracks": 7,
+    "moving_barrier_overlaps": 3,
+    "moving_within_5m": 12,
+    "moving_within_10m": 12,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  },
+  {
+    "token": "0054da31da0851b1",
+    "type": "unknown",
+    "map": "us-nv-las-vegas-strip",
+    "log": "2021.06.09.14.58.55_veh-35_01095_01484",
+    "database": "/home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01095_01484.db",
+    "duration_s": 20.0,
+    "initial_speed_mps": 12.819344364068616,
+    "target_distance_m": 44.524461974701,
+    "heading_range_first_60m_deg": 0.8602536588157765,
+    "ego_lane_id": "67809",
+    "roadblock_id": "65702",
+    "same_direction_lane_ids": [
+      "67809",
+      "67803",
+      "67713"
+    ],
+    "same_direction_lane_count": 3,
+    "lane_union_width_m": 12.185200777100748,
+    "obstacle_pose": {
+      "center_x_m": 664481.2357653112,
+      "center_y_m": 3996806.053933414,
+      "heading_rad": 1.5889021791610496
+    },
+    "obstacle_dimensions_m": [
+      4.0,
+      2.2
+    ],
+    "moving_tracks_first_10s": 13,
+    "initial_moving_tracks": 7,
+    "moving_barrier_overlaps": 3,
+    "moving_within_5m": 12,
+    "moving_within_10m": 12,
+    "nearest_moving_clearance_m": 0.0,
+    "nearest_initial_static_clearance_m": null
+  }
+]

@@ -50,7 +50,10 @@ def main():
         episode_id: json.loads((root / "episodes" / episode_id / "episode.json").read_text())
         for episode_id in manifest["episode_ids"]
     }
-    ordered = sorted(episodes, key=lambda item: episodes[item]["grid"]["obstacle_lateral_offsets_m"])
+    def obstacle_lateral(episode):
+        return episode.get("grid", {}).get("obstacle_lateral_offsets_m", 0.0)
+
+    ordered = sorted(episodes, key=lambda item: obstacle_lateral(episodes[item]))
     colors = dict(zip(ordered, ["#2563eb", "#16a34a", "#ea580c", "#7c3aed"]))
     line_styles = {"safe_stop": "--", "pass_right": "-", "pass_left": ":"}
     counts, handles = {}, []
@@ -77,12 +80,14 @@ def main():
         polygon = obstacle_polygon(episode["obstacles"][0], episode["initial_ego_state"])
         ax.add_patch(Polygon(polygon, closed=True, facecolor=color, edgecolor=color,
                              alpha=0.16, linewidth=1.5, hatch="//"))
-        lateral = episode["grid"]["obstacle_lateral_offsets_m"]
-        for maneuver in ("safe_stop", "pass_right"):
+        lateral = obstacle_lateral(episode)
+        for maneuver in ("safe_stop", "pass_left", "pass_right"):
             count = counts.get((episode_id, maneuver), 0)
             if count:
+                scene = episode.get("scene_variant", {}).get("name")
+                prefix = scene if scene else f"obstacle lateral {lateral:+.2f} m"
                 handles.append(Line2D([], [], color=color, linestyle=line_styles[maneuver], linewidth=2,
-                                      label=f"obstacle lateral {lateral:+.2f} m | {maneuver} ({count})"))
+                                      label=f"{prefix} | {maneuver} ({count})"))
     ax.axhline(0, color="#64748b", linewidth=0.8, alpha=0.35)
     ax.set(xlabel="Forward from episode initial rear axle (m)",
            ylabel="Lateral, left positive (m)",
@@ -90,7 +95,7 @@ def main():
     ax.grid(alpha=0.18)
     ax.legend(handles=handles, loc="upper right", frameon=False, fontsize=8)
     ax.set_xlim(-3, 112)
-    ax.set_ylim(-6, 5)
+    ax.set_ylim(-7, 7)
     fig.tight_layout()
     output.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(output)

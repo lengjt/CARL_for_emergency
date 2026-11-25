@@ -56,16 +56,20 @@ class FixedHorizonSimulation(Simulation):
         return len(self.history.data) >= self.fixed_horizon_steps
 
 
-def apply_initial_speed_override(scenario, target_speed_mps: float):
-    """Create a speed-consistent 2 s ego history on the logged path, ending at the real initial pose."""
+def apply_initial_speed_override(
+    scenario, target_speed_mps: float, target_rear_axle_pose: StateSE2 | None = None
+):
+    """Create a consistent 2 s ego history ending at an optional lane-centered pose."""
     target = float(target_speed_mps)
     if target <= 0:
         raise ValueError("Initial speed override must be positive")
     original_initial = scenario.initial_ego_state
+    target_pose = target_rear_axle_pose or original_initial.rear_axle
+    heading_offset = target_pose.heading - original_initial.rear_axle.heading
     original_get_past = scenario.get_ego_past_trajectory
     original_get_state = scenario.get_ego_state_at_iteration
     initial = EgoState.build_from_rear_axle(
-        rear_axle_pose=original_initial.rear_axle,
+        rear_axle_pose=target_pose,
         rear_axle_velocity_2d=StateVector2D(target, 0.0),
         rear_axle_acceleration_2d=original_initial.dynamic_car_state.rear_axle_acceleration_2d,
         tire_steering_angle=original_initial.tire_steering_angle,
@@ -79,26 +83,30 @@ def apply_initial_speed_override(scenario, target_speed_mps: float):
     scenario.__dict__["initial_ego_state"] = initial
 
     def get_state_at_iteration(this, iteration):
-        return this.initial_ego_state if iteration == 0 else original_get_state(iteration)
+        # AbstractScenario.initial_ego_state delegates back to this method.  Return
+        # the captured replacement directly so ordinary nuPlanScenario instances
+        # do not recurse through the abstract property.
+        return initial if iteration == 0 else original_get_state(iteration)
 
     def get_speed_adjusted_past(this, iteration, time_horizon, num_samples=None):
         original = list(original_get_past(iteration, time_horizon, num_samples))
         if iteration != 0 or not original:
             return iter(original)
         adjusted = [None] * len(original)
-        next_state = this.initial_ego_state
+        next_state = initial
         for index in range(len(original) - 1, -1, -1):
             old = original[index]
             dt = (next_state.time_point.time_us - old.time_point.time_us) * 1e-6
+            adjusted_old_heading = old.rear_axle.heading + heading_offset
             heading_delta = math.atan2(
-                math.sin(next_state.rear_axle.heading - old.rear_axle.heading),
-                math.cos(next_state.rear_axle.heading - old.rear_axle.heading),
+                math.sin(next_state.rear_axle.heading - adjusted_old_heading),
+                math.cos(next_state.rear_axle.heading - adjusted_old_heading),
             )
-            midpoint_heading = old.rear_axle.heading + 0.5 * heading_delta
+            midpoint_heading = adjusted_old_heading + 0.5 * heading_delta
             pose = StateSE2(
                 next_state.rear_axle.x - target * dt * math.cos(midpoint_heading),
                 next_state.rear_axle.y - target * dt * math.sin(midpoint_heading),
-                old.rear_axle.heading,
+                adjusted_old_heading,
             )
             yaw_rate = heading_delta / dt if dt > 0 else 0.0
             adjusted[index] = EgoState.build_from_rear_axle(
@@ -121,7 +129,11 @@ def apply_initial_speed_override(scenario, target_speed_mps: float):
     return {
         "target_speed_mps": target,
         "original_speed_mps": original_initial.dynamic_car_state.speed,
-        "history_method": "2 s ego history reconstructed backward on logged headings at constant target speed",
+        "target_rear_axle_pose": [target_pose.x, target_pose.y, target_pose.heading],
+        "history_method": (
+            "2 s ego history reconstructed backward on logged heading changes at constant target speed, "
+            "ending at the configured lane-centered pose"
+        ),
     }
 
 

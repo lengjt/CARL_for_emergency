@@ -158,7 +158,7 @@ def validate(root: Path, manifest: dict) -> dict:
             if not np.allclose(arrays["reference_local"][:, :, 0], np.arange(81) * 0.1,
                                atol=1e-6):
                 errors.append(f"{rollout_id}: invalid relative-time grid")
-            if np.max(np.abs(arrays["reference_local"][:, 0, 1:4])) >= 1e-5:
+            if np.max(np.abs(arrays["reference_local"][:, 0, 1:4])) >= 1e-3:
                 errors.append(f"{rollout_id}: local reference does not start at query")
         solution_ids = [str(item) for item in arrays["solution_ids"]]
         current_planning_ids = [str(item) for item in arrays["planning_sample_ids"]]

@@ -1,0 +1,80 @@
+{
+  "baseline_version": 1,
+  "created_date": "2026-11-25",
+  "contract_version": "expert_dataset_v2",
+  "large_generated_outputs_committed": false,
+  "output_root": "07_expert_data_collection/outputs",
+  "split_group_key": "episode_id",
+  "datasets": [
+    {
+      "name": "scale_v1",
+      "status": "eligible",
+      "relative_path": "scale_v1/dataset",
+      "episodes": 108,
+      "rollouts": 219,
+      "admitted_rollouts": 132,
+      "accepted_solutions": 1905,
+      "manifest_sha256": "05eed51f9dbbbee88a8c5c44834394f5dd5622d1ba468b292d0347dfe0c5e3f0",
+      "default_training_selection": true
+    },
+    {
+      "name": "scale_v2_left",
+      "status": "audit_only_geometry_biased",
+      "relative_path": "scale_v2_left/dataset",
+      "episodes": 180,
+      "rollouts": 360,
+      "admitted_rollouts": 171,
+      "accepted_solutions": 1785,
+      "manifest_sha256": "52b82908ad6de04861ab34d50443981c07c35c3157e69cf028741fda839dcf44",
+      "default_training_selection": false
+    },
+    {
+      "name": "three_lane_pilot",
+      "status": "validated_pilot",
+      "relative_path": "three_lane_pilot/dataset",
+      "episodes": 1,
+      "rollouts": 3,
+      "admitted_rollouts": 3,
+      "accepted_solutions": 55,
+      "manifest_sha256": "2ce297be2bc88aa7ecd0b6cec7ce99107c96cd0f96ddd58de6fbe32252170458",
+      "default_training_selection": false
+    },
+    {
+      "name": "three_lane_scale_v1",
+      "status": "validated_scale",
+      "relative_path": "three_lane_scale_v1/dataset",
+      "episodes": 180,
+      "rollouts": 540,
+      "admitted_rollouts": 372,
+      "accepted_solutions": 6722,
+      "manifest_sha256": "af3fc17c2ff130f7e59cbc8597b3baac018cca9a88e90849570d8c59fcb7097a",
+      "verification_sha256": "c5a6aa44f23f874842d2bab0d219fc379400db14ab5abae613796353aa4266a8",
+      "audit_summary_sha256": "2d84ce3d381c0afc86d64c73d8a61bc1c92a4c032b2745aab63830edcf205e5f",
+      "default_training_selection": true
+    },
+    {
+      "name": "three_lane_low_adhesion_v1",
+      "status": "validated_low_adhesion_scale",
+      "relative_path": "three_lane_low_adhesion_v1/dataset",
+      "episodes": 240,
+      "rollouts": 720,
+      "admitted_rollouts": 437,
+      "accepted_solutions": 7620,
+      "manifest_sha256": "9623073c24b42ba82f0fde1f239d9e8281fc076dc4cbfb1014276322ec53de29",
+      "verification_sha256": "546fdd783575102aa1858f5ec7f5da4a827fd3bf47c7d0529beab8cda16466b8",
+      "audit_summary_sha256": "dfd8934e4baae36a4d4a33aa807141693d1a2f6a4cce4c02fb5a3f66c6f41ba2",
+      "default_training_selection": true
+    }
+  ],
+  "default_training_selection": {
+    "name": "default_curated_expert_v3",
+    "datasets": [
+      "scale_v1",
+      "three_lane_scale_v1",
+      "three_lane_low_adhesion_v1"
+    ],
+    "episodes_before_cross_dataset_dedup": 528,
+    "accepted_solutions": 16247,
+    "selection_file_sha256": "9bb2674edd90f404f2ab25a1869cfb55413c5f71a4e3b1896c78ff15455d1d4d"
+  }
+}

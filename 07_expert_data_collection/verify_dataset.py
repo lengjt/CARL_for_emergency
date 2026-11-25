@@ -46,7 +46,9 @@ def main() -> None:
         checks[f"{rollout_id}:relative_time_grid"] = bool(np.allclose(
             labels["reference_local"][:, :, 0], np.arange(81) * 0.1, atol=1e-6))
         checks[f"{rollout_id}:reference_starts_at_query"] = bool(
-            np.max(np.abs(labels["reference_local"][:, 0, 1:4])) < 1e-5)
+            # The nuPlan interpolation boundary can differ from the logged query by
+            # sub-millimetre / sub-milliradian numerical noise.
+            np.max(np.abs(labels["reference_local"][:, 0, 1:4])) < 1e-3)
         checks[f"{rollout_id}:extended_reference_fields"] = list(
             labels["reference_local_columns"].astype(str))[-3:] == [
                 "acceleration_mps2", "tire_steering_angle_rad", "yaw_rate_radps"]

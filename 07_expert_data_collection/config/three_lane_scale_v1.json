@@ -1,0 +1,39 @@
+{
+  "contract_version": "expert_dataset_v2",
+  "dataset_name": "three_lane_scale_v1",
+  "base_scenario_config_path": "/home/ljt23/research_ca/04_nuplan_static_obstacle/config_three_lane_early_flow_ocd.yaml",
+  "initial_lanes": [
+    {"role": "left", "lane_id": "67738"},
+    {"role": "center", "lane_id": "67633"},
+    {"role": "right", "lane_id": "67817"}
+  ],
+  "initial_speeds_mps": [8.0, 10.0, 12.5, 15.0],
+  "ocd_internal_mf52_peak_scales": [1.0, 0.85, 0.7],
+  "core_obstacle_distances_m": [40.0, 50.0, 60.0],
+  "lateral_expansion_lane_role": "center",
+  "lateral_expansion_distance_m": 50.0,
+  "lateral_expansion_offsets_m": [-1.5, -1.0, -0.5, 0.5, 1.0, 1.5],
+  "expert_replan_period_s": 0.1,
+  "lqr_ocd_period_s": 0.1,
+  "retained_sample_interval_s": 0.5,
+  "candidates": [
+    {
+      "maneuver_type": "safe_stop",
+      "optimizer_maneuver": "safe_stop",
+      "pass_side": null,
+      "ipopt_max_iterations": 1200
+    },
+    {
+      "maneuver_type": "pass_left",
+      "optimizer_maneuver": "pass",
+      "pass_side": "left",
+      "ipopt_max_iterations": 700
+    },
+    {
+      "maneuver_type": "pass_right",
+      "optimizer_maneuver": "pass",
+      "pass_side": "right",
+      "ipopt_max_iterations": 700
+    }
+  ]
+}

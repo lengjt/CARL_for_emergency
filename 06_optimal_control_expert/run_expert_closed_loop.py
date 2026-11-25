@@ -219,6 +219,8 @@ def run(
     scenario_token: str = "81f400b414215325-s0",
     stopped_vehicle_override: list[list[float]] | None = None,
     ipopt_max_iterations: int = 500,
+    scenario_config_path: Path | None = None,
+    verbose: bool = True,
 ):
     result_id = output_name or f"replan_{str(period_s).replace('.', 'p')}s"
     root = output_root or HERE / "results"
@@ -228,10 +230,39 @@ def run(
 
     if pass_side not in (-1, 1):
         raise ValueError("pass_side must be -1 (right) or 1 (left)")
-    scenario, cfg = build_scenario(scenario_token, stopped_vehicle_override)
-    apply_initial_speed_override(scenario, initial_speed_mps)
-    obstacle_poses = stopped_vehicle_poses(scenario)
-    geometry = SceneGeometry(scenario, obstacle_poses[0])
+    if scenario_config_path is None:
+        scenario, cfg = build_scenario(scenario_token, stopped_vehicle_override)
+        obstacle_poses = stopped_vehicle_poses(scenario)
+        observation_mode = "idm/log scenario observation"
+    else:
+        from run_experiment import build_scenario as build_configured_scenario, load_config
+        from run_three_lane_flow_ocd import ObstacleOnlyObservation, TrafficFreeHistorySimulation
+
+        configured = load_config(Path(scenario_config_path).resolve())
+        scenario, cfg = build_configured_scenario(configured)
+        obstacle_spec = configured["obstacle"]
+        obstacle_poses = [StateSE2(
+            float(obstacle_spec["center_x_m"]), float(obstacle_spec["center_y_m"]),
+            float(obstacle_spec["heading_rad"]),
+        )]
+        scenario_token = scenario.token
+        observation_mode = "all non-ego traffic removed; one configured stopped vehicle"
+    ego_override = configured.get("ego_override") if scenario_config_path is not None else None
+    target_pose = (
+        StateSE2(float(ego_override["rear_axle_x_m"]), float(ego_override["rear_axle_y_m"]),
+                 float(ego_override["heading_rad"]))
+        if ego_override else None
+    )
+    apply_initial_speed_override(scenario, initial_speed_mps, target_rear_axle_pose=target_pose)
+    geometry = SceneGeometry(
+        scenario,
+        obstacle_poses[0],
+        obstacle_dimensions=(float(obstacle_spec["length_m"]), float(obstacle_spec["width_m"]))
+        if scenario_config_path is not None else None,
+        road_lane_ids=list(configured["road"]["same_direction_lane_ids"])
+        if scenario_config_path is not None else None,
+        reference_lane_id=str(ego_override["lane_id"]) if ego_override else None,
+    )
     expert_config = ExpertConfig(
         capability_scale=peak_scale,
         maneuver=maneuver,
@@ -242,15 +273,25 @@ def run(
     original_controller = build_controller(scenario, cfg)
     motion_model = OCDMotionModel(scenario.ego_vehicle_parameters, physics_dt=0.001, base_scale=peak_scale)
     controller = LoggingController(scenario, original_controller._tracker, motion_model)
-    observation = build_observation(scenario)
+    observation = (
+        build_observation(scenario)
+        if scenario_config_path is None
+        else ObstacleOnlyObservation(scenario, configured["obstacle"])
+    )
     setup = SimulationSetup(
         time_controller=StepSimulationTimeController(scenario), observations=observation,
         ego_controller=controller, scenario=scenario,
     )
-    simulation = FixedHorizonSimulation(
-        setup, simulation_history_buffer_duration=2.0,
-        fixed_horizon_steps=STAGE5_CONFIG["fixed_horizon_steps"],
-    )
+    if scenario_config_path is None:
+        simulation = FixedHorizonSimulation(
+            setup, simulation_history_buffer_duration=2.0,
+            fixed_horizon_steps=STAGE5_CONFIG["fixed_horizon_steps"],
+        )
+    else:
+        simulation = TrafficFreeHistorySimulation(
+            setup, simulation_history_buffer_duration=2.0,
+            obstacle_spec=configured["obstacle"],
+        )
     planner.initialize(simulation.initialize())
 
     references, detailed_references = [], []
@@ -381,6 +422,8 @@ def run(
         "maneuver": maneuver,
         "pass_side": None if maneuver == "safe_stop" else ("right" if pass_side == -1 else "left"),
         "scenario_token": scenario_token,
+        "scenario_config_path": str(Path(scenario_config_path).resolve()) if scenario_config_path else None,
+        "observation_mode": observation_mode,
         "stopped_vehicle_override": stopped_vehicle_override,
         "ipopt_max_iterations": ipopt_max_iterations,
         "frames": len(rows),
@@ -403,13 +446,17 @@ def run(
         "deadline_misses": int(np.sum(solve_times > period_s)),
         "deadline_miss_rate": float(np.mean(solve_times > period_s)),
         "wall_time_s": wall_time_s,
-        "expert": planner.optimizer.metadata(),
+        "expert": {
+            **planner.optimizer.metadata(),
+            "physical_pass_side": None if maneuver == "safe_stop" else ("right" if pass_side == -1 else "left"),
+        },
         "tracker": "official nuPlan LQR, unchanged",
         "motion_model": "Open Car Dynamics double track MF52",
         "ocd_vehicle": ocd_vehicle_metadata(peak_scale),
     }
     (out / "summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n")
-    print(json.dumps(summary, indent=2, ensure_ascii=False), flush=True)
+    if verbose:
+        print(json.dumps(summary, indent=2, ensure_ascii=False), flush=True)
     return summary
 
 

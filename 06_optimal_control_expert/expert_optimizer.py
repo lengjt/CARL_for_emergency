@@ -15,7 +15,7 @@ from typing import Any
 
 import casadi as ca
 import numpy as np
-from shapely.geometry import LineString
+from shapely.geometry import LineString, box
 from shapely.ops import transform, unary_union
 
 
@@ -76,7 +76,10 @@ def _principal(angle: np.ndarray | float) -> np.ndarray | float:
 class SceneGeometry:
     """Frozen local frame, route reference, road corridor and stopped vehicle."""
 
-    def __init__(self, scenario: Any, obstacle_pose: Any):
+    def __init__(self, scenario: Any, obstacle_pose: Any,
+                 obstacle_dimensions: tuple[float, float] | None = None,
+                 road_lane_ids: list[str] | None = None,
+                 reference_lane_id: str | None = None):
         from nuplan.common.maps.maps_datatypes import SemanticMapLayer
 
         initial = scenario.initial_ego_state.rear_axle
@@ -99,11 +102,39 @@ class SceneGeometry:
             dx, dy = np.asarray(x) - self.origin[0], np.asarray(y) - self.origin[1]
             return self._c * dx + self._s * dy, -self._s * dx + self._c * dy
 
-        self.route_polygon_local = transform(to_local, unary_union(route_polygons))
+        full_route_polygon_local = transform(to_local, unary_union(route_polygons))
+        if road_lane_ids:
+            lanes = [scenario.map_api.get_map_object(lane_id, SemanticMapLayer.LANE)
+                     for lane_id in road_lane_ids]
+            if any(lane is None for lane in lanes):
+                raise RuntimeError("A configured same-direction lane is missing")
+            lane_polygon_local = transform(to_local, unary_union([lane.polygon for lane in lanes]))
+            # Keep the obstacle region strictly inside the selected same-direction
+            # lanes.  Near their downstream end, overlap the true route so the
+            # closed loop can continue through the following intersection.
+            downstream_start = float(lane_polygon_local.bounds[2] - 15.0)
+            downstream_route = full_route_polygon_local.intersection(
+                box(downstream_start, -100.0, 1000.0, 100.0)
+            )
+            self.route_polygon_local = unary_union([lane_polygon_local, downstream_route])
+            self.road_lane_ids = list(road_lane_ids)
+            self.same_direction_lane_polygon_local = lane_polygon_local
+        else:
+            self.route_polygon_local = full_route_polygon_local
+            self.road_lane_ids = None
+            self.same_direction_lane_polygon_local = None
         self.x_grid = np.arange(-20.0, 281.0, 1.0)
 
-        route_states = [scenario.initial_ego_state] + list(scenario.get_expert_ego_trajectory())
-        route_world = np.asarray([[state.rear_axle.x, state.rear_axle.y] for state in route_states])
+        if reference_lane_id:
+            reference_lane = scenario.map_api.get_map_object(reference_lane_id, SemanticMapLayer.LANE)
+            if reference_lane is None:
+                raise RuntimeError(f"Configured reference lane {reference_lane_id} is missing")
+            route_world = np.asarray([
+                [pose.x, pose.y] for pose in reference_lane.baseline_path.discrete_path
+            ])
+        else:
+            route_states = [scenario.initial_ego_state] + list(scenario.get_expert_ego_trajectory())
+            route_world = np.asarray([[state.rear_axle.x, state.rear_axle.y] for state in route_states])
         route_local = self.world_to_local(route_world)
         order = np.argsort(route_local[:, 0])
         route_x = route_local[order, 0]
@@ -144,16 +175,23 @@ class SceneGeometry:
         self.obstacle_y = float(obstacle_local[1])
         self.obstacle_heading = float(_principal(obstacle_pose.heading - self.heading))
 
-        tracked = scenario.get_tracked_objects_at_iteration(0).tracked_objects.tracked_objects
-        candidates = [
-            item for item in tracked
-            if math.hypot(item.center.x - obstacle_pose.x, item.center.y - obstacle_pose.y) < 0.5
-        ]
-        if not candidates:
-            raise RuntimeError("Unable to recover stopped-vehicle dimensions")
-        obstacle = min(candidates, key=lambda item: math.hypot(item.center.x - obstacle_pose.x, item.center.y - obstacle_pose.y))
-        self.obstacle_length = float(obstacle.box.length)
-        self.obstacle_width = float(obstacle.box.width)
+        if obstacle_dimensions is not None:
+            self.obstacle_length = float(obstacle_dimensions[0])
+            self.obstacle_width = float(obstacle_dimensions[1])
+        else:
+            tracked = scenario.get_tracked_objects_at_iteration(0).tracked_objects.tracked_objects
+            candidates = [
+                item for item in tracked
+                if math.hypot(item.center.x - obstacle_pose.x, item.center.y - obstacle_pose.y) < 0.5
+            ]
+            if not candidates:
+                raise RuntimeError("Unable to recover stopped-vehicle dimensions")
+            obstacle = min(
+                candidates,
+                key=lambda item: math.hypot(item.center.x - obstacle_pose.x, item.center.y - obstacle_pose.y),
+            )
+            self.obstacle_length = float(obstacle.box.length)
+            self.obstacle_width = float(obstacle.box.width)
 
     def world_to_local(self, points: np.ndarray) -> np.ndarray:
         delta = np.asarray(points, dtype=float) - self.origin
