@@ -21,7 +21,7 @@ HERE = Path(__file__).resolve().parent
 DEFAULT_DATASET = HERE / "outputs/scale_v1/dataset"
 
 
-CASE_SPECS = [
+RIGHT_CASE_SPECS = [
     {
         "name": "baseline_safe_stop",
         "label": "Baseline: safe stop",
@@ -53,6 +53,38 @@ CASE_SPECS = [
     },
 ]
 
+LEFT_CASE_SPECS = [
+    {
+        "name": "baseline_safe_stop",
+        "label": "Baseline: safe stop",
+        "description": "障碍右移 4 m 的基准工况安全停车有效解。",
+        "criteria": {"maneuver_type": "safe_stop", "speed": 12, "scale": 1.0,
+                     "longitudinal": 0, "lateral": -4, "admitted": True},
+    },
+    {
+        "name": "baseline_pass_left",
+        "label": "Baseline: pass left",
+        "description": "与停车案例相同工况下的左绕有效解，用于展示同一条件的多解。",
+        "criteria": {"maneuver_type": "pass_left", "speed": 12, "scale": 1.0,
+                     "longitudinal": 0, "lateral": -4, "admitted": True},
+    },
+    {
+        "name": "stress_pass_left",
+        "label": "Stress: high speed / low scale",
+        "description": "14 m/s、0.7 峰值缩放、障碍提前 8 m 时通过闭环筛选的左绕解。",
+        "criteria": {"maneuver_type": "pass_left", "speed": 14, "scale": 0.7,
+                     "longitudinal": -8, "lateral": -4, "admitted": True},
+    },
+    {
+        "name": "rejected_left_boundary",
+        "label": "Rejected: left-space boundary",
+        "description": "障碍仅右移 3 m 时，参考解未能形成有效闭环通过，展示左侧空间边界。",
+        "criteria": {"maneuver_type": "pass_left", "speed": 12, "scale": 1.0,
+                     "longitudinal": 0, "lateral": -3, "admitted": False,
+                     "reason": "did_not_pass_obstacle"},
+    },
+]
+
 
 def episode_grid(episode: dict) -> dict:
     grid = episode["grid"]
@@ -64,9 +96,9 @@ def episode_grid(episode: dict) -> dict:
     }
 
 
-def choose_cases(rollouts: list[dict], episodes: dict[str, dict]) -> list[dict]:
+def choose_cases(rollouts: list[dict], episodes: dict[str, dict], specs: list[dict]) -> list[dict]:
     selected = []
-    for spec in CASE_SPECS:
+    for spec in specs:
         criteria = spec["criteria"]
         matches = []
         for rollout in rollouts:
@@ -98,8 +130,10 @@ def validate(root: Path, manifest: dict) -> dict:
     for rollout in manifest["rollouts"]:
         rollout_id = rollout["rollout_id"]
         directory = root / "rollouts" / rollout_id
-        required = ["rollout.json", "reference_solutions.npz", "planning_inputs.jsonl",
-                    "solution_metadata.jsonl", "executed_trajectory.npz"]
+        required = ["rollout.json"]
+        if rollout.get("solution_ids"):
+            required += ["reference_solutions.npz", "planning_inputs.jsonl",
+                         "solution_metadata.jsonl", "executed_trajectory.npz"]
         for name in required:
             if not (directory / name).is_file():
                 errors.append(f"{rollout_id}: missing {name}")
@@ -238,6 +272,7 @@ def markdown_table(rows: list[dict], key: str) -> list[str]:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dataset", type=Path, default=DEFAULT_DATASET)
+    parser.add_argument("--profile", choices=["right", "left"], default="right")
     args = parser.parse_args()
     root = args.dataset.resolve()
     manifest = json.loads((root / "dataset_manifest.json").read_text())
@@ -246,7 +281,8 @@ def main() -> None:
         for episode_id in manifest["episode_ids"]}
     rollouts = manifest["rollouts"]
     validation = validate(root, manifest)
-    cases = choose_cases(rollouts, episodes)
+    specs = LEFT_CASE_SPECS if args.profile == "left" else RIGHT_CASE_SPECS
+    cases = choose_cases(rollouts, episodes, specs)
     plot_cases(root, cases, root / "typical_rollouts.png")
 
     by_maneuver = []
@@ -334,17 +370,16 @@ def main() -> None:
             f"({grid['longitudinal']}, {grid['lateral']}) m, "
             f"{'admitted' if case['admitted'] else 'rejected: ' + ', '.join(case['rejection_reasons'])}."
         )
+    animation_names = [case["name"] for case in cases]
     lines.extend(["", "动画展示每个仿真时刻最近一次有效的未来参考轨迹，不会将不同重规划周期的"
                   "参考点拼接成一条固定轨迹：", "",
-                  "- [Baseline safe stop](typical_baseline_safe_stop.gif)",
-                  "- [Baseline pass right](typical_baseline_pass_right.gif)",
-                  "- [High-speed/low-scale pass right](typical_stress_pass_right.gif)",
-                  "- [Rejected road-departure case](typical_rejected_road_departure.gif)", "",
+                  *[f"- [{name}](typical_{name}.gif)" for name in animation_names], "",
                   "## 限制与后续", "",
-                  "- 当前有效标签偏向 `pass_right`，正式训练前需要按 episode、方案与条件平衡采样。",
-                  "- 当前 108 个 episode 均来自同一个原始 nuPlan 场景，只能验证采集链路和条件响应，"
+                  f"- 当前分片用于补充 `pass_{args.profile}`，正式训练前需要与其他方案按 episode、"
+                  "方案与条件平衡采样。",
+                  f"- 当前 {summary['episodes']} 个 episode 均来自同一个原始 nuPlan 场景，只能验证"
+                  "采集链路和条件响应，"
                   "不能用于估计跨场景泛化。",
-                  "- `pass_left` 尚未进入规模化网格，需要加入硬侧向约束并选择左侧空间充足的场景。",
                   "- 后续数据划分应按原始 scenario/log 分组，而不只按 episode 分组。", ""])
     (root / "AUDIT_REPORT.md").write_text("\n".join(lines))
     print(json.dumps({"report": str((root / 'AUDIT_REPORT.md').resolve()),
