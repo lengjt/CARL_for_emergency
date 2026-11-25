@@ -18,13 +18,16 @@ def main() -> None:
     parser.add_argument("--split", choices=("train", "validation", "test"), default="train")
     parser.add_argument("--cache-dir", type=Path, default=Path("08_flow_planner_sft/cache/tensors"))
     parser.add_argument("--limit", type=int)
+    parser.add_argument("--num-workers", type=int, default=0)
     args = parser.parse_args()
     records = filter_records(read_index(args.index), load_split(args.split_manifest), args.split)
     if args.limit is not None:
         records = records[: args.limit]
     dataset = ExpertFlowDataset(records, args.cache_dir)
-    for index in range(len(dataset)):
-        dataset[index]
+    from torch.utils.data import DataLoader
+    from flow_planner.data.utils.collect import collect_batch
+    loader = DataLoader(dataset, batch_size=1, num_workers=args.num_workers, collate_fn=collect_batch)
+    for index, _ in enumerate(loader):
         if (index + 1) % 100 == 0:
             print(f"cached {index + 1}/{len(dataset)}", flush=True)
 

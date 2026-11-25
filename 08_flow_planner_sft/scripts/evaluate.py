@@ -19,6 +19,8 @@ def main() -> None:
     parser.add_argument("--split", choices=("train", "validation", "test"), default="validation")
     parser.add_argument("--device", choices=("cpu", "cuda"), default="cuda")
     parser.add_argument("--candidates", type=int, default=4)
+    parser.add_argument("--loss-batch-size", type=int, default=16)
+    parser.add_argument("--num-workers", type=int, default=4)
     parser.add_argument("--max-samples", type=int)
     parser.add_argument("--output", type=Path, default=Path("08_flow_planner_sft/runs/evaluation.json"))
     args = parser.parse_args()
@@ -26,7 +28,7 @@ def main() -> None:
         "checkpoint": str(args.checkpoint), "device": args.device, "seed": 3402,
         "split": args.split, "candidates": args.candidates, "max_samples": args.max_samples,
         "output": str(args.output), "cache_dir": "08_flow_planner_sft/cache/tensors",
-        "num_workers": 0, "loss_batch_size": 1, "cfg_weight": 1.0,
+        "num_workers": args.num_workers, "loss_batch_size": args.loss_batch_size, "cfg_weight": 1.0,
     }
     report = evaluate(config, read_index(args.index), load_split(args.split_manifest))
     print(json.dumps({key: report[key] for key in ("flow_matching_loss", "overall", "grouped")}, indent=2))

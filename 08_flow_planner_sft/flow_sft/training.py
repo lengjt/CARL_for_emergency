@@ -16,7 +16,9 @@ from torch.utils.data import DataLoader, WeightedRandomSampler
 from flow_planner.data.utils.collect import collect_batch
 
 from .adapter import ExpertFlowDataset
-from .index import SampleRecord
+from .index import SampleRecord, validate_frozen_selection, sha256
+from .bootstrap import MODEL_CONFIG
+from .split import validate_no_leakage
 from .modeling import (
     ExponentialMovingAverage,
     build_official_model,
@@ -63,6 +65,8 @@ def loss_components(model, batch) -> dict[str, torch.Tensor]:
 @torch.no_grad()
 def validation_loss(model, loader, device: str, max_batches: int | None = None, seed: int = 3402) -> dict:
     model.eval()
+    rng = (random.getstate(), np.random.get_state(), torch.get_rng_state())
+    cuda_rng = torch.cuda.get_rng_state_all() if torch.cuda.is_available() else None
     set_seed(seed)
     totals = defaultdict(float)
     count = 0
@@ -72,8 +76,13 @@ def validation_loss(model, loader, device: str, max_batches: int | None = None, 
         batch = batch.to(device)
         values = loss_components(model, batch)
         for key, value in values.items():
-            totals[key] += float(value.detach().cpu())
-        count += 1
+            totals[key] += float(value.detach().cpu()) * batch.ego_current.shape[0]
+        count += batch.ego_current.shape[0]
+    random.setstate(rng[0])
+    np.random.set_state(rng[1])
+    torch.set_rng_state(rng[2])
+    if cuda_rng is not None:
+        torch.cuda.set_rng_state_all(cuda_rng)
     if not count:
         raise RuntimeError("Validation loader produced no batches")
     return {key: value / count for key, value in totals.items()}
@@ -84,9 +93,21 @@ def train(config: dict, records: list[SampleRecord], split: dict) -> dict:
     if device == "cuda" and not torch.cuda.is_available():
         raise RuntimeError("CUDA requested but unavailable; formal SFT training was not started")
     set_seed(int(config["seed"]))
+    validate_frozen_selection()
+    validate_no_leakage(records, split)
     output_dir = Path(config["output_dir"])
     output_dir.mkdir(parents=True, exist_ok=True)
+    if (output_dir / "metrics.jsonl").exists() and not config.get("resume"):
+        raise RuntimeError(f"Output already contains metrics; use a fresh output directory: {output_dir}")
     (output_dir / "resolved_config.json").write_text(json.dumps(config, indent=2, sort_keys=True) + "\n")
+    (output_dir / "split_manifest.json").write_text(json.dumps(split, indent=2, sort_keys=True) + "\n")
+    (output_dir / "provenance.json").write_text(json.dumps({
+        "model_config_sha256": sha256(MODEL_CONFIG),
+        "pretrained_checkpoint_sha256": sha256(Path(config["pretrained_checkpoint"])),
+        "torch_version": str(torch.__version__),
+        "cuda_runtime": torch.version.cuda,
+        "device": torch.cuda.get_device_name(0) if device == "cuda" else "cpu",
+    }, indent=2) + "\n")
 
     train_records = filter_records(records, split, "train")
     validation_records = filter_records(records, split, "validation")
@@ -136,13 +157,15 @@ def train(config: dict, records: list[SampleRecord], split: dict) -> dict:
             optimizer.zero_grad(set_to_none=True)
             values = loss_components(model, batch)
             values["total_loss"].backward()
-            grad_norm = nn_utils.clip_grad_norm_(model.parameters(), float(config["gradient_clip_norm"]))
+            grad_norm = nn_utils.clip_grad_norm_(model.parameters(), float(config["gradient_clip_norm"]), error_if_nonfinite=True)
             optimizer.step()
             ema.update(model)
             for key, value in values.items():
                 accum[key] += float(value.detach().cpu())
             accum["gradient_norm"] += float(grad_norm.detach().cpu())
             steps += 1
+            if steps % 100 == 0:
+                print(f"epoch={epoch + 1} batch={steps}/{len(train_loader)} loss={accum['total_loss'] / steps:.6f}", flush=True)
         if not steps:
             raise RuntimeError("Training loader produced no batches")
         scheduler.step()
@@ -152,7 +175,7 @@ def train(config: dict, records: list[SampleRecord], split: dict) -> dict:
             validation_loader,
             device,
             max_batches=config.get("max_validation_batches"),
-            seed=int(config["seed"]) + epoch,
+            seed=int(config["seed"]),
         )
         row = {
             "epoch": epoch,
@@ -162,6 +185,7 @@ def train(config: dict, records: list[SampleRecord], split: dict) -> dict:
             "elapsed_seconds": time.time() - started,
         }
         history.append(row)
+        print(json.dumps(row, sort_keys=True), flush=True)
         with (output_dir / "metrics.jsonl").open("a") as stream:
             stream.write(json.dumps(row, sort_keys=True) + "\n")
         latest = output_dir / "checkpoints" / "latest.pth"

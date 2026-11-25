@@ -127,6 +127,8 @@ def evaluate(config: dict, records: list[SampleRecord], split: dict) -> dict:
                     **geometry,
                 }
             )
+            if len(rows) % 200 == 0:
+                print(f"evaluated {len(rows)} planning inputs", flush=True)
 
     def aggregate(items: list[dict]) -> dict:
         numeric = [

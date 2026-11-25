@@ -1,0 +1,1470 @@
+{
+  "best_epoch_one_based": 20,
+  "best_validation_loss": 0.01905442387538781,
+  "checkpoint": "08_flow_planner_sft/runs/sft_nodyn_v1/checkpoints/best.pth",
+  "checkpoint_sha256": "c73f38d6b225e74728cf645e5d932dbec26b6cebe9934474056f3ff581de7e15",
+  "closed_loop": {
+    "chain": "Flow Planner -> unchanged nuPlan LQR -> OCD double-track MF5.2",
+    "comparisons": [
+      {
+        "case": "08_flow_planner_sft/runs/representative_configs/episode_85f507165a310ad0.yaml",
+        "official": {
+          "actual_dynamics": {
+            "max_abs_lateral_velocity_mps": 13.01365791608492,
+            "max_abs_tire_steering_angle_rad": 0.29999983839197086,
+            "max_abs_yaw_rate_radps": 1.9619857178804252
+          },
+          "collision": false,
+          "final_speed_mps": 3.8442396612450067,
+          "maximum_speed_mps": 13.278225495255843,
+          "minimum_safety_clearance_m": 3.707808153421544,
+          "minimum_speed_mps": 0.46162185005608247,
+          "ocd_internal_peak_scale": 0.3,
+          "passed_obstacle": true,
+          "road_departure_before_pass": true,
+          "safe_stop_completed": false,
+          "tracking_heading_rmse_rad": 0.3660874564376779,
+          "tracking_position_rmse_m": 0.7932857561107046
+        },
+        "official_checkpoint_sha256": "9231b4c02968c9e42dd2881ad3e7dd4bd362796f7b2c0158e0458c4ab3bde88e",
+        "sft_ema_inference_checkpoint_sha256": "ef27c820b5a5a28f2be9392b508e34f503dbbdfac5911a5aa64f5ce850dc3a6b",
+        "sft_nodyn": {
+          "actual_dynamics": {
+            "max_abs_lateral_velocity_mps": 11.391976265039057,
+            "max_abs_tire_steering_angle_rad": 0.20845712939777725,
+            "max_abs_yaw_rate_radps": 1.4700127551845765
+          },
+          "collision": false,
+          "final_speed_mps": 3.217091740484732,
+          "maximum_speed_mps": 11.88518206796461,
+          "minimum_safety_clearance_m": 11.783754085374117,
+          "minimum_speed_mps": 0.13045766426047736,
+          "ocd_internal_peak_scale": 0.3,
+          "passed_obstacle": false,
+          "road_departure_before_pass": true,
+          "safe_stop_completed": false,
+          "tracking_heading_rmse_rad": 0.08096722913472745,
+          "tracking_position_rmse_m": 0.7526609487486482
+        }
+      },
+      {
+        "case": "08_flow_planner_sft/runs/representative_configs/episode_2551ea6acf3e1004.yaml",
+        "official": {
+          "actual_dynamics": {
+            "max_abs_lateral_velocity_mps": 0.05986508129906552,
+            "max_abs_tire_steering_angle_rad": 0.04361772136298503,
+            "max_abs_yaw_rate_radps": 0.11815361387069777
+          },
+          "collision": true,
+          "final_speed_mps": 2.329221192179775,
+          "maximum_speed_mps": 15.0,
+          "minimum_safety_clearance_m": 0.0,
+          "minimum_speed_mps": 2.329221192179775,
+          "ocd_internal_peak_scale": 0.7,
+          "passed_obstacle": true,
+          "road_departure_before_pass": false,
+          "safe_stop_completed": false,
+          "tracking_heading_rmse_rad": 0.020184695511146097,
+          "tracking_position_rmse_m": 0.36006639414837854
+        },
+        "official_checkpoint_sha256": "9231b4c02968c9e42dd2881ad3e7dd4bd362796f7b2c0158e0458c4ab3bde88e",
+        "sft_ema_inference_checkpoint_sha256": "ef27c820b5a5a28f2be9392b508e34f503dbbdfac5911a5aa64f5ce850dc3a6b",
+        "sft_nodyn": {
+          "actual_dynamics": {
+            "max_abs_lateral_velocity_mps": 0.012449136782062572,
+            "max_abs_tire_steering_angle_rad": 0.005606798636490943,
+            "max_abs_yaw_rate_radps": 0.021946638377515676
+          },
+          "collision": false,
+          "final_speed_mps": 0.011288615441829712,
+          "maximum_speed_mps": 15.0,
+          "minimum_safety_clearance_m": 6.692905441834637,
+          "minimum_speed_mps": 0.011288615441829712,
+          "ocd_internal_peak_scale": 0.7,
+          "passed_obstacle": false,
+          "road_departure_before_pass": false,
+          "safe_stop_completed": true,
+          "tracking_heading_rmse_rad": 0.003783206994577209,
+          "tracking_position_rmse_m": 0.48035451530999856
+        }
+      },
+      {
+        "case": "08_flow_planner_sft/runs/representative_configs/episode_0f681a593a62e883.yaml",
+        "official": {
+          "actual_dynamics": {
+            "max_abs_lateral_velocity_mps": 0.010534356254205741,
+            "max_abs_tire_steering_angle_rad": 0.03863976109959728,
+            "max_abs_yaw_rate_radps": 0.04202041754664187
+          },
+          "collision": true,
+          "final_speed_mps": 2.577924613411311,
+          "maximum_speed_mps": 12.823440670191507,
+          "minimum_safety_clearance_m": 0.0,
+          "minimum_speed_mps": 2.577924613411311,
+          "ocd_internal_peak_scale": 1.0,
+          "passed_obstacle": true,
+          "road_departure_before_pass": false,
+          "safe_stop_completed": false,
+          "tracking_heading_rmse_rad": 0.03643914673019966,
+          "tracking_position_rmse_m": 0.271994440141627
+        },
+        "official_checkpoint_sha256": "9231b4c02968c9e42dd2881ad3e7dd4bd362796f7b2c0158e0458c4ab3bde88e",
+        "sft_ema_inference_checkpoint_sha256": "ef27c820b5a5a28f2be9392b508e34f503dbbdfac5911a5aa64f5ce850dc3a6b",
+        "sft_nodyn": {
+          "actual_dynamics": {
+            "max_abs_lateral_velocity_mps": 0.028051149007980794,
+            "max_abs_tire_steering_angle_rad": 0.03154526050829964,
+            "max_abs_yaw_rate_radps": 0.084713659023436
+          },
+          "collision": false,
+          "final_speed_mps": 15.07088093405095,
+          "maximum_speed_mps": 15.254276972122934,
+          "minimum_safety_clearance_m": 2.1031158499606404,
+          "minimum_speed_mps": 7.145728976707462,
+          "ocd_internal_peak_scale": 1.0,
+          "passed_obstacle": true,
+          "road_departure_before_pass": false,
+          "safe_stop_completed": false,
+          "tracking_heading_rmse_rad": 0.01839123441268139,
+          "tracking_position_rmse_m": 0.20463016913953067
+        }
+      }
+    ],
+    "sft_training_checkpoint": "08_flow_planner_sft/runs/sft_nodyn_v1/checkpoints/best.pth",
+    "sft_training_checkpoint_sha256": "c73f38d6b225e74728cf645e5d932dbec26b6cebe9934474056f3ff581de7e15"
+  },
+  "closed_loop_epoch10": {
+    "chain": "Flow Planner -> unchanged nuPlan LQR -> OCD double-track MF5.2",
+    "comparisons": [
+      {
+        "case": "08_flow_planner_sft/runs/representative_configs/episode_85f507165a310ad0.yaml",
+        "official": {
+          "actual_dynamics": {
+            "max_abs_lateral_velocity_mps": 13.01365791608492,
+            "max_abs_tire_steering_angle_rad": 0.29999983839197086,
+            "max_abs_yaw_rate_radps": 1.9619857178804252
+          },
+          "collision": false,
+          "final_speed_mps": 3.8442396612450067,
+          "maximum_speed_mps": 13.278225495255843,
+          "minimum_safety_clearance_m": 3.707808153421544,
+          "minimum_speed_mps": 0.46162185005608247,
+          "ocd_internal_peak_scale": 0.3,
+          "passed_obstacle": true,
+          "road_departure_before_pass": true,
+          "safe_stop_completed": false,
+          "tracking_heading_rmse_rad": 0.3660874564376779,
+          "tracking_position_rmse_m": 0.7932857561107046
+        },
+        "sft_nodyn": {
+          "actual_dynamics": {
+            "max_abs_lateral_velocity_mps": 11.392082249946501,
+            "max_abs_tire_steering_angle_rad": 0.2999999999999983,
+            "max_abs_yaw_rate_radps": 1.4318855774796309
+          },
+          "collision": false,
+          "final_speed_mps": 3.866387029370674,
+          "maximum_speed_mps": 11.922988491703865,
+          "minimum_safety_clearance_m": 4.031354240146461,
+          "minimum_speed_mps": 0.11068680007605976,
+          "ocd_internal_peak_scale": 0.3,
+          "passed_obstacle": false,
+          "road_departure_before_pass": true,
+          "safe_stop_completed": false,
+          "tracking_heading_rmse_rad": 0.09059383573674369,
+          "tracking_position_rmse_m": 0.8553250635871151
+        }
+      },
+      {
+        "case": "08_flow_planner_sft/runs/representative_configs/episode_2551ea6acf3e1004.yaml",
+        "official": {
+          "actual_dynamics": {
+            "max_abs_lateral_velocity_mps": 0.05986508129906552,
+            "max_abs_tire_steering_angle_rad": 0.04361772136298503,
+            "max_abs_yaw_rate_radps": 0.11815361387069777
+          },
+          "collision": true,
+          "final_speed_mps": 2.329221192179775,
+          "maximum_speed_mps": 15.0,
+          "minimum_safety_clearance_m": 0.0,
+          "minimum_speed_mps": 2.329221192179775,
+          "ocd_internal_peak_scale": 0.7,
+          "passed_obstacle": true,
+          "road_departure_before_pass": false,
+          "safe_stop_completed": false,
+          "tracking_heading_rmse_rad": 0.020184695511146097,
+          "tracking_position_rmse_m": 0.36006639414837854
+        },
+        "sft_nodyn": {
+          "actual_dynamics": {
+            "max_abs_lateral_velocity_mps": 0.008631103795691169,
+            "max_abs_tire_steering_angle_rad": 0.0034734640961023044,
+            "max_abs_yaw_rate_radps": 0.013741231743287705
+          },
+          "collision": false,
+          "final_speed_mps": 0.011111498419328287,
+          "maximum_speed_mps": 15.0,
+          "minimum_safety_clearance_m": 7.0989529092041215,
+          "minimum_speed_mps": 0.011111498419328287,
+          "ocd_internal_peak_scale": 0.7,
+          "passed_obstacle": false,
+          "road_departure_before_pass": false,
+          "safe_stop_completed": true,
+          "tracking_heading_rmse_rad": 0.0030647633877467512,
+          "tracking_position_rmse_m": 0.43540071002836506
+        }
+      },
+      {
+        "case": "08_flow_planner_sft/runs/representative_configs/episode_0f681a593a62e883.yaml",
+        "official": {
+          "actual_dynamics": {
+            "max_abs_lateral_velocity_mps": 0.010534356254205741,
+            "max_abs_tire_steering_angle_rad": 0.03863976109959728,
+            "max_abs_yaw_rate_radps": 0.04202041754664187
+          },
+          "collision": true,
+          "final_speed_mps": 2.577924613411311,
+          "maximum_speed_mps": 12.823440670191507,
+          "minimum_safety_clearance_m": 0.0,
+          "minimum_speed_mps": 2.577924613411311,
+          "ocd_internal_peak_scale": 1.0,
+          "passed_obstacle": true,
+          "road_departure_before_pass": false,
+          "safe_stop_completed": false,
+          "tracking_heading_rmse_rad": 0.03643914673019966,
+          "tracking_position_rmse_m": 0.271994440141627
+        },
+        "sft_nodyn": {
+          "actual_dynamics": {
+            "max_abs_lateral_velocity_mps": 0.022762098477777867,
+            "max_abs_tire_steering_angle_rad": 0.030866699651350228,
+            "max_abs_yaw_rate_radps": 0.07805477307709931
+          },
+          "collision": false,
+          "final_speed_mps": 15.143879708307674,
+          "maximum_speed_mps": 15.315824649575651,
+          "minimum_safety_clearance_m": 1.8969845880770546,
+          "minimum_speed_mps": 7.007778172086325,
+          "ocd_internal_peak_scale": 1.0,
+          "passed_obstacle": true,
+          "road_departure_before_pass": false,
+          "safe_stop_completed": false,
+          "tracking_heading_rmse_rad": 0.020392043763241236,
+          "tracking_position_rmse_m": 0.2428497005638859
+        }
+      }
+    ]
+  },
+  "completed": true,
+  "config": {
+    "batch_size": 16,
+    "cache_dir": "08_flow_planner_sft/cache/tensors",
+    "decoder_lr": 1e-05,
+    "device": "cuda",
+    "early_stopping_patience": 5,
+    "ema_decay": 0.999,
+    "encoder_lr": 3e-06,
+    "epochs": 20,
+    "gradient_clip_norm": 5.0,
+    "max_train_batches": null,
+    "max_validation_batches": null,
+    "name": "SFT-NoDyn",
+    "num_workers": 4,
+    "output_dir": "08_flow_planner_sft/runs/sft_nodyn_v1",
+    "pretrained_checkpoint": "01_flow_planner/checkpoints/model.pth",
+    "resume": null,
+    "seed": 3402,
+    "weight_decay": 0.0001
+  },
+  "epochs_completed": 20,
+  "evaluation": {
+    "official": {
+      "checkpoint_load": {
+        "missing_keys": [],
+        "path": "01_flow_planner/checkpoints/model.pth",
+        "source": "flat_state_dict",
+        "tensor_count": 338,
+        "unexpected_keys": []
+      },
+      "flow_matching_loss": {
+        "consistency_loss": 0.0003345240118136142,
+        "ego_planning_loss": 0.5264269413441383,
+        "total_loss": 0.5265942043439024
+      },
+      "grouped": {
+        "initial_lane": {
+          "center": {
+            "collision_candidate_rate": 0.5425961538461539,
+            "count": 1300,
+            "diversity_pairwise_ADE_m": 3.3463056275191216,
+            "minADE_m": 20.06106365437691,
+            "minFDE_m": 37.62464809979384,
+            "route_departure_candidate_rate": 0.5329807692307692
+          },
+          "left": {
+            "collision_candidate_rate": 0.5214477211796247,
+            "count": 373,
+            "diversity_pairwise_ADE_m": 3.5313295355670893,
+            "minADE_m": 17.170974024179475,
+            "minFDE_m": 31.621441297752447,
+            "route_departure_candidate_rate": 0.4973190348525469
+          },
+          "right": {
+            "collision_candidate_rate": 0.48081140350877194,
+            "count": 456,
+            "diversity_pairwise_ADE_m": 3.267014007035055,
+            "minADE_m": 18.212799001681176,
+            "minFDE_m": 31.558345166998997,
+            "route_departure_candidate_rate": 0.5493421052631579
+          },
+          "unknown": {
+            "collision_candidate_rate": 0.3646907216494845,
+            "count": 194,
+            "diversity_pairwise_ADE_m": 1.4415381209751994,
+            "minADE_m": 12.54578173083743,
+            "minFDE_m": 23.870606438016768,
+            "route_departure_candidate_rate": 0.0
+          }
+        },
+        "initial_speed_mps": {
+          "10.0": {
+            "collision_candidate_rate": 0.5424757281553398,
+            "count": 618,
+            "diversity_pairwise_ADE_m": 3.3417831765409427,
+            "minADE_m": 18.231497063798813,
+            "minFDE_m": 33.47734835454561,
+            "route_departure_candidate_rate": 0.4749190938511327
+          },
+          "12.0": {
+            "collision_candidate_rate": 0.48097826086956524,
+            "count": 46,
+            "diversity_pairwise_ADE_m": 1.440163219752519,
+            "minADE_m": 13.190058254677316,
+            "minFDE_m": 26.396621626032434,
+            "route_departure_candidate_rate": 0.0
+          },
+          "12.5": {
+            "collision_candidate_rate": 0.48741794310722103,
+            "count": 457,
+            "diversity_pairwise_ADE_m": 3.452562759135171,
+            "minADE_m": 18.694806675811826,
+            "minFDE_m": 33.97249930555763,
+            "route_departure_candidate_rate": 0.5415754923413567
+          },
+          "14.0": {
+            "collision_candidate_rate": 0.1827956989247312,
+            "count": 93,
+            "diversity_pairwise_ADE_m": 1.2996541947446845,
+            "minADE_m": 11.705733029752649,
+            "minFDE_m": 20.65373327591086,
+            "route_departure_candidate_rate": 0.0
+          },
+          "15.0": {
+            "collision_candidate_rate": 0.4905143338954469,
+            "count": 593,
+            "diversity_pairwise_ADE_m": 3.3799026191460744,
+            "minADE_m": 19.22739960009493,
+            "minFDE_m": 35.53113608635196,
+            "route_departure_candidate_rate": 0.5594435075885329
+          },
+          "8.0": {
+            "collision_candidate_rate": 0.5850290697674418,
+            "count": 516,
+            "diversity_pairwise_ADE_m": 3.105347344608501,
+            "minADE_m": 19.99081087528273,
+            "minFDE_m": 37.420357024239365,
+            "route_departure_candidate_rate": 0.49636627906976744
+          }
+        },
+        "maneuver_type": {
+          "pass_left": {
+            "collision_candidate_rate": 0.3979591836734694,
+            "count": 980,
+            "diversity_pairwise_ADE_m": 3.320255713339667,
+            "minADE_m": 14.84233522463818,
+            "minFDE_m": 25.15649099258744,
+            "route_departure_candidate_rate": 0.6039540816326531
+          },
+          "pass_right": {
+            "collision_candidate_rate": 0.40942622950819674,
+            "count": 915,
+            "diversity_pairwise_ADE_m": 3.177929856721821,
+            "minADE_m": 13.605191327411621,
+            "minFDE_m": 22.460551305066367,
+            "route_departure_candidate_rate": 0.42472677595628416
+          },
+          "safe_stop": {
+            "collision_candidate_rate": 0.9943415637860082,
+            "count": 486,
+            "diversity_pairwise_ADE_m": 2.9730750157999895,
+            "minADE_m": 34.300195605543905,
+            "minFDE_m": 73.06978270880602,
+            "route_departure_candidate_rate": 0.305298353909465
+          }
+        },
+        "peak_scale": {
+          "0.3": {
+            "collision_candidate_rate": 0.5771889400921659,
+            "count": 217,
+            "diversity_pairwise_ADE_m": 3.1967923668672413,
+            "minADE_m": 19.249134972897544,
+            "minFDE_m": 35.26665390636514,
+            "route_departure_candidate_rate": 0.483294930875576
+          },
+          "0.4": {
+            "collision_candidate_rate": 0.5050632911392405,
+            "count": 395,
+            "diversity_pairwise_ADE_m": 3.2870911898115014,
+            "minADE_m": 18.64287860121908,
+            "minFDE_m": 34.069508931757525,
+            "route_departure_candidate_rate": 0.5386075949367088
+          },
+          "0.5": {
+            "collision_candidate_rate": 0.5235507246376812,
+            "count": 138,
+            "diversity_pairwise_ADE_m": 3.736623704433441,
+            "minADE_m": 17.77570885333462,
+            "minFDE_m": 32.41173991344977,
+            "route_departure_candidate_rate": 0.47644927536231885
+          },
+          "0.6": {
+            "collision_candidate_rate": 0.4849330357142857,
+            "count": 224,
+            "diversity_pairwise_ADE_m": 3.4181971193424294,
+            "minADE_m": 18.5621963574418,
+            "minFDE_m": 33.18232186551073,
+            "route_departure_candidate_rate": 0.5184151785714286
+          },
+          "0.7": {
+            "collision_candidate_rate": 0.4716024340770791,
+            "count": 493,
+            "diversity_pairwise_ADE_m": 3.039419477718597,
+            "minADE_m": 18.78804578017028,
+            "minFDE_m": 34.730038120224314,
+            "route_departure_candidate_rate": 0.484026369168357
+          },
+          "0.85": {
+            "collision_candidate_rate": 0.544202302631579,
+            "count": 608,
+            "diversity_pairwise_ADE_m": 3.289670644119676,
+            "minADE_m": 19.08010207033275,
+            "minFDE_m": 35.839777913177386,
+            "route_departure_candidate_rate": 0.47368421052631576
+          },
+          "1.0": {
+            "collision_candidate_rate": 0.4873991935483871,
+            "count": 248,
+            "diversity_pairwise_ADE_m": 2.680690611081739,
+            "minADE_m": 16.96728343324315,
+            "minFDE_m": 31.451085817669668,
+            "route_departure_candidate_rate": 0.41431451612903225
+          }
+        }
+      },
+      "overall": {
+        "collision_candidate_rate": 0.5122148084373654,
+        "count": 2323,
+        "diversity_pairwise_ADE_m": 3.2013775356085046,
+        "minADE_m": 18.606575145182095,
+        "minFDE_m": 34.32128419238934,
+        "route_departure_candidate_rate": 0.48595566078346963
+      },
+      "screening_note": "Collision and route checks are conservative geometric initial screens, not closed-loop metrics.",
+      "split": "validation"
+    },
+    "official_test": {
+      "checkpoint_load": {
+        "missing_keys": [],
+        "path": "01_flow_planner/checkpoints/model.pth",
+        "source": "flat_state_dict",
+        "tensor_count": 338,
+        "unexpected_keys": []
+      },
+      "flow_matching_loss": {
+        "consistency_loss": 0.0003397648279235157,
+        "ego_planning_loss": 0.5741352335169546,
+        "total_loss": 0.5743051179226969
+      },
+      "grouped": {
+        "initial_lane": {
+          "center": {
+            "collision_candidate_rate": 0.5569270449521002,
+            "count": 1357,
+            "diversity_pairwise_ADE_m": 3.1729215580967303,
+            "minADE_m": 20.786624322547222,
+            "minFDE_m": 39.25173212037687,
+            "route_departure_candidate_rate": 0.529108327192336
+          },
+          "left": {
+            "collision_candidate_rate": 0.5221518987341772,
+            "count": 474,
+            "diversity_pairwise_ADE_m": 3.736809114717293,
+            "minADE_m": 16.93031261226296,
+            "minFDE_m": 31.27508024967822,
+            "route_departure_candidate_rate": 0.497626582278481
+          },
+          "right": {
+            "collision_candidate_rate": 0.5303030303030303,
+            "count": 264,
+            "diversity_pairwise_ADE_m": 3.016710783044497,
+            "minADE_m": 20.812558429710794,
+            "minFDE_m": 37.54437689618631,
+            "route_departure_candidate_rate": 0.5416666666666666
+          },
+          "unknown": {
+            "collision_candidate_rate": 0.3591897233201581,
+            "count": 253,
+            "diversity_pairwise_ADE_m": 1.3888897735610781,
+            "minADE_m": 12.579736633263087,
+            "minFDE_m": 23.493883298378687,
+            "route_departure_candidate_rate": 0.0
+          }
+        },
+        "initial_speed_mps": {
+          "10.0": {
+            "collision_candidate_rate": 0.5217181467181468,
+            "count": 518,
+            "diversity_pairwise_ADE_m": 2.7535992989740894,
+            "minADE_m": 19.43393175217636,
+            "minFDE_m": 36.526543424885475,
+            "route_departure_candidate_rate": 0.4452220077220077
+          },
+          "12.0": {
+            "collision_candidate_rate": 0.2857142857142857,
+            "count": 63,
+            "diversity_pairwise_ADE_m": 1.279775391495417,
+            "minADE_m": 13.159551244879525,
+            "minFDE_m": 23.1858377447204,
+            "route_departure_candidate_rate": 0.0
+          },
+          "12.5": {
+            "collision_candidate_rate": 0.5433868501529052,
+            "count": 654,
+            "diversity_pairwise_ADE_m": 3.3381113363059653,
+            "minADE_m": 19.80358295001386,
+            "minFDE_m": 37.22831573297871,
+            "route_departure_candidate_rate": 0.5409021406727829
+          },
+          "14.0": {
+            "collision_candidate_rate": 0.23333333333333334,
+            "count": 30,
+            "diversity_pairwise_ADE_m": 1.2217716952164968,
+            "minADE_m": 12.93350445230802,
+            "minFDE_m": 22.275783618291218,
+            "route_departure_candidate_rate": 0.0
+          },
+          "15.0": {
+            "collision_candidate_rate": 0.5014164305949008,
+            "count": 353,
+            "diversity_pairwise_ADE_m": 3.4621670954879216,
+            "minADE_m": 17.746509167526668,
+            "minFDE_m": 32.48158192157577,
+            "route_departure_candidate_rate": 0.5318696883852692
+          },
+          "8.0": {
+            "collision_candidate_rate": 0.5568493150684931,
+            "count": 730,
+            "diversity_pairwise_ADE_m": 3.1175199974073124,
+            "minADE_m": 19.739331071915693,
+            "minFDE_m": 37.098094263754476,
+            "route_departure_candidate_rate": 0.4448630136986301
+          }
+        },
+        "maneuver_type": {
+          "pass_left": {
+            "collision_candidate_rate": 0.40832309582309584,
+            "count": 814,
+            "diversity_pairwise_ADE_m": 3.154999848555874,
+            "minADE_m": 15.172162362047144,
+            "minFDE_m": 26.274874591234276,
+            "route_departure_candidate_rate": 0.6033476658476659
+          },
+          "pass_right": {
+            "collision_candidate_rate": 0.3959537572254335,
+            "count": 1038,
+            "diversity_pairwise_ADE_m": 3.048507375168921,
+            "minADE_m": 13.465546718222557,
+            "minFDE_m": 22.24003476643063,
+            "route_departure_candidate_rate": 0.41570327552986513
+          },
+          "safe_stop": {
+            "collision_candidate_rate": 0.9905405405405405,
+            "count": 555,
+            "diversity_pairwise_ADE_m": 3.01359338760376,
+            "minADE_m": 34.24292990366618,
+            "minFDE_m": 72.75313205732922,
+            "route_departure_candidate_rate": 0.313963963963964
+          }
+        },
+        "peak_scale": {
+          "0.3": {
+            "collision_candidate_rate": 0.649390243902439,
+            "count": 82,
+            "diversity_pairwise_ADE_m": 2.6071142023656426,
+            "minADE_m": 25.313505198897385,
+            "minFDE_m": 47.61774251664557,
+            "route_departure_candidate_rate": 0.4268292682926829
+          },
+          "0.4": {
+            "collision_candidate_rate": 0.5703616352201258,
+            "count": 318,
+            "diversity_pairwise_ADE_m": 3.5558294990457266,
+            "minADE_m": 19.999540945737618,
+            "minFDE_m": 38.049542563197164,
+            "route_departure_candidate_rate": 0.5176886792452831
+          },
+          "0.5": {
+            "collision_candidate_rate": 0.539080459770115,
+            "count": 435,
+            "diversity_pairwise_ADE_m": 3.042121682906973,
+            "minADE_m": 20.333798983453335,
+            "minFDE_m": 37.76200172558598,
+            "route_departure_candidate_rate": 0.5525862068965517
+          },
+          "0.6": {
+            "collision_candidate_rate": 0.5364035087719298,
+            "count": 285,
+            "diversity_pairwise_ADE_m": 3.297024306184367,
+            "minADE_m": 19.674310002201484,
+            "minFDE_m": 36.533917907037235,
+            "route_departure_candidate_rate": 0.5320175438596492
+          },
+          "0.7": {
+            "collision_candidate_rate": 0.5151098901098901,
+            "count": 273,
+            "diversity_pairwise_ADE_m": 2.717024019677124,
+            "minADE_m": 18.392180952397023,
+            "minFDE_m": 34.741883570949234,
+            "route_departure_candidate_rate": 0.3727106227106227
+          },
+          "0.85": {
+            "collision_candidate_rate": 0.47442528735632183,
+            "count": 435,
+            "diversity_pairwise_ADE_m": 3.089379964888781,
+            "minADE_m": 17.969146002092582,
+            "minFDE_m": 32.97430391114676,
+            "route_departure_candidate_rate": 0.4
+          },
+          "1.0": {
+            "collision_candidate_rate": 0.5098557692307693,
+            "count": 520,
+            "diversity_pairwise_ADE_m": 2.9453134373690073,
+            "minADE_m": 17.66157675225001,
+            "minFDE_m": 33.21779482493607,
+            "route_departure_candidate_rate": 0.44134615384615383
+          }
+        }
+      },
+      "overall": {
+        "collision_candidate_rate": 0.5256068994889267,
+        "count": 2348,
+        "diversity_pairwise_ADE_m": 3.0769603211873764,
+        "minADE_m": 19.126748797942263,
+        "minFDE_m": 35.75155728312687,
+        "route_departure_candidate_rate": 0.46715289608177174
+      },
+      "screening_note": "Collision and route checks are conservative geometric initial screens, not closed-loop metrics.",
+      "split": "test"
+    },
+    "sft_nodyn": {
+      "checkpoint_load": {
+        "missing_keys": [],
+        "path": "08_flow_planner_sft/runs/sft_nodyn_v1/checkpoints/best.pth",
+        "source": "ema_state_dict",
+        "tensor_count": 338,
+        "unexpected_keys": []
+      },
+      "flow_matching_loss": {
+        "consistency_loss": 0.00013050774035593284,
+        "ego_planning_loss": 0.018989167266786615,
+        "total_loss": 0.019054421137011945
+      },
+      "grouped": {
+        "initial_lane": {
+          "center": {
+            "collision_candidate_rate": 0.3178846153846154,
+            "count": 1300,
+            "diversity_pairwise_ADE_m": 2.2651461323866475,
+            "minADE_m": 0.9363848585635424,
+            "minFDE_m": 1.3819292488733592,
+            "route_departure_candidate_rate": 0.33413461538461536
+          },
+          "left": {
+            "collision_candidate_rate": 0.30797587131367293,
+            "count": 373,
+            "diversity_pairwise_ADE_m": 2.4139568296738028,
+            "minADE_m": 0.8880767668060578,
+            "minFDE_m": 1.2106510676273792,
+            "route_departure_candidate_rate": 0.4959785522788204
+          },
+          "right": {
+            "collision_candidate_rate": 0.3045504385964912,
+            "count": 456,
+            "diversity_pairwise_ADE_m": 3.7692123130617436,
+            "minADE_m": 1.3251083688973857,
+            "minFDE_m": 2.316795174181543,
+            "route_departure_candidate_rate": 0.00356359649122807
+          },
+          "unknown": {
+            "collision_candidate_rate": 0.12564432989690721,
+            "count": 194,
+            "diversity_pairwise_ADE_m": 1.4312434621232073,
+            "minADE_m": 0.8737257929115566,
+            "minFDE_m": 1.4607311999041241,
+            "route_departure_candidate_rate": 0.0
+          }
+        },
+        "initial_speed_mps": {
+          "10.0": {
+            "collision_candidate_rate": 0.3169498381877023,
+            "count": 618,
+            "diversity_pairwise_ADE_m": 2.4266503386705827,
+            "minADE_m": 0.8847361961289227,
+            "minFDE_m": 1.3488303035585072,
+            "route_departure_candidate_rate": 0.26557443365695793
+          },
+          "12.0": {
+            "collision_candidate_rate": 0.14945652173913043,
+            "count": 46,
+            "diversity_pairwise_ADE_m": 1.3396367048439772,
+            "minADE_m": 0.5342929458002681,
+            "minFDE_m": 0.714585794540851,
+            "route_departure_candidate_rate": 0.0
+          },
+          "12.5": {
+            "collision_candidate_rate": 0.30552516411378555,
+            "count": 457,
+            "diversity_pairwise_ADE_m": 2.5596037978546886,
+            "minADE_m": 1.2147440945717385,
+            "minFDE_m": 2.1221811026956323,
+            "route_departure_candidate_rate": 0.3153719912472648
+          },
+          "14.0": {
+            "collision_candidate_rate": 0.11155913978494623,
+            "count": 93,
+            "diversity_pairwise_ADE_m": 1.4605756312288263,
+            "minADE_m": 0.9555680602788925,
+            "minFDE_m": 1.636322907742954,
+            "route_departure_candidate_rate": 0.0
+          },
+          "15.0": {
+            "collision_candidate_rate": 0.30354131534569984,
+            "count": 593,
+            "diversity_pairwise_ADE_m": 2.494788235345538,
+            "minADE_m": 0.9417902969050066,
+            "minFDE_m": 1.2864965355529452,
+            "route_departure_candidate_rate": 0.33558178752107926
+          },
+          "8.0": {
+            "collision_candidate_rate": 0.3074127906976744,
+            "count": 516,
+            "diversity_pairwise_ADE_m": 2.8977574135155177,
+            "minADE_m": 1.0629325554049176,
+            "minFDE_m": 1.6212519571426967,
+            "route_departure_candidate_rate": 0.22044573643410853
+          }
+        },
+        "maneuver_type": {
+          "pass_left": {
+            "collision_candidate_rate": 0.33443877551020407,
+            "count": 980,
+            "diversity_pairwise_ADE_m": 2.717028829637839,
+            "minADE_m": 1.1769551209801314,
+            "minFDE_m": 1.9693302741635363,
+            "route_departure_candidate_rate": 0.40229591836734696
+          },
+          "pass_right": {
+            "collision_candidate_rate": 0.36543715846994534,
+            "count": 915,
+            "diversity_pairwise_ADE_m": 2.322314669851397,
+            "minADE_m": 1.023357467214918,
+            "minFDE_m": 1.5562047937284402,
+            "route_departure_candidate_rate": 0.24781420765027323
+          },
+          "safe_stop": {
+            "collision_candidate_rate": 0.11368312757201646,
+            "count": 486,
+            "diversity_pairwise_ADE_m": 3.1352080966771383,
+            "minADE_m": 0.6123452346020766,
+            "minFDE_m": 0.5707863716517839,
+            "route_departure_candidate_rate": 0.0
+          }
+        },
+        "peak_scale": {
+          "0.3": {
+            "collision_candidate_rate": 0.3652073732718894,
+            "count": 217,
+            "diversity_pairwise_ADE_m": 2.7547091482559107,
+            "minADE_m": 0.9491105607886743,
+            "minFDE_m": 1.298365788499949,
+            "route_departure_candidate_rate": 0.0846774193548387
+          },
+          "0.4": {
+            "collision_candidate_rate": 0.3022151898734177,
+            "count": 395,
+            "diversity_pairwise_ADE_m": 2.6999366973397096,
+            "minADE_m": 1.1467536192245875,
+            "minFDE_m": 1.8899038268088162,
+            "route_departure_candidate_rate": 0.31044303797468353
+          },
+          "0.5": {
+            "collision_candidate_rate": 0.3242753623188406,
+            "count": 138,
+            "diversity_pairwise_ADE_m": 2.493526631291362,
+            "minADE_m": 0.759800153474013,
+            "minFDE_m": 0.8826609097313189,
+            "route_departure_candidate_rate": 0.33605072463768115
+          },
+          "0.6": {
+            "collision_candidate_rate": 0.30078125,
+            "count": 224,
+            "diversity_pairwise_ADE_m": 2.500280049562986,
+            "minADE_m": 1.0039011891099758,
+            "minFDE_m": 1.6404137807964747,
+            "route_departure_candidate_rate": 0.24609375
+          },
+          "0.7": {
+            "collision_candidate_rate": 0.27865111561866124,
+            "count": 493,
+            "diversity_pairwise_ADE_m": 2.3239194310702853,
+            "minADE_m": 0.8731312489790679,
+            "minFDE_m": 1.2334436885275808,
+            "route_departure_candidate_rate": 0.31414807302231235
+          },
+          "0.85": {
+            "collision_candidate_rate": 0.2956414473684211,
+            "count": 608,
+            "diversity_pairwise_ADE_m": 2.418120301745244,
+            "minADE_m": 0.9682708268274406,
+            "minFDE_m": 1.4774624398514309,
+            "route_departure_candidate_rate": 0.3059210526315789
+          },
+          "1.0": {
+            "collision_candidate_rate": 0.2560483870967742,
+            "count": 248,
+            "diversity_pairwise_ADE_m": 2.649968573222718,
+            "minADE_m": 1.2681122698009974,
+            "minFDE_m": 2.2742707337076293,
+            "route_departure_candidate_rate": 0.15171370967741934
+          }
+        }
+      },
+      "overall": {
+        "collision_candidate_rate": 0.29762160998708564,
+        "count": 2323,
+        "diversity_pairwise_ADE_m": 2.5146439586651,
+        "minADE_m": 0.9997008911723265,
+        "minFDE_m": 1.544520587158228,
+        "route_departure_candidate_rate": 0.26732673267326734
+      },
+      "screening_note": "Collision and route checks are conservative geometric initial screens, not closed-loop metrics.",
+      "split": "validation"
+    },
+    "sft_nodyn_test": {
+      "checkpoint_load": {
+        "missing_keys": [],
+        "path": "08_flow_planner_sft/runs/sft_nodyn_v1/checkpoints/best.pth",
+        "source": "ema_state_dict",
+        "tensor_count": 338,
+        "unexpected_keys": []
+      },
+      "flow_matching_loss": {
+        "consistency_loss": 0.00012490484826260237,
+        "ego_planning_loss": 0.019076955296938033,
+        "total_loss": 0.01913940779691447
+      },
+      "grouped": {
+        "initial_lane": {
+          "center": {
+            "collision_candidate_rate": 0.3124539425202653,
+            "count": 1357,
+            "diversity_pairwise_ADE_m": 2.3000056015803874,
+            "minADE_m": 0.9023828604227713,
+            "minFDE_m": 1.2450066609555195,
+            "route_departure_candidate_rate": 0.3341009579955785
+          },
+          "left": {
+            "collision_candidate_rate": 0.3059071729957806,
+            "count": 474,
+            "diversity_pairwise_ADE_m": 2.4957977286716804,
+            "minADE_m": 0.9109519018481175,
+            "minFDE_m": 1.2480557994722519,
+            "route_departure_candidate_rate": 0.4796940928270042
+          },
+          "right": {
+            "collision_candidate_rate": 0.3058712121212121,
+            "count": 264,
+            "diversity_pairwise_ADE_m": 4.085731003433466,
+            "minADE_m": 1.1677151426221386,
+            "minFDE_m": 2.1798819720138316,
+            "route_departure_candidate_rate": 0.002840909090909091
+          },
+          "unknown": {
+            "collision_candidate_rate": 0.11956521739130435,
+            "count": 253,
+            "diversity_pairwise_ADE_m": 1.652708313033986,
+            "minADE_m": 0.8126177075116531,
+            "minFDE_m": 1.1869961569056269,
+            "route_departure_candidate_rate": 0.0
+          }
+        },
+        "initial_speed_mps": {
+          "10.0": {
+            "collision_candidate_rate": 0.271476833976834,
+            "count": 518,
+            "diversity_pairwise_ADE_m": 2.4740336065874597,
+            "minADE_m": 0.8486408555168212,
+            "minFDE_m": 1.231344418458166,
+            "route_departure_candidate_rate": 0.28354247104247104
+          },
+          "12.0": {
+            "collision_candidate_rate": 0.07936507936507936,
+            "count": 63,
+            "diversity_pairwise_ADE_m": 1.374963242146704,
+            "minADE_m": 0.814718213109743,
+            "minFDE_m": 1.3997927761326234,
+            "route_departure_candidate_rate": 0.0
+          },
+          "12.5": {
+            "collision_candidate_rate": 0.31269113149847094,
+            "count": 654,
+            "diversity_pairwise_ADE_m": 2.894157263094314,
+            "minADE_m": 0.9777430028623306,
+            "minFDE_m": 1.5155926152197958,
+            "route_departure_candidate_rate": 0.3094418960244648
+          },
+          "14.0": {
+            "collision_candidate_rate": 0.04583333333333333,
+            "count": 30,
+            "diversity_pairwise_ADE_m": 1.5532473598917325,
+            "minADE_m": 0.6648033708333969,
+            "minFDE_m": 0.7919619229932626,
+            "route_departure_candidate_rate": 0.0
+          },
+          "15.0": {
+            "collision_candidate_rate": 0.31444759206798867,
+            "count": 353,
+            "diversity_pairwise_ADE_m": 2.0486062016053173,
+            "minADE_m": 0.6597229156843664,
+            "minFDE_m": 0.6968697906384724,
+            "route_departure_candidate_rate": 0.4143059490084986
+          },
+          "8.0": {
+            "collision_candidate_rate": 0.2979452054794521,
+            "count": 730,
+            "diversity_pairwise_ADE_m": 2.424900767594984,
+            "minADE_m": 1.0780827341167485,
+            "minFDE_m": 1.6025706005187017,
+            "route_departure_candidate_rate": 0.2547945205479452
+          }
+        },
+        "maneuver_type": {
+          "pass_left": {
+            "collision_candidate_rate": 0.34874078624078625,
+            "count": 814,
+            "diversity_pairwise_ADE_m": 2.5025254118940463,
+            "minADE_m": 1.0303314884515886,
+            "minFDE_m": 1.592676615054177,
+            "route_departure_candidate_rate": 0.4863329238329238
+          },
+          "pass_right": {
+            "collision_candidate_rate": 0.34657996146435455,
+            "count": 1038,
+            "diversity_pairwise_ADE_m": 2.365514882210362,
+            "minADE_m": 1.0046677532424586,
+            "minFDE_m": 1.4733029216885036,
+            "route_departure_candidate_rate": 0.2751685934489403
+          },
+          "safe_stop": {
+            "collision_candidate_rate": 0.10743243243243243,
+            "count": 555,
+            "diversity_pairwise_ADE_m": 3.2517208343824824,
+            "minADE_m": 0.6376141847119675,
+            "minFDE_m": 0.6579635725524444,
+            "route_departure_candidate_rate": 0.0
+          }
+        },
+        "peak_scale": {
+          "0.3": {
+            "collision_candidate_rate": 0.31859756097560976,
+            "count": 82,
+            "diversity_pairwise_ADE_m": 2.734739207639927,
+            "minADE_m": 0.9970567540788069,
+            "minFDE_m": 1.4701827482729242,
+            "route_departure_candidate_rate": 0.019817073170731708
+          },
+          "0.4": {
+            "collision_candidate_rate": 0.29952830188679247,
+            "count": 318,
+            "diversity_pairwise_ADE_m": 2.7253666196323043,
+            "minADE_m": 0.827230655547208,
+            "minFDE_m": 1.1743993216498796,
+            "route_departure_candidate_rate": 0.342374213836478
+          },
+          "0.5": {
+            "collision_candidate_rate": 0.2942528735632184,
+            "count": 435,
+            "diversity_pairwise_ADE_m": 2.546187678596069,
+            "minADE_m": 0.8053572858801519,
+            "minFDE_m": 1.1433584301743185,
+            "route_departure_candidate_rate": 0.30833333333333335
+          },
+          "0.6": {
+            "collision_candidate_rate": 0.3118421052631579,
+            "count": 285,
+            "diversity_pairwise_ADE_m": 3.0749076681178913,
+            "minADE_m": 1.2277152623000898,
+            "minFDE_m": 2.100503555018651,
+            "route_departure_candidate_rate": 0.2793859649122807
+          },
+          "0.7": {
+            "collision_candidate_rate": 0.23397435897435898,
+            "count": 273,
+            "diversity_pairwise_ADE_m": 2.274171106571898,
+            "minADE_m": 0.6912968224357992,
+            "minFDE_m": 0.8298263050233706,
+            "route_departure_candidate_rate": 0.2367216117216117
+          },
+          "0.85": {
+            "collision_candidate_rate": 0.2689655172413793,
+            "count": 435,
+            "diversity_pairwise_ADE_m": 2.288304823260198,
+            "minADE_m": 0.9872085815188528,
+            "minFDE_m": 1.4663203985023516,
+            "route_departure_candidate_rate": 0.2591954022988506
+          },
+          "1.0": {
+            "collision_candidate_rate": 0.309375,
+            "count": 520,
+            "diversity_pairwise_ADE_m": 2.1341674556812413,
+            "minADE_m": 0.974974584278579,
+            "minFDE_m": 1.3508480800118727,
+            "route_departure_candidate_rate": 0.34591346153846153
+          }
+        }
+      },
+      "overall": {
+        "collision_candidate_rate": 0.28960817717206133,
+        "count": 2348,
+        "diversity_pairwise_ADE_m": 2.4705638470353475,
+        "minADE_m": 0.9242733478374792,
+        "minFDE_m": 1.344485245389805,
+        "route_departure_candidate_rate": 0.29024701873935266
+      },
+      "screening_note": "Collision and route checks are conservative geometric initial screens, not closed-loop metrics.",
+      "split": "test"
+    }
+  },
+  "exported_weights": {
+    "ema_state_dict": {
+      "path": "/home/ljt23/research_ca/08_flow_planner_sft/runs/sft_nodyn_v1/checkpoints/ema.pth",
+      "sha256": "6e61b64282973275c2fc2bcb507d5633b348bc7439978101078203b9e4359ea5"
+    },
+    "model": {
+      "path": "/home/ljt23/research_ca/08_flow_planner_sft/runs/sft_nodyn_v1/checkpoints/model.pth",
+      "sha256": "9777d1fc050a58502e9ffc96fd7a5b450eadfe5522db454e9f0da23717ebb27e"
+    }
+  },
+  "history": [
+    {
+      "elapsed_seconds": 282.44785618782043,
+      "epoch": 0,
+      "lr": {
+        "decoder": 9.938441702975689e-06,
+        "encoder": 2.981532510892707e-06
+      },
+      "train": {
+        "consistency_loss": 0.00023039003169530032,
+        "ego_planning_loss": 0.08797970066571834,
+        "gradient_norm": 3.0467110186233346,
+        "total_loss": 0.08809489565817029
+      },
+      "validation": {
+        "consistency_loss": 0.00022512666698174018,
+        "ego_planning_loss": 0.13651164403010796,
+        "total_loss": 0.13662420767713424
+      }
+    },
+    {
+      "elapsed_seconds": 356.113436460495,
+      "epoch": 1,
+      "lr": {
+        "decoder": 9.755282581475769e-06,
+        "encoder": 2.9265847744427307e-06
+      },
+      "train": {
+        "consistency_loss": 0.00021567538608765232,
+        "ego_planning_loss": 0.04465468074136636,
+        "gradient_norm": 2.1300627509628214,
+        "total_loss": 0.044762518404492
+      },
+      "validation": {
+        "consistency_loss": 0.00017886486959869355,
+        "ego_planning_loss": 0.05318636077322013,
+        "total_loss": 0.053275793178280025
+      }
+    },
+    {
+      "elapsed_seconds": 408.6969792842865,
+      "epoch": 2,
+      "lr": {
+        "decoder": 9.45503262094184e-06,
+        "encoder": 2.836509786282552e-06
+      },
+      "train": {
+        "consistency_loss": 0.0002058841581421455,
+        "ego_planning_loss": 0.04072705810828553,
+        "gradient_norm": 1.6648630555329462,
+        "total_loss": 0.04083000013028042
+      },
+      "validation": {
+        "consistency_loss": 0.0001713995621274161,
+        "ego_planning_loss": 0.04121444490826221,
+        "total_loss": 0.041300144630137335
+      }
+    },
+    {
+      "elapsed_seconds": 463.3700647354126,
+      "epoch": 3,
+      "lr": {
+        "decoder": 9.045084971874738e-06,
+        "encoder": 2.7135254915624216e-06
+      },
+      "train": {
+        "consistency_loss": 0.00019848243042523356,
+        "ego_planning_loss": 0.03279736369420908,
+        "gradient_norm": 1.5042487371666162,
+        "total_loss": 0.03289660489845195
+      },
+      "validation": {
+        "consistency_loss": 0.00017336354608089554,
+        "ego_planning_loss": 0.037229995914656276,
+        "total_loss": 0.037316677757550196
+      }
+    },
+    {
+      "elapsed_seconds": 516.6449072360992,
+      "epoch": 4,
+      "lr": {
+        "decoder": 8.535533905932739e-06,
+        "encoder": 2.5606601717798217e-06
+      },
+      "train": {
+        "consistency_loss": 0.0001938190896050567,
+        "ego_planning_loss": 0.037173090396433385,
+        "gradient_norm": 1.6986730143303153,
+        "total_loss": 0.03726999994108877
+      },
+      "validation": {
+        "consistency_loss": 0.00016994404177163235,
+        "ego_planning_loss": 0.034069889494957595,
+        "total_loss": 0.03415486153756127
+      }
+    },
+    {
+      "elapsed_seconds": 568.4642403125763,
+      "epoch": 5,
+      "lr": {
+        "decoder": 7.938926261462368e-06,
+        "encoder": 2.38167787843871e-06
+      },
+      "train": {
+        "consistency_loss": 0.0001814522497618806,
+        "ego_planning_loss": 0.029218896426912527,
+        "gradient_norm": 1.3277603470963248,
+        "total_loss": 0.0293096225624943
+      },
+      "validation": {
+        "consistency_loss": 0.00016563380486698582,
+        "ego_planning_loss": 0.030560203351206367,
+        "total_loss": 0.03064302023396941
+      }
+    },
+    {
+      "elapsed_seconds": 619.8089282512665,
+      "epoch": 6,
+      "lr": {
+        "decoder": 7.269952498697736e-06,
+        "encoder": 2.1809857496093206e-06
+      },
+      "train": {
+        "consistency_loss": 0.00017274279554657518,
+        "ego_planning_loss": 0.027988736556532483,
+        "gradient_norm": 1.5429608651243327,
+        "total_loss": 0.0280751080061939
+      },
+      "validation": {
+        "consistency_loss": 0.0001604155835733506,
+        "ego_planning_loss": 0.028654056913264375,
+        "total_loss": 0.028734264840852626
+      }
+    },
+    {
+      "elapsed_seconds": 671.2393834590912,
+      "epoch": 7,
+      "lr": {
+        "decoder": 6.5450849718747394e-06,
+        "encoder": 1.9635254915624216e-06
+      },
+      "train": {
+        "consistency_loss": 0.00017437925823770802,
+        "ego_planning_loss": 0.026647503315009997,
+        "gradient_norm": 1.4192580262425056,
+        "total_loss": 0.02673469288008368
+      },
+      "validation": {
+        "consistency_loss": 0.0001519747164538445,
+        "ego_planning_loss": 0.027649979406407635,
+        "total_loss": 0.027725966878826756
+      }
+    },
+    {
+      "elapsed_seconds": 720.1191391944885,
+      "epoch": 8,
+      "lr": {
+        "decoder": 5.7821723252011565e-06,
+        "encoder": 1.7346516975603467e-06
+      },
+      "train": {
+        "consistency_loss": 0.00016008510161653964,
+        "ego_planning_loss": 0.027319723303459657,
+        "gradient_norm": 1.3814984362785454,
+        "total_loss": 0.02739976589422481
+      },
+      "validation": {
+        "consistency_loss": 0.00014426434691939156,
+        "ego_planning_loss": 0.02537756505111723,
+        "total_loss": 0.02544969717928172
+      }
+    },
+    {
+      "elapsed_seconds": 760.6672084331512,
+      "epoch": 9,
+      "lr": {
+        "decoder": 5.000000000000001e-06,
+        "encoder": 1.5000000000000002e-06
+      },
+      "train": {
+        "consistency_loss": 0.00015784635450591942,
+        "ego_planning_loss": 0.025100649842528713,
+        "gradient_norm": 1.2556567050132126,
+        "total_loss": 0.0251795730309696
+      },
+      "validation": {
+        "consistency_loss": 0.00013775726510672402,
+        "ego_planning_loss": 0.02493801894047169,
+        "total_loss": 0.025006897706103873
+      }
+    },
+    {
+      "elapsed_seconds": 801.1774044036865,
+      "epoch": 10,
+      "lr": {
+        "decoder": 4.217827674798848e-06,
+        "encoder": 1.2653483024396542e-06
+      },
+      "train": {
+        "consistency_loss": 0.0001573689500107563,
+        "ego_planning_loss": 0.021970393746228164,
+        "gradient_norm": 1.1817558233001408,
+        "total_loss": 0.02204907822712179
+      },
+      "validation": {
+        "consistency_loss": 0.00013563720440005643,
+        "ego_planning_loss": 0.02386640175143026,
+        "total_loss": 0.0239342204114193
+      }
+    },
+    {
+      "elapsed_seconds": 846.7738046646118,
+      "epoch": 11,
+      "lr": {
+        "decoder": 3.454915028125264e-06,
+        "encoder": 1.0364745084375791e-06
+      },
+      "train": {
+        "consistency_loss": 0.0001596220301540836,
+        "ego_planning_loss": 0.020984335346413696,
+        "gradient_norm": 1.348292065246584,
+        "total_loss": 0.021064146330438533
+      },
+      "validation": {
+        "consistency_loss": 0.00013458556661783536,
+        "ego_planning_loss": 0.023275779009276843,
+        "total_loss": 0.023343071870101754
+      }
+    },
+    {
+      "elapsed_seconds": 890.9050488471985,
+      "epoch": 12,
+      "lr": {
+        "decoder": 2.7300475013022666e-06,
+        "encoder": 8.1901425039068e-07
+      },
+      "train": {
+        "consistency_loss": 0.00015649914886446694,
+        "ego_planning_loss": 0.020969447002433125,
+        "gradient_norm": 1.513348446257485,
+        "total_loss": 0.021047696574234546
+      },
+      "validation": {
+        "consistency_loss": 0.00013237306478106018,
+        "ego_planning_loss": 0.020865676507329532,
+        "total_loss": 0.020931863050957917
+      }
+    },
+    {
+      "elapsed_seconds": 936.2688817977905,
+      "epoch": 13,
+      "lr": {
+        "decoder": 2.061073738537635e-06,
+        "encoder": 6.183221215612906e-07
+      },
+      "train": {
+        "consistency_loss": 0.00014852106303519394,
+        "ego_planning_loss": 0.020569108184972568,
+        "gradient_norm": 1.2231631421872429,
+        "total_loss": 0.020643368707593097
+      },
+      "validation": {
+        "consistency_loss": 0.00013199153493021325,
+        "ego_planning_loss": 0.020772364897763372,
+        "total_loss": 0.02083836056847291
+      }
+    },
+    {
+      "elapsed_seconds": 981.2607026100159,
+      "epoch": 14,
+      "lr": {
+        "decoder": 1.4644660940672626e-06,
+        "encoder": 4.393398282201789e-07
+      },
+      "train": {
+        "consistency_loss": 0.0001513850726178705,
+        "ego_planning_loss": 0.01905199832129039,
+        "gradient_norm": 1.1812795925797113,
+        "total_loss": 0.01912769086537506
+      },
+      "validation": {
+        "consistency_loss": 0.00013146724987116786,
+        "ego_planning_loss": 0.020707416447706392,
+        "total_loss": 0.020773150020539886
+      }
+    },
+    {
+      "elapsed_seconds": 1027.2701551914215,
+      "epoch": 15,
+      "lr": {
+        "decoder": 9.549150281252633e-07,
+        "encoder": 2.86474508437579e-07
+      },
+      "train": {
+        "consistency_loss": 0.00015096437054832538,
+        "ego_planning_loss": 0.019918529781632416,
+        "gradient_norm": 1.2610162691508044,
+        "total_loss": 0.019994011966802564
+      },
+      "validation": {
+        "consistency_loss": 0.00013096485298893292,
+        "ego_planning_loss": 0.020367771082298407,
+        "total_loss": 0.020433253410918867
+      }
+    },
+    {
+      "elapsed_seconds": 1068.602537870407,
+      "epoch": 16,
+      "lr": {
+        "decoder": 5.449673790581611e-07,
+        "encoder": 1.6349021371744834e-07
+      },
+      "train": {
+        "consistency_loss": 0.00015175157627195536,
+        "ego_planning_loss": 0.01853690213021125,
+        "gradient_norm": 1.1916538358275028,
+        "total_loss": 0.01861277792646291
+      },
+      "validation": {
+        "consistency_loss": 0.00013094413483255563,
+        "ego_planning_loss": 0.02007063385514767,
+        "total_loss": 0.020136105862065934
+      }
+    },
+    {
+      "elapsed_seconds": 1109.5269138813019,
+      "epoch": 17,
+      "lr": {
+        "decoder": 2.447174185242324e-07,
+        "encoder": 7.341522555726971e-08
+      },
+      "train": {
+        "consistency_loss": 0.0001497086312135875,
+        "ego_planning_loss": 0.018841595205152342,
+        "gradient_norm": 1.1348716118470394,
+        "total_loss": 0.018916449558432767
+      },
+      "validation": {
+        "consistency_loss": 0.00013062382392342863,
+        "ego_planning_loss": 0.019668320352643813,
+        "total_loss": 0.019733632261163123
+      }
+    },
+    {
+      "elapsed_seconds": 1149.8268163204193,
+      "epoch": 18,
+      "lr": {
+        "decoder": 6.155829702431172e-08,
+        "encoder": 1.8467489107293514e-08
+      },
+      "train": {
+        "consistency_loss": 0.00015076997999633295,
+        "ego_planning_loss": 0.017286729298283916,
+        "gradient_norm": 1.1226014690356774,
+        "total_loss": 0.017362114267730294
+      },
+      "validation": {
+        "consistency_loss": 0.0001305200243542561,
+        "ego_planning_loss": 0.0192855766196788,
+        "total_loss": 0.01935083653249984
+      }
+    },
+    {
+      "elapsed_seconds": 1191.013741493225,
+      "epoch": 19,
+      "lr": {
+        "decoder": 0.0,
+        "encoder": 0.0
+      },
+      "train": {
+        "consistency_loss": 0.0001527476533471702,
+        "ego_planning_loss": 0.018024027562129338,
+        "gradient_norm": 1.0593988964726402,
+        "total_loss": 0.018100401343064346
+      },
+      "validation": {
+        "consistency_loss": 0.00013050774980153762,
+        "ego_planning_loss": 0.018989169992010137,
+        "total_loss": 0.01905442387538781
+      }
+    }
+  ],
+  "model_selection": {
+    "reason": "Epoch 20 improves validation loss over epoch 10 and retains safe stop/pass completion in the same two representative cases. Both candidates fail the low-adhesion road-boundary case; this is a research baseline with an unresolved closed-loop failure.",
+    "safety_validated": false,
+    "selected_checkpoint": "08_flow_planner_sft/runs/sft_nodyn_v1/checkpoints/best.pth",
+    "selected_research_baseline_epoch": 20
+  },
+  "pretrained_load": {
+    "missing_keys": [],
+    "path": "01_flow_planner/checkpoints/model.pth",
+    "source": "flat_state_dict",
+    "tensor_count": 338,
+    "unexpected_keys": []
+  },
+  "provenance": {
+    "cuda_runtime": "12.1",
+    "device": "NVIDIA GeForce RTX 4090",
+    "model_config_sha256": "2914c4f174e7fba8baf9ee7d42300c640a285f9d6fa13d36b78f0a3cbb9a03fe",
+    "pretrained_checkpoint_sha256": "9231b4c02968c9e42dd2881ad3e7dd4bd362796f7b2c0158e0458c4ab3bde88e",
+    "torch_version": "2.3.0+cu121"
+  }
+}

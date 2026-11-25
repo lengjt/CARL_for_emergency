@@ -2,6 +2,10 @@
 from __future__ import annotations
 
 import json
+import os
+import tempfile
+import warnings
+from zipfile import BadZipFile
 from functools import lru_cache
 from pathlib import Path
 
@@ -218,20 +222,25 @@ class ExpertFlowDataset(Dataset):
         record = self.records[index]
         cache = self.cache_path(record)
         if cache is not None and cache.exists():
-            sample = _sample_from_npz(cache)
-            validate_shapes(sample)
-            return sample
+            try:
+                sample = _sample_from_npz(cache)
+                validate_shapes(sample)
+                return sample
+            except (BadZipFile, EOFError, OSError) as error:
+                warnings.warn(f"Rebuilding incomplete derived cache {cache}: {error}")
         sample, _ = self.adapt(record)
         if cache is not None:
             cache.parent.mkdir(parents=True, exist_ok=True)
-            np.savez_compressed(
-                cache,
-                **{
+            # Weighted sampling can send the same solution to two workers.
+            # Publish only complete ZIP archives to readers.
+            with tempfile.NamedTemporaryFile(dir=cache.parent, suffix=".npz", delete=False) as stream:
+                temporary = Path(stream.name)
+                np.savez_compressed(stream, **{
                     key: value.detach().cpu().numpy()
                     for key, value in sample.__dict__.items()
                     if isinstance(value, torch.Tensor)
-                },
-            )
+                })
+            os.replace(temporary, cache)
         return sample
 
 

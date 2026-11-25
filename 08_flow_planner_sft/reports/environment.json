@@ -1,13 +1,16 @@
 {
   "checked_date": "2026-11-25",
-  "gpu_formal_training_available": false,
-  "nvidia_smi": "failed: could not communicate with the NVIDIA driver",
+  "gpu_formal_training_available": true,
+  "nvidia_smi": "available outside the execution sandbox",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "gpu_memory_mib": 24564,
+  "driver_version": "595.99.02",
   "python": "3.9.25 (repository virtual environment)",
   "pytorch": "2.3.0+cu121",
   "pytorch_cuda_runtime": "12.1",
-  "torch_cuda_available": false,
-  "torch_cuda_device_count": 0,
-  "formal_sft_nodyn_training_run": false,
-  "closed_loop_comparison_run": false,
-  "reason": "No CUDA device/driver is visible in this execution environment. CPU adapter, model, overfit, checkpoint, and offline-evaluation smoke checks were completed instead."
+  "torch_cuda_available": true,
+  "torch_cuda_device_count": 1,
+  "formal_sft_nodyn_training_run": true,
+  "closed_loop_comparison_run": true,
+  "reason": "The sandbox hides NVIDIA device nodes. Approved host execution successfully runs CUDA; no driver or PyTorch installation change was required. Training uses host execution."
 }

@@ -14,6 +14,7 @@ import torch
 import yaml
 from shapely.affinity import rotate, translate
 from shapely.geometry import box
+from flow_sft.index import sha256
 
 
 def inference_checkpoint(checkpoint: Path, output_root: Path, prefer_ema: bool) -> Path:
@@ -120,7 +121,7 @@ def main() -> None:
     if not torch.cuda.is_available():
         raise RuntimeError("CUDA is unavailable; representative LQR + OCD comparison was not run")
     configs = args.scenario_config or [Path("04_nuplan_static_obstacle/config_three_lane_flow_ocd.yaml")]
-    runner = Path("04_nuplan_static_obstacle/run_three_lane_flow_ocd.py").resolve()
+    runner = Path("08_flow_planner_sft/scripts/run_closed_loop_case.py").resolve()
     args.output_dir.mkdir(parents=True, exist_ok=True)
     comparisons = []
     for case_index, config_path in enumerate(configs):
@@ -131,9 +132,13 @@ def main() -> None:
         )
         comparisons.append(
             {"case": str(config_path), "official": official["comparison_metrics"],
-             "sft_nodyn": sft["comparison_metrics"]}
+             "sft_nodyn": sft["comparison_metrics"],
+             "official_checkpoint_sha256": official["checkpoint_sha256"],
+             "sft_ema_inference_checkpoint_sha256": sft["checkpoint_sha256"]}
         )
-    report = {"chain": "Flow Planner -> unchanged nuPlan LQR -> OCD double-track MF5.2", "comparisons": comparisons}
+    report = {"chain": "Flow Planner -> unchanged nuPlan LQR -> OCD double-track MF5.2", "comparisons": comparisons,
+              "sft_training_checkpoint": str(args.sft_checkpoint),
+              "sft_training_checkpoint_sha256": sha256(args.sft_checkpoint)}
     (args.output_dir / "comparison.json").write_text(json.dumps(report, indent=2, sort_keys=True) + "\n")
     print(json.dumps(report, indent=2, sort_keys=True))
 
