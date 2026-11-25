@@ -1,0 +1,378 @@
+[
+  {
+    "case_a": "case_00",
+    "case_b": "case_03",
+    "first_normalized_history_difference_time_s": 0.099894,
+    "initial_all_input_fingerprints_equal": true,
+    "initial_raw_output_max_abs_difference": 0.0,
+    "interpretation": "In this static-obstacle setup, each history is tiled current-frame object geometry, not ego-relative motion history. Between-rollout differences reflect realized current position/heading, not explicit ego speed or a measured peak scale.",
+    "model": "official",
+    "normalized_history_rms_difference_at_times": {
+      "0": 0.0,
+      "0.5": 0.0011468175306627165,
+      "1": 0.010834457772150592,
+      "2": 0.1112716020550776,
+      "3": 0.6747155534078023,
+      "5": 0.6978303388515003
+    },
+    "observed_query_velocity_at_times": {
+      "0": [
+        8.0,
+        8.0
+      ],
+      "0.5": [
+        8.771660333394795,
+        9.21799908427075
+      ],
+      "1": [
+        9.555750424446368,
+        10.747304581017184
+      ],
+      "2": [
+        11.048916164088105,
+        12.909153645344357
+      ],
+      "3": [
+        6.610970301073448,
+        13.102046100927025
+      ],
+      "5": [
+        -5.927957838993162,
+        8.073898787693102
+      ]
+    },
+    "within_history_time_variation_max": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "case_a": "case_00",
+    "case_b": "case_03",
+    "first_normalized_history_difference_time_s": 0.099894,
+    "initial_all_input_fingerprints_equal": true,
+    "initial_raw_output_max_abs_difference": 0.0,
+    "interpretation": "In this static-obstacle setup, each history is tiled current-frame object geometry, not ego-relative motion history. Between-rollout differences reflect realized current position/heading, not explicit ego speed or a measured peak scale.",
+    "model": "sft_nodyn",
+    "normalized_history_rms_difference_at_times": {
+      "0": 0.0,
+      "0.5": 0.002344520319265877,
+      "1": 0.01622376741083724,
+      "2": 0.22816868309505237,
+      "3": 0.8872272009223695,
+      "5": 0.8586530316622816
+    },
+    "observed_query_velocity_at_times": {
+      "0": [
+        8.0,
+        8.0
+      ],
+      "0.5": [
+        8.756748792577307,
+        9.460067067184806
+      ],
+      "1": [
+        9.540128947946366,
+        11.163689983339946
+      ],
+      "2": [
+        10.325514408152753,
+        10.102208611245128
+      ],
+      "3": [
+        3.035461979896135,
+        8.997956489762764
+      ],
+      "5": [
+        -4.649773741652162,
+        2.570350943836177
+      ]
+    },
+    "within_history_time_variation_max": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "case_a": "case_02",
+    "case_b": "case_04",
+    "first_normalized_history_difference_time_s": 0.099894,
+    "initial_all_input_fingerprints_equal": true,
+    "initial_raw_output_max_abs_difference": 0.0,
+    "interpretation": "In this static-obstacle setup, each history is tiled current-frame object geometry, not ego-relative motion history. Between-rollout differences reflect realized current position/heading, not explicit ego speed or a measured peak scale.",
+    "model": "official",
+    "normalized_history_rms_difference_at_times": {
+      "0": 0.0,
+      "0.5": 1.5306498546181846e-06,
+      "1": 4.782338689253797e-06,
+      "2": 1.2480463310217008e-05,
+      "3": 1.1294947688779274e-05,
+      "5": 1.2248304976997404e-05
+    },
+    "observed_query_velocity_at_times": {
+      "0": [
+        10.0,
+        10.0
+      ],
+      "0.5": [
+        10.250138441955333,
+        10.249685161672298
+      ],
+      "1": [
+        10.801627677708915,
+        10.800767971538265
+      ],
+      "2": [
+        11.996543324666801,
+        11.996929556540415
+      ],
+      "3": [
+        12.823440646470402,
+        12.823681125154847
+      ],
+      "5": [
+        12.407620582065054,
+        12.407828321918638
+      ]
+    },
+    "within_history_time_variation_max": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "case_a": "case_02",
+    "case_b": "case_04",
+    "first_normalized_history_difference_time_s": 0.099894,
+    "initial_all_input_fingerprints_equal": true,
+    "initial_raw_output_max_abs_difference": 0.0,
+    "interpretation": "In this static-obstacle setup, each history is tiled current-frame object geometry, not ego-relative motion history. Between-rollout differences reflect realized current position/heading, not explicit ego speed or a measured peak scale.",
+    "model": "sft_nodyn",
+    "normalized_history_rms_difference_at_times": {
+      "0": 0.0,
+      "0.5": 0.001966376222040809,
+      "1": 0.043200061423635895,
+      "2": 0.09707632189741708,
+      "3": 0.05475777125071679,
+      "5": 0.043713088874651855
+    },
+    "observed_query_velocity_at_times": {
+      "0": [
+        10.0,
+        10.0
+      ],
+      "0.5": [
+        11.353102409387025,
+        11.041377876386875
+      ],
+      "1": [
+        12.411933319845705,
+        12.166539608624781
+      ],
+      "2": [
+        10.77761194480199,
+        10.288393704389147
+      ],
+      "3": [
+        9.796703029838005,
+        9.508570215713423
+      ],
+      "5": [
+        7.518070676114805,
+        7.247967311716307
+      ]
+    },
+    "within_history_time_variation_max": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "case_a": "case_05",
+    "case_b": "case_06",
+    "first_normalized_history_difference_time_s": 0.099894,
+    "initial_all_input_fingerprints_equal": true,
+    "initial_raw_output_max_abs_difference": 0.0,
+    "interpretation": "In this static-obstacle setup, each history is tiled current-frame object geometry, not ego-relative motion history. Between-rollout differences reflect realized current position/heading, not explicit ego speed or a measured peak scale.",
+    "model": "official",
+    "normalized_history_rms_difference_at_times": {
+      "0": 0.0,
+      "0.5": 0.0009487239048549354,
+      "1": 0.005257600439874073,
+      "2": 0.02356571429212289,
+      "3": 0.06225781910471435,
+      "5": 0.8808382651266896
+    },
+    "observed_query_velocity_at_times": {
+      "0": [
+        8.0,
+        8.0
+      ],
+      "0.5": [
+        8.744876267886463,
+        9.054594213493079
+      ],
+      "1": [
+        9.529060601111347,
+        10.193779149546994
+      ],
+      "2": [
+        11.086340607162482,
+        12.45466029085568
+      ],
+      "3": [
+        11.951322921981243,
+        11.717840481348137
+      ],
+      "5": [
+        -7.436389985421222,
+        11.4276522789612
+      ]
+    },
+    "within_history_time_variation_max": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "case_a": "case_05",
+    "case_b": "case_06",
+    "first_normalized_history_difference_time_s": 0.19980599999999998,
+    "initial_all_input_fingerprints_equal": true,
+    "initial_raw_output_max_abs_difference": 0.0,
+    "interpretation": "In this static-obstacle setup, each history is tiled current-frame object geometry, not ego-relative motion history. Between-rollout differences reflect realized current position/heading, not explicit ego speed or a measured peak scale.",
+    "model": "sft_nodyn",
+    "normalized_history_rms_difference_at_times": {
+      "0": 0.0,
+      "0.5": 1.0331643972770708e-05,
+      "1": 0.00023373297413541464,
+      "2": 0.0007113341586630775,
+      "3": 0.0014603062554223694,
+      "5": 0.0017278295937487697
+    },
+    "observed_query_velocity_at_times": {
+      "0": [
+        8.0,
+        8.0
+      ],
+      "0.5": [
+        8.10724127326092,
+        8.121383027676611
+      ],
+      "1": [
+        8.308522467785233,
+        8.300362004603816
+      ],
+      "2": [
+        7.783668175664024,
+        7.720973407170871
+      ],
+      "3": [
+        7.810794354041146,
+        7.801964187020121
+      ],
+      "5": [
+        7.292162614326366,
+        7.30272270507281
+      ]
+    },
+    "within_history_time_variation_max": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "case_a": "case_07",
+    "case_b": "case_08",
+    "first_normalized_history_difference_time_s": 0.099894,
+    "initial_all_input_fingerprints_equal": true,
+    "initial_raw_output_max_abs_difference": 0.0,
+    "interpretation": "In this static-obstacle setup, each history is tiled current-frame object geometry, not ego-relative motion history. Between-rollout differences reflect realized current position/heading, not explicit ego speed or a measured peak scale.",
+    "model": "official",
+    "normalized_history_rms_difference_at_times": {
+      "0": 0.0,
+      "0.5": 0.00013111742716997294,
+      "1": 7.1347739794404e-05,
+      "2": 0.0002826269383970086,
+      "3": 0.0004874727746628904,
+      "5": 0.0006685653789102728
+    },
+    "observed_query_velocity_at_times": {
+      "0": [
+        15.0,
+        15.0
+      ],
+      "0.5": [
+        13.689661117734577,
+        13.690570566961949
+      ],
+      "1": [
+        13.309777037909837,
+        13.294633843996737
+      ],
+      "2": [
+        13.367521937366048,
+        13.356199401768372
+      ],
+      "3": [
+        13.225607495439391,
+        13.213879760195635
+      ],
+      "5": [
+        11.261334367293088,
+        11.188229266394385
+      ]
+    },
+    "within_history_time_variation_max": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "case_a": "case_07",
+    "case_b": "case_08",
+    "first_normalized_history_difference_time_s": 0.099894,
+    "initial_all_input_fingerprints_equal": true,
+    "initial_raw_output_max_abs_difference": 0.0,
+    "interpretation": "In this static-obstacle setup, each history is tiled current-frame object geometry, not ego-relative motion history. Between-rollout differences reflect realized current position/heading, not explicit ego speed or a measured peak scale.",
+    "model": "sft_nodyn",
+    "normalized_history_rms_difference_at_times": {
+      "0": 0.0,
+      "0.5": 0.0012939958032404176,
+      "1": 0.005289703806678941,
+      "2": 0.0284110921249545,
+      "3": 0.08868601768634332,
+      "5": 0.2687614853106185
+    },
+    "observed_query_velocity_at_times": {
+      "0": [
+        15.0,
+        15.0
+      ],
+      "0.5": [
+        13.771043610077058,
+        13.455346811247278
+      ],
+      "1": [
+        12.666609984426103,
+        11.811015285684194
+      ],
+      "2": [
+        10.202905401713041,
+        8.392687507587286
+      ],
+      "3": [
+        8.679993671115188,
+        4.490942351566491
+      ],
+      "5": [
+        7.305953772856859,
+        1.6210266495106376
+      ]
+    },
+    "within_history_time_variation_max": [
+      0.0,
+      0.0
+    ]
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "public_is_in_layer_comparison_points": 399,
+  "mismatches": [],
+  "geometry": {
+    "source": "NuPlanMap._get_vector_map_layer(DRIVABLE_AREA), same as public is_in_layer",
+    "drivable_components": 195,
+    "repaired_invalid_polygons": 0,
+    "successor_lane_and_connector_objects": 43,
+    "query_radius_m": 500.0,
+    "origin_global": [
+      664483.7621428416,
+      3996513.6051638257,
+      1.5816214257664747
+    ],
+    "drivable_area_m2": 76567.74020024833,
+    "old_corridor_area_m2": 1714.0265658383264,
+    "corridor_area_m2": 5738.425833185331,
+    "note": "Drivable includes road_segments, intersections, generic_drivable_areas and car_parks; successor corridor separately constrains allowed initial-direction lane connectivity."
+  },
+  "existing_rollout_geometry_audit": [
+    {
+      "case_id": "case_00",
+      "after_old_check_disabled_samples": 0,
+      "old_finite_corridor_departures_after_disabled": 0,
+      "extended_corridor_departures_after_disabled": 0,
+      "map_drivable_departures_full": 23
+    },
+    {
+      "case_id": "case_01",
+      "after_old_check_disabled_samples": 0,
+      "old_finite_corridor_departures_after_disabled": 0,
+      "extended_corridor_departures_after_disabled": 0,
+      "map_drivable_departures_full": 0
+    },
+    {
+      "case_id": "case_02",
+      "after_old_check_disabled_samples": 72,
+      "old_finite_corridor_departures_after_disabled": 33,
+      "extended_corridor_departures_after_disabled": 6,
+      "map_drivable_departures_full": 0
+    }
+  ]
+}

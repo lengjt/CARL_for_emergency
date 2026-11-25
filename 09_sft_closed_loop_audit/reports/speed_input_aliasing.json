@@ -1,0 +1,153 @@
+{
+  "data_splits": [
+    "train",
+    "validation"
+  ],
+  "checks": [
+    {
+      "episode_a": "episode_82fae83a2be245c0",
+      "episode_b": "episode_2551ea6acf3e1004",
+      "speed_a_mps": 8.0,
+      "speed_b_mps": 15.0,
+      "peak_scale": 0.7,
+      "effective_encoder_max_differences": {
+        "neighbor_past": 0.0,
+        "lanes": 0.0,
+        "lanes_speedlimit": 0.0,
+        "lanes_has_speedlimit": 0.0,
+        "routes": 0.0,
+        "map_objects": 0.0
+      },
+      "ego_current_velocity_difference_mps": -7.0,
+      "effective_inputs_identical": true,
+      "expert_reference_xy_rms_m": 4.050555229187012
+    },
+    {
+      "episode_a": "episode_051ddccc5d6f4b8f",
+      "episode_b": "episode_6f1702223178ea48",
+      "speed_a_mps": 8.0,
+      "speed_b_mps": 15.0,
+      "peak_scale": 1.0,
+      "effective_encoder_max_differences": {
+        "neighbor_past": 0.0,
+        "lanes": 0.0,
+        "lanes_speedlimit": 0.0,
+        "lanes_has_speedlimit": 0.0,
+        "routes": 0.0,
+        "map_objects": 0.0
+      },
+      "ego_current_velocity_difference_mps": -7.0,
+      "effective_inputs_identical": true,
+      "expert_reference_xy_rms_m": 4.050556182861328
+    },
+    {
+      "episode_a": "episode_d2081aed020c4440",
+      "episode_b": "episode_593005139ddca8f2",
+      "speed_a_mps": 8.0,
+      "speed_b_mps": 15.0,
+      "peak_scale": 0.7,
+      "effective_encoder_max_differences": {
+        "neighbor_past": 0.0,
+        "lanes": 0.0,
+        "lanes_speedlimit": 0.0,
+        "lanes_has_speedlimit": 0.0,
+        "routes": 0.0,
+        "map_objects": 0.0
+      },
+      "ego_current_velocity_difference_mps": -7.0,
+      "effective_inputs_identical": true,
+      "expert_reference_xy_rms_m": 4.43526029586792
+    },
+    {
+      "episode_a": "episode_9b9da89da8e66b81",
+      "episode_b": "episode_078e7c1c9516ad5f",
+      "speed_a_mps": 8.0,
+      "speed_b_mps": 15.0,
+      "peak_scale": 0.7,
+      "effective_encoder_max_differences": {
+        "neighbor_past": 0.0,
+        "lanes": 0.0,
+        "lanes_speedlimit": 0.0,
+        "lanes_has_speedlimit": 0.0,
+        "routes": 0.0,
+        "map_objects": 0.0
+      },
+      "ego_current_velocity_difference_mps": -7.0,
+      "effective_inputs_identical": true,
+      "expert_reference_xy_rms_m": 5.495129108428955
+    },
+    {
+      "episode_a": "episode_7bd8fa60dfb56157",
+      "episode_b": "episode_d7f3e475fbda4ca0",
+      "speed_a_mps": 8.0,
+      "speed_b_mps": 15.0,
+      "peak_scale": 1.0,
+      "effective_encoder_max_differences": {
+        "neighbor_past": 0.0,
+        "lanes": 0.0,
+        "lanes_speedlimit": 0.0,
+        "lanes_has_speedlimit": 0.0,
+        "routes": 0.0,
+        "map_objects": 0.0
+      },
+      "ego_current_velocity_difference_mps": -7.0,
+      "effective_inputs_identical": true,
+      "expert_reference_xy_rms_m": 4.094899654388428
+    },
+    {
+      "episode_a": "episode_0944fc74329cac88",
+      "episode_b": "episode_2f32036875423218",
+      "speed_a_mps": 8.0,
+      "speed_b_mps": 15.0,
+      "peak_scale": 0.7,
+      "effective_encoder_max_differences": {
+        "neighbor_past": 0.0,
+        "lanes": 0.0,
+        "lanes_speedlimit": 0.0,
+        "lanes_has_speedlimit": 0.0,
+        "routes": 0.0,
+        "map_objects": 0.0
+      },
+      "ego_current_velocity_difference_mps": -7.0,
+      "effective_inputs_identical": true,
+      "expert_reference_xy_rms_m": 25.88229751586914
+    },
+    {
+      "episode_a": "episode_c532b42b7047425f",
+      "episode_b": "episode_095e850b8c3f8100",
+      "speed_a_mps": 12.5,
+      "speed_b_mps": 15.0,
+      "peak_scale": 1.0,
+      "effective_encoder_max_differences": {
+        "neighbor_past": 0.0,
+        "lanes": 0.0,
+        "lanes_speedlimit": 0.0,
+        "lanes_has_speedlimit": 0.0,
+        "routes": 0.0,
+        "map_objects": 0.0
+      },
+      "ego_current_velocity_difference_mps": -2.5,
+      "effective_inputs_identical": true,
+      "expert_reference_xy_rms_m": 17.199058532714844
+    },
+    {
+      "episode_a": "episode_7e71cdad433a39ad",
+      "episode_b": "episode_09fb99377dffe1f9",
+      "speed_a_mps": 8.0,
+      "speed_b_mps": 12.5,
+      "peak_scale": 1.0,
+      "effective_encoder_max_differences": {
+        "neighbor_past": 0.0,
+        "lanes": 0.0,
+        "lanes_speedlimit": 0.0,
+        "lanes_has_speedlimit": 0.0,
+        "routes": 0.0,
+        "map_objects": 0.0
+      },
+      "ego_current_velocity_difference_mps": -4.5,
+      "effective_inputs_identical": true,
+      "expert_reference_xy_rms_m": 17.6182918548584
+    }
+  ],
+  "note": "Reference maneuvers may differ; trajectory deltas here document data ambiguity and are not a paired same-mode performance estimate."
+}

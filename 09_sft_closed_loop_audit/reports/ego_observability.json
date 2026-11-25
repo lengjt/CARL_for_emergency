@@ -1,0 +1,44 @@
+[
+  {
+    "model": "official",
+    "with_ego_history": false,
+    "baseline_ego_vx_mps": 8.0,
+    "effective_encoder_arguments": [
+      "neighbors",
+      "static",
+      "lanes",
+      "lanes_speed_limit",
+      "lanes_has_speed_limit",
+      "routes"
+    ],
+    "max_absolute_raw_output_changes": {
+      "baseline": 0.0,
+      "existing_ego_vx_set_to_15": 0.0,
+      "existing_ego_history_modified": 0.0,
+      "existing_ego_vy_steering_yaw_modified": 0.0
+    },
+    "raw_static_obstacle_history_max_time_variation": 0.0,
+    "scope": "raw 80-point model output only; nuPlan postprocessing and LQR still consume actual ego history/state. No parameters or model structure were changed."
+  },
+  {
+    "model": "sft_nodyn",
+    "with_ego_history": false,
+    "baseline_ego_vx_mps": 8.0,
+    "effective_encoder_arguments": [
+      "neighbors",
+      "static",
+      "lanes",
+      "lanes_speed_limit",
+      "lanes_has_speed_limit",
+      "routes"
+    ],
+    "max_absolute_raw_output_changes": {
+      "baseline": 0.0,
+      "existing_ego_vx_set_to_15": 0.0,
+      "existing_ego_history_modified": 0.0,
+      "existing_ego_vy_steering_yaw_modified": 0.0
+    },
+    "raw_static_obstacle_history_max_time_variation": 0.0,
+    "scope": "raw 80-point model output only; nuPlan postprocessing and LQR still consume actual ego history/state. No parameters or model structure were changed."
+  }
+]

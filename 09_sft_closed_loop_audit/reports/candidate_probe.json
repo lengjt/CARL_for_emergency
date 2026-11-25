@@ -1,0 +1,1234 @@
+[
+  {
+    "candidate_count": 16,
+    "candidates": [
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.8551178142966264,
+        "first_segment_speed_mps": 10.617880043672448,
+        "max_kinematic_lateral_accel_mps2": 0.8551178142966264,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.6030900251235607,
+        "first_segment_speed_mps": 10.557529820896136,
+        "max_kinematic_lateral_accel_mps2": 0.6030900251235607,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.669288461976263,
+        "first_segment_speed_mps": 10.82307306039989,
+        "max_kinematic_lateral_accel_mps2": 0.669288461976263,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.6996630963695423,
+        "first_segment_speed_mps": 10.074556053883482,
+        "max_kinematic_lateral_accel_mps2": 0.6996630963695423,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.403510464628775,
+        "first_segment_speed_mps": 11.826236736113765,
+        "max_kinematic_lateral_accel_mps2": 1.403510464628775,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 2.5054869910418396,
+        "first_segment_speed_mps": 11.656606527992906,
+        "max_kinematic_lateral_accel_mps2": 2.5054869910418396,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.5023153424767761,
+        "first_segment_speed_mps": 11.516152607684523,
+        "max_kinematic_lateral_accel_mps2": 0.5023153424767761,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.42494145419032053,
+        "first_segment_speed_mps": 11.03595878919954,
+        "max_kinematic_lateral_accel_mps2": 0.42494145419032053,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.5012910732931011,
+        "first_segment_speed_mps": 11.093772429786105,
+        "max_kinematic_lateral_accel_mps2": 0.5012910732931011,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.22795868663829058,
+        "first_segment_speed_mps": 10.79825533315121,
+        "max_kinematic_lateral_accel_mps2": 0.22795868663829058,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.44482552750583715,
+        "first_segment_speed_mps": 10.998090603612459,
+        "max_kinematic_lateral_accel_mps2": 0.44482552750583715,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.3951653589676845,
+        "first_segment_speed_mps": 10.891923296237653,
+        "max_kinematic_lateral_accel_mps2": 0.3951653589676845,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.3553809378650778,
+        "first_segment_speed_mps": 11.648290766282159,
+        "max_kinematic_lateral_accel_mps2": 0.3553809378650778,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.895243052464067,
+        "first_segment_speed_mps": 10.419465844623218,
+        "max_kinematic_lateral_accel_mps2": 0.895243052464067,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.31840970142808733,
+        "first_segment_speed_mps": 11.030537046220017,
+        "max_kinematic_lateral_accel_mps2": 0.31840970142808733,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.49540941326050575,
+        "first_segment_speed_mps": 11.323396611956584,
+        "max_kinematic_lateral_accel_mps2": 0.49540941326050575,
+        "min_body_clearance_m": 0.0
+      }
+    ],
+    "case_id": "case_00",
+    "geometrically_clear_candidates": 0,
+    "model": "official",
+    "note": "Offline probe only; geometry and kinematic acceleration are not a proof of dynamic feasibility. No reranking or controller change was executed.",
+    "sampling_seed": 3402
+  },
+  {
+    "candidate_count": 16,
+    "candidates": [
+      {
+        "collision": true,
+        "corridor_departure": true,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.4266541270053227,
+        "first_segment_speed_mps": 10.411687412543255,
+        "max_kinematic_lateral_accel_mps2": 0.4266541270053227,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": true,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.24273512397333938,
+        "first_segment_speed_mps": 10.373512107107494,
+        "max_kinematic_lateral_accel_mps2": 0.3964058722085275,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.36702313673166537,
+        "first_segment_speed_mps": 10.723938536028216,
+        "max_kinematic_lateral_accel_mps2": 0.36702313673166537,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": true,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.24671427080576458,
+        "first_segment_speed_mps": 9.812774664482589,
+        "max_kinematic_lateral_accel_mps2": 0.24671427080576458,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.630049582262292,
+        "first_segment_speed_mps": 11.793638572016713,
+        "max_kinematic_lateral_accel_mps2": 0.630049582262292,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.5141787223314374,
+        "first_segment_speed_mps": 11.4733467280899,
+        "max_kinematic_lateral_accel_mps2": 1.5141787223314374,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": true,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.3092849771074457,
+        "first_segment_speed_mps": 11.53299096882944,
+        "max_kinematic_lateral_accel_mps2": 0.3092849771074457,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.20951883151016112,
+        "first_segment_speed_mps": 11.09477799147812,
+        "max_kinematic_lateral_accel_mps2": 0.22860132582452156,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.25650415054465686,
+        "first_segment_speed_mps": 10.987402250041706,
+        "max_kinematic_lateral_accel_mps2": 0.25650415054465686,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": true,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.184015401132541,
+        "first_segment_speed_mps": 10.56544915048684,
+        "max_kinematic_lateral_accel_mps2": 0.31647673933534237,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": true,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.30375400384566126,
+        "first_segment_speed_mps": 10.884251716664432,
+        "max_kinematic_lateral_accel_mps2": 0.30375400384566126,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.13793253437031122,
+        "first_segment_speed_mps": 11.23124516537271,
+        "max_kinematic_lateral_accel_mps2": 0.17392408929379954,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.14678029561567468,
+        "first_segment_speed_mps": 11.557141565435044,
+        "max_kinematic_lateral_accel_mps2": 0.21088539998980632,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.37786060313693326,
+        "first_segment_speed_mps": 10.261532568515728,
+        "max_kinematic_lateral_accel_mps2": 0.37786060313693326,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.18000931774799106,
+        "first_segment_speed_mps": 11.03729902089706,
+        "max_kinematic_lateral_accel_mps2": 0.26719888665467806,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": true,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.34464488540357924,
+        "first_segment_speed_mps": 11.3001689526129,
+        "max_kinematic_lateral_accel_mps2": 0.34464488540357924,
+        "min_body_clearance_m": 0.0
+      }
+    ],
+    "case_id": "case_01",
+    "geometrically_clear_candidates": 0,
+    "model": "official",
+    "note": "Offline probe only; geometry and kinematic acceleration are not a proof of dynamic feasibility. No reranking or controller change was executed.",
+    "sampling_seed": 3402
+  },
+  {
+    "candidate_count": 16,
+    "candidates": [
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 2.9414444493736243,
+        "first_segment_speed_mps": 9.128767316322126,
+        "max_kinematic_lateral_accel_mps2": 2.9414444493736243,
+        "min_body_clearance_m": 0.973876813303491
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 2.3955122334818,
+        "first_segment_speed_mps": 9.00879841948627,
+        "max_kinematic_lateral_accel_mps2": 2.3955122334818,
+        "min_body_clearance_m": 0.7983263273871742
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 2.323859225738014,
+        "first_segment_speed_mps": 9.426073167552005,
+        "max_kinematic_lateral_accel_mps2": 2.323859225738014,
+        "min_body_clearance_m": 0.8768820849546292
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 3.211506788570872,
+        "first_segment_speed_mps": 8.736556050370433,
+        "max_kinematic_lateral_accel_mps2": 3.211506788570872,
+        "min_body_clearance_m": 1.5522039324707375
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 5.495903303065777,
+        "first_segment_speed_mps": 10.762965659810035,
+        "max_kinematic_lateral_accel_mps2": 5.495903303065777,
+        "min_body_clearance_m": 1.1943358759640792
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 6.606358571646823,
+        "first_segment_speed_mps": 10.37594923160466,
+        "max_kinematic_lateral_accel_mps2": 6.606358571646823,
+        "min_body_clearance_m": 0.8536805572750285
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.0739221728716783,
+        "first_segment_speed_mps": 10.163833382780739,
+        "max_kinematic_lateral_accel_mps2": 1.0739221728716783,
+        "min_body_clearance_m": 0.7703883310226505
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.265836852585119,
+        "first_segment_speed_mps": 9.54384808242902,
+        "max_kinematic_lateral_accel_mps2": 1.265836852585119,
+        "min_body_clearance_m": 0.24014938492982874
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.6054051961099505,
+        "first_segment_speed_mps": 9.606150731059852,
+        "max_kinematic_lateral_accel_mps2": 1.6054051961099505,
+        "min_body_clearance_m": 0.5544783845513754
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.5093938027884484,
+        "first_segment_speed_mps": 9.468044566635161,
+        "max_kinematic_lateral_accel_mps2": 0.5093938027884484,
+        "min_body_clearance_m": 0.6897990756784116
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.37348802393478303,
+        "first_segment_speed_mps": 9.502581727981374,
+        "max_kinematic_lateral_accel_mps2": 0.37348802393478303,
+        "min_body_clearance_m": 0.751772014004359
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.9005359897068789,
+        "first_segment_speed_mps": 9.619949427783403,
+        "max_kinematic_lateral_accel_mps2": 0.9005359897068789,
+        "min_body_clearance_m": 0.23491905530192594
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.6236363857591536,
+        "first_segment_speed_mps": 10.53604199091506,
+        "max_kinematic_lateral_accel_mps2": 0.6236363857591536,
+        "min_body_clearance_m": 0.4815429974406809
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 3.6770825374407052,
+        "first_segment_speed_mps": 8.941917877067457,
+        "max_kinematic_lateral_accel_mps2": 3.6770825374407052,
+        "min_body_clearance_m": 1.1345833161197338
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.5128795268551506,
+        "first_segment_speed_mps": 10.00492067978763,
+        "max_kinematic_lateral_accel_mps2": 0.5128795268551506,
+        "min_body_clearance_m": 0.5512671207839525
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.7522943355101122,
+        "first_segment_speed_mps": 9.859217045431054,
+        "max_kinematic_lateral_accel_mps2": 0.7522943355101122,
+        "min_body_clearance_m": 1.0077636439631046
+      }
+    ],
+    "case_id": "case_02",
+    "geometrically_clear_candidates": 16,
+    "model": "official",
+    "note": "Offline probe only; geometry and kinematic acceleration are not a proof of dynamic feasibility. No reranking or controller change was executed.",
+    "sampling_seed": 3402
+  },
+  {
+    "candidate_count": 16,
+    "candidates": [
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 2.461722106782079,
+        "first_segment_speed_mps": 8.985097610041786,
+        "max_kinematic_lateral_accel_mps2": 2.461722106782079,
+        "min_body_clearance_m": 0.24178176814960967
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.9792308938874115,
+        "first_segment_speed_mps": 8.896287968263707,
+        "max_kinematic_lateral_accel_mps2": 1.9792308938874115,
+        "min_body_clearance_m": 0.09190072814029425
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.9575607452263426,
+        "first_segment_speed_mps": 9.367409707213948,
+        "max_kinematic_lateral_accel_mps2": 1.9575607452263426,
+        "min_body_clearance_m": 0.21764014382905325
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 2.591650983560979,
+        "first_segment_speed_mps": 8.643834905032012,
+        "max_kinematic_lateral_accel_mps2": 2.591650983560979,
+        "min_body_clearance_m": 0.837668862780775
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 5.028352429319974,
+        "first_segment_speed_mps": 10.818783276834775,
+        "max_kinematic_lateral_accel_mps2": 5.028352429319974,
+        "min_body_clearance_m": 0.596507598165138
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 6.301243935830867,
+        "first_segment_speed_mps": 10.491189572864187,
+        "max_kinematic_lateral_accel_mps2": 6.301243935830867,
+        "min_body_clearance_m": 0.2376564474497542
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.9447965341701808,
+        "first_segment_speed_mps": 10.285250225063765,
+        "max_kinematic_lateral_accel_mps2": 0.9447965341701808,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.0297586892182828,
+        "first_segment_speed_mps": 9.542534274925382,
+        "max_kinematic_lateral_accel_mps2": 1.0297586892182828,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.3497459509630183,
+        "first_segment_speed_mps": 9.617490455189758,
+        "max_kinematic_lateral_accel_mps2": 1.3497459509630183,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.3868938443350599,
+        "first_segment_speed_mps": 9.519690140794998,
+        "max_kinematic_lateral_accel_mps2": 0.3868938443350599,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.27329088150428577,
+        "first_segment_speed_mps": 9.43660241867199,
+        "max_kinematic_lateral_accel_mps2": 0.27329088150428577,
+        "min_body_clearance_m": 0.018959485975785503
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.746716021977467,
+        "first_segment_speed_mps": 9.70589109278657,
+        "max_kinematic_lateral_accel_mps2": 0.746716021977467,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.5030156634751939,
+        "first_segment_speed_mps": 10.681164727989794,
+        "max_kinematic_lateral_accel_mps2": 0.5030156634751939,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 3.110396169260413,
+        "first_segment_speed_mps": 8.825214024400674,
+        "max_kinematic_lateral_accel_mps2": 3.110396169260413,
+        "min_body_clearance_m": 0.40036955528750795
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.43068921659835707,
+        "first_segment_speed_mps": 10.203725774538796,
+        "max_kinematic_lateral_accel_mps2": 0.43068921659835707,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.5846488099186822,
+        "first_segment_speed_mps": 9.844217783088277,
+        "max_kinematic_lateral_accel_mps2": 0.5846488099186822,
+        "min_body_clearance_m": 0.23834680278503342
+      }
+    ],
+    "case_id": "case_07",
+    "geometrically_clear_candidates": 9,
+    "model": "official",
+    "note": "Offline probe only; geometry and kinematic acceleration are not a proof of dynamic feasibility. No reranking or controller change was executed.",
+    "sampling_seed": 3402
+  },
+  {
+    "candidate_count": 16,
+    "candidates": [
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.28371984289592855,
+        "first_segment_speed_mps": 12.221451541886427,
+        "max_kinematic_lateral_accel_mps2": 0.2859845810962065,
+        "min_body_clearance_m": 14.052913056785584
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.2900640536987553,
+        "first_segment_speed_mps": 11.901314216499536,
+        "max_kinematic_lateral_accel_mps2": 0.33516991825148446,
+        "min_body_clearance_m": 3.684437891064711
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.3263134644859953,
+        "first_segment_speed_mps": 12.505719500508434,
+        "max_kinematic_lateral_accel_mps2": 0.5904823454963815,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.6619681916193952,
+        "first_segment_speed_mps": 10.682799265703604,
+        "max_kinematic_lateral_accel_mps2": 0.6619681916193952,
+        "min_body_clearance_m": 17.439862873182484
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.8725806709046232,
+        "first_segment_speed_mps": 12.781264751481173,
+        "max_kinematic_lateral_accel_mps2": 0.8725806709046232,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 2.0570199658664325,
+        "first_segment_speed_mps": 13.18677603177663,
+        "max_kinematic_lateral_accel_mps2": 2.0570199658664325,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.2676716039257679,
+        "first_segment_speed_mps": 13.458322725878379,
+        "max_kinematic_lateral_accel_mps2": 0.44517610923847944,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.5822323130265724,
+        "first_segment_speed_mps": 13.900208015301294,
+        "max_kinematic_lateral_accel_mps2": 0.6766454322722657,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.2785773778957834,
+        "first_segment_speed_mps": 13.038406862403896,
+        "max_kinematic_lateral_accel_mps2": 0.2785773778957834,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.8200076620518257,
+        "first_segment_speed_mps": 10.397960879864522,
+        "max_kinematic_lateral_accel_mps2": 1.8200076620518257,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.44004775854396583,
+        "first_segment_speed_mps": 13.003466105504296,
+        "max_kinematic_lateral_accel_mps2": 0.44004775854396583,
+        "min_body_clearance_m": 3.8313649087589425
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.7284408587743374,
+        "first_segment_speed_mps": 11.36990570658004,
+        "max_kinematic_lateral_accel_mps2": 0.7284408587743374,
+        "min_body_clearance_m": 12.58421255691216
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.7247457962511938,
+        "first_segment_speed_mps": 11.928375432560225,
+        "max_kinematic_lateral_accel_mps2": 1.7247457962511938,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.2633736395685932,
+        "first_segment_speed_mps": 11.368293421001571,
+        "max_kinematic_lateral_accel_mps2": 0.2633736395685932,
+        "min_body_clearance_m": 14.390421779458258
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.0972654294109068,
+        "first_segment_speed_mps": 12.160850324404766,
+        "max_kinematic_lateral_accel_mps2": 1.0972654294109068,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.028649208492851,
+        "first_segment_speed_mps": 13.200118476593916,
+        "max_kinematic_lateral_accel_mps2": 1.028649208492851,
+        "min_body_clearance_m": 8.597527553812192
+      }
+    ],
+    "case_id": "case_00",
+    "geometrically_clear_candidates": 7,
+    "model": "sft_nodyn",
+    "note": "Offline probe only; geometry and kinematic acceleration are not a proof of dynamic feasibility. No reranking or controller change was executed.",
+    "sampling_seed": 3402
+  },
+  {
+    "candidate_count": 16,
+    "candidates": [
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.126142944161081,
+        "first_segment_speed_mps": 9.224728214048278,
+        "max_kinematic_lateral_accel_mps2": 0.21095754653831741,
+        "min_body_clearance_m": 11.38176695609154
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.159008267299825,
+        "first_segment_speed_mps": 8.493947151654075,
+        "max_kinematic_lateral_accel_mps2": 0.19956785689405077,
+        "min_body_clearance_m": 9.67503110944733
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.3901991284578125,
+        "first_segment_speed_mps": 9.70354293319636,
+        "max_kinematic_lateral_accel_mps2": 0.3901991284578125,
+        "min_body_clearance_m": 8.895687979072635
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.21015603693599125,
+        "first_segment_speed_mps": 7.75773287163256,
+        "max_kinematic_lateral_accel_mps2": 0.21015603693599125,
+        "min_body_clearance_m": 12.875601128350867
+      },
+      {
+        "collision": true,
+        "corridor_departure": true,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.199203185763154,
+        "first_segment_speed_mps": 13.097703905128013,
+        "max_kinematic_lateral_accel_mps2": 1.199203185763154,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.3930328978212072,
+        "first_segment_speed_mps": 13.25359758871756,
+        "max_kinematic_lateral_accel_mps2": 1.3930328978212072,
+        "min_body_clearance_m": 0.05158678299849448
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 2.0637938923534844,
+        "first_segment_speed_mps": 14.692488651091109,
+        "max_kinematic_lateral_accel_mps2": 2.0637938923534844,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.5452919602099837,
+        "first_segment_speed_mps": 10.106149169304434,
+        "max_kinematic_lateral_accel_mps2": 0.5452919602099837,
+        "min_body_clearance_m": 9.11285708862988
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.5421394579042582,
+        "first_segment_speed_mps": 9.586461030811755,
+        "max_kinematic_lateral_accel_mps2": 0.5421394579042582,
+        "min_body_clearance_m": 9.532204292807737
+      },
+      {
+        "collision": true,
+        "corridor_departure": true,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 3.4554345340915837,
+        "first_segment_speed_mps": 10.134850122681202,
+        "max_kinematic_lateral_accel_mps2": 3.4554345340915837,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.0600744997661877,
+        "first_segment_speed_mps": 11.126158849069407,
+        "max_kinematic_lateral_accel_mps2": 1.0600744997661877,
+        "min_body_clearance_m": 9.418722947895635
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.2285539052385122,
+        "first_segment_speed_mps": 9.285972909528445,
+        "max_kinematic_lateral_accel_mps2": 1.2285539052385122,
+        "min_body_clearance_m": 9.717309546139518
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 4.761596673801045,
+        "first_segment_speed_mps": 11.912674539906707,
+        "max_kinematic_lateral_accel_mps2": 4.761596673801045,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.12866497487543457,
+        "first_segment_speed_mps": 8.24740177738287,
+        "max_kinematic_lateral_accel_mps2": 0.15122421912894288,
+        "min_body_clearance_m": 11.359251790101624
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 6.075550654205001,
+        "first_segment_speed_mps": 13.866342578671075,
+        "max_kinematic_lateral_accel_mps2": 6.075550654205001,
+        "min_body_clearance_m": 0.42589900426216837
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.2628745538011297,
+        "first_segment_speed_mps": 11.911287576359197,
+        "max_kinematic_lateral_accel_mps2": 1.2628745538011297,
+        "min_body_clearance_m": 9.26485007363195
+      }
+    ],
+    "case_id": "case_01",
+    "geometrically_clear_candidates": 12,
+    "model": "sft_nodyn",
+    "note": "Offline probe only; geometry and kinematic acceleration are not a proof of dynamic feasibility. No reranking or controller change was executed.",
+    "sampling_seed": 3402
+  },
+  {
+    "candidate_count": 16,
+    "candidates": [
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.5948572842194102,
+        "first_segment_speed_mps": 12.004768755454615,
+        "max_kinematic_lateral_accel_mps2": 0.5948572842194102,
+        "min_body_clearance_m": 9.367024628262882
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.6966568414880417,
+        "first_segment_speed_mps": 12.027474294076454,
+        "max_kinematic_lateral_accel_mps2": 1.0637164317663232,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.89041202114464,
+        "first_segment_speed_mps": 12.093159056869593,
+        "max_kinematic_lateral_accel_mps2": 0.89041202114464,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.7986767454342885,
+        "first_segment_speed_mps": 10.837353280427273,
+        "max_kinematic_lateral_accel_mps2": 0.7986767454342885,
+        "min_body_clearance_m": 14.6977735460583
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.6193642529307815,
+        "first_segment_speed_mps": 13.01997362453948,
+        "max_kinematic_lateral_accel_mps2": 1.6193642529307815,
+        "min_body_clearance_m": 0.22409623432973783
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 3.706170313077389,
+        "first_segment_speed_mps": 12.978837998026062,
+        "max_kinematic_lateral_accel_mps2": 3.706170313077389,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.7055087567656271,
+        "first_segment_speed_mps": 12.560124195841414,
+        "max_kinematic_lateral_accel_mps2": 0.7055087567656271,
+        "min_body_clearance_m": 0.03684386145518226
+      },
+      {
+        "collision": true,
+        "corridor_departure": true,
+        "drivable_departure": true,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.5344247750242932,
+        "first_segment_speed_mps": 12.74388309241751,
+        "max_kinematic_lateral_accel_mps2": 0.5344247750242932,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": true,
+        "drivable_departure": true,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.7858575012426023,
+        "first_segment_speed_mps": 12.389746769072229,
+        "max_kinematic_lateral_accel_mps2": 0.7858575012426023,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.6032485660271067,
+        "first_segment_speed_mps": 9.772400748442948,
+        "max_kinematic_lateral_accel_mps2": 1.6032485660271067,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.6888920065780677,
+        "first_segment_speed_mps": 12.911886665824982,
+        "max_kinematic_lateral_accel_mps2": 0.8706019849483545,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.6411510429436673,
+        "first_segment_speed_mps": 11.110836253492083,
+        "max_kinematic_lateral_accel_mps2": 0.6411510429436673,
+        "min_body_clearance_m": 10.561415383368754
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.3976380000134943,
+        "first_segment_speed_mps": 11.28131015612642,
+        "max_kinematic_lateral_accel_mps2": 1.3976380000134943,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.5335298078770281,
+        "first_segment_speed_mps": 11.422742589844908,
+        "max_kinematic_lateral_accel_mps2": 0.5335298078770281,
+        "min_body_clearance_m": 9.593038668907319
+      },
+      {
+        "collision": true,
+        "corridor_departure": true,
+        "drivable_departure": true,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.7520571515729456,
+        "first_segment_speed_mps": 11.182234411804492,
+        "max_kinematic_lateral_accel_mps2": 0.7520571515729456,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.7182654834507657,
+        "first_segment_speed_mps": 13.080442650044212,
+        "max_kinematic_lateral_accel_mps2": 0.7553734755156096,
+        "min_body_clearance_m": 0.0
+      }
+    ],
+    "case_id": "case_02",
+    "geometrically_clear_candidates": 6,
+    "model": "sft_nodyn",
+    "note": "Offline probe only; geometry and kinematic acceleration are not a proof of dynamic feasibility. No reranking or controller change was executed.",
+    "sampling_seed": 3402
+  },
+  {
+    "candidate_count": 16,
+    "candidates": [
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.4386303668577481,
+        "first_segment_speed_mps": 10.969539462928127,
+        "max_kinematic_lateral_accel_mps2": 0.4386303668577481,
+        "min_body_clearance_m": 12.046983266818657
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.5885112465727151,
+        "first_segment_speed_mps": 10.336091318422264,
+        "max_kinematic_lateral_accel_mps2": 0.5885112465727151,
+        "min_body_clearance_m": 10.250551937602445
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.5898656538006715,
+        "first_segment_speed_mps": 11.126575046292539,
+        "max_kinematic_lateral_accel_mps2": 0.5898656538006715,
+        "min_body_clearance_m": 8.993105619041572
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.8211702413277798,
+        "first_segment_speed_mps": 9.616626563847285,
+        "max_kinematic_lateral_accel_mps2": 0.8211702413277798,
+        "min_body_clearance_m": 14.276968043044107
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.3629625314919918,
+        "first_segment_speed_mps": 12.447585605538208,
+        "max_kinematic_lateral_accel_mps2": 1.3629625314919918,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 2.3904709826845543,
+        "first_segment_speed_mps": 12.411253138859331,
+        "max_kinematic_lateral_accel_mps2": 2.3904709826845543,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.698978740033513,
+        "first_segment_speed_mps": 12.810532197798045,
+        "max_kinematic_lateral_accel_mps2": 0.7021816916734059,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.9642094651721673,
+        "first_segment_speed_mps": 11.331505112985685,
+        "max_kinematic_lateral_accel_mps2": 0.9642094651721673,
+        "min_body_clearance_m": 10.091874658080776
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.923075880603656,
+        "first_segment_speed_mps": 11.198330323029317,
+        "max_kinematic_lateral_accel_mps2": 0.923075880603656,
+        "min_body_clearance_m": 9.705431426995588
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 2.0189275829943667,
+        "first_segment_speed_mps": 9.611697135628964,
+        "max_kinematic_lateral_accel_mps2": 2.0189275829943667,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.388262667371489,
+        "first_segment_speed_mps": 11.802569175956904,
+        "max_kinematic_lateral_accel_mps2": 1.388262667371489,
+        "min_body_clearance_m": 9.953011852338904
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.2230073053562736,
+        "first_segment_speed_mps": 10.551494811075568,
+        "max_kinematic_lateral_accel_mps2": 1.2230073053562736,
+        "min_body_clearance_m": 11.144670582157268
+      },
+      {
+        "collision": true,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.85597383575926,
+        "first_segment_speed_mps": 11.20136929665277,
+        "max_kinematic_lateral_accel_mps2": 1.85597383575926,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 0.5024035253450064,
+        "first_segment_speed_mps": 10.10018415213683,
+        "max_kinematic_lateral_accel_mps2": 0.5024035253450064,
+        "min_body_clearance_m": 12.120356896304365
+      },
+      {
+        "collision": true,
+        "corridor_departure": true,
+        "drivable_departure": true,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.113347834379794,
+        "first_segment_speed_mps": 11.341384257583925,
+        "max_kinematic_lateral_accel_mps2": 1.113347834379794,
+        "min_body_clearance_m": 0.0
+      },
+      {
+        "collision": false,
+        "corridor_departure": false,
+        "drivable_departure": false,
+        "first_1s_max_kinematic_lateral_accel_mps2": 1.5360991115633953,
+        "first_segment_speed_mps": 12.117796353251476,
+        "max_kinematic_lateral_accel_mps2": 1.5360991115633953,
+        "min_body_clearance_m": 10.148713659724237
+      }
+    ],
+    "case_id": "case_07",
+    "geometrically_clear_candidates": 10,
+    "model": "sft_nodyn",
+    "note": "Offline probe only; geometry and kinematic acceleration are not a proof of dynamic feasibility. No reranking or controller change was executed.",
+    "sampling_seed": 3402
+  }
+]

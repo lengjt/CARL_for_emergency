@@ -1,0 +1,53 @@
+[
+  {
+    "case_id": "case_00",
+    "departure_control_samples": 116,
+    "first_archived_expert_corridor_departure_s": 3.299676,
+    "model": "official"
+  },
+  {
+    "case_id": "case_00",
+    "departure_control_samples": 95,
+    "first_archived_expert_corridor_departure_s": 3.099557,
+    "model": "sft_nodyn"
+  },
+  {
+    "archived_expert_corridor_departure_samples": 0,
+    "case_id": "case_00",
+    "map_drivable_departure": false,
+    "max_abs_actual_vy": 0.036922836494939965,
+    "model": "expert_pass_right",
+    "note": "Archived expert admission starts allowing the full route roadblock 15m before the three-lane strip ends. The new selected corridor uses seed-lane successors/intersections. These are different policies, not a coordinate or dynamics change.",
+    "selected_successor_corridor_departure": false
+  },
+  {
+    "archived_expert_corridor_departure_samples": 0,
+    "case_id": "case_00",
+    "map_drivable_departure": false,
+    "max_abs_actual_vy": 12.2641983854461,
+    "model": "expert_pass_left",
+    "note": "Archived expert admission starts allowing the full route roadblock 15m before the three-lane strip ends. The new selected corridor uses seed-lane successors/intersections. These are different policies, not a coordinate or dynamics change.",
+    "selected_successor_corridor_departure": true
+  },
+  {
+    "case_id": "case_07",
+    "departure_control_samples": 44,
+    "first_archived_expert_corridor_departure_s": 10.499825,
+    "model": "official"
+  },
+  {
+    "case_id": "case_07",
+    "departure_control_samples": 7,
+    "first_archived_expert_corridor_departure_s": 10.399929,
+    "model": "sft_nodyn"
+  },
+  {
+    "archived_expert_corridor_departure_samples": 0,
+    "case_id": "case_07",
+    "map_drivable_departure": false,
+    "max_abs_actual_vy": 0.029254960080436584,
+    "model": "expert_pass_left",
+    "note": "Archived expert admission starts allowing the full route roadblock 15m before the three-lane strip ends. The new selected corridor uses seed-lane successors/intersections. These are different policies, not a coordinate or dynamics change.",
+    "selected_successor_corridor_departure": false
+  }
+]

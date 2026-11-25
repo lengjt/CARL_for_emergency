@@ -1,0 +1,38 @@
+[
+  {
+    "case_id": "case_00",
+    "model": "official",
+    "max_abs_reference_difference": 0.0,
+    "exact_match": true
+  },
+  {
+    "case_id": "case_00",
+    "model": "sft_nodyn",
+    "max_abs_reference_difference": 0.0,
+    "exact_match": true
+  },
+  {
+    "case_id": "case_01",
+    "model": "official",
+    "max_abs_reference_difference": 0.0,
+    "exact_match": true
+  },
+  {
+    "case_id": "case_01",
+    "model": "sft_nodyn",
+    "max_abs_reference_difference": 0.0,
+    "exact_match": true
+  },
+  {
+    "case_id": "case_02",
+    "model": "official",
+    "max_abs_reference_difference": 0.0,
+    "exact_match": true
+  },
+  {
+    "case_id": "case_02",
+    "model": "sft_nodyn",
+    "max_abs_reference_difference": 0.0,
+    "exact_match": true
+  }
+]

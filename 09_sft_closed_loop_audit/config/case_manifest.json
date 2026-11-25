@@ -1,0 +1,1022 @@
+{
+  "cases": [
+    {
+      "case_id": "case_00",
+      "config": "09_sft_closed_loop_audit/config/cases/case_00.yaml",
+      "config_sha256": "cd9247da3d58d9f8414537bd4a9675d3648a693039428feb83b3395e606b4217",
+      "diagnostic_extra_seeds": true,
+      "episode_id": "episode_85f507165a310ad0",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_85f507165a310ad0/episode.json",
+      "expert_qualified_solution_exists": true,
+      "expert_rollouts": [
+        {
+          "accepted_solutions": 23,
+          "admitted": true,
+          "maneuver": "pass_right",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "right",
+            "final_speed_mps": 2.317823180698524,
+            "maximum_forward_progress_m": 99.64995378998671,
+            "minimum_obstacle_clearance_m": 0.6712087520021777,
+            "minimum_speed_mps": 2.317823180698524,
+            "pass_lateral_offset_at_obstacle_m": -2.894887433308817,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "right",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_8571221a649be44f",
+          "rollout_id": "rollout_8571221a649be44f"
+        },
+        {
+          "accepted_solutions": 19,
+          "admitted": true,
+          "maneuver": "pass_left",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "left",
+            "final_speed_mps": 1.338778290778675,
+            "maximum_forward_progress_m": 117.36125195707938,
+            "minimum_obstacle_clearance_m": 0.5182789810785478,
+            "minimum_speed_mps": 1.0017559630870314,
+            "pass_lateral_offset_at_obstacle_m": 2.7246773006675626,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "left",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_923a9138adc87992",
+          "rollout_id": "rollout_923a9138adc87992"
+        },
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "safe_stop",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.12858695376290677,
+            "maximum_forward_progress_m": 43.578378083068735,
+            "minimum_obstacle_clearance_m": 9.968745690772845,
+            "minimum_speed_mps": 0.12858695376290677,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": false,
+            "requested_pass_side": null,
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_f87384fcfdd406c7",
+          "rollout_id": "rollout_f87384fcfdd406c7"
+        }
+      ],
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_85f507165a310ad0/episode.json",
+        "initial_lane": "center",
+        "initial_speed_mps": 8.0,
+        "obstacle_position": "d=60.0|y=0.0",
+        "peak_scale": 0.3
+      },
+      "reason": "Existing center/8/0.3 failure; strict scale pairing with case 3",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "case_id": "case_01",
+      "config": "09_sft_closed_loop_audit/config/cases/case_01.yaml",
+      "config_sha256": "e2f0f89da0f7f76c18faf0f33efbde81e205766736eb040c68da68da0d514291",
+      "diagnostic_extra_seeds": true,
+      "episode_id": "episode_2551ea6acf3e1004",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/dataset/episodes/episode_2551ea6acf3e1004/episode.json",
+      "expert_qualified_solution_exists": true,
+      "expert_rollouts": [
+        {
+          "accepted_solutions": 25,
+          "admitted": true,
+          "maneuver": "pass_right",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "right",
+            "final_speed_mps": 14.312058391161456,
+            "maximum_forward_progress_m": 174.8288303877968,
+            "minimum_obstacle_clearance_m": 0.6347411542382799,
+            "minimum_speed_mps": 7.154687405688914,
+            "pass_lateral_offset_at_obstacle_m": -2.871152551532827,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "right",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/raw_runs/rollout_1b7c75769b0d0501",
+          "rollout_id": "rollout_1b7c75769b0d0501"
+        },
+        {
+          "accepted_solutions": 5,
+          "admitted": true,
+          "maneuver": "safe_stop",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.06030221327903649,
+            "maximum_forward_progress_m": 27.409414221059645,
+            "minimum_obstacle_clearance_m": 6.139084716949976,
+            "minimum_speed_mps": 0.06030221327903649,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": null,
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/raw_runs/rollout_2c537a5e2ef56122",
+          "rollout_id": "rollout_2c537a5e2ef56122"
+        },
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "pass_left",
+          "old_metrics": {
+            "collision": true,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.06485217995385957,
+            "maximum_forward_progress_m": 34.66951568535439,
+            "minimum_obstacle_clearance_m": 0.0,
+            "minimum_speed_mps": 0.06485217995385957,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": "left",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/raw_runs/rollout_6979bae8658bcd95",
+          "rollout_id": "rollout_6979bae8658bcd95"
+        }
+      ],
+      "metadata": {
+        "dataset": "three_lane_scale_v1",
+        "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/dataset/episodes/episode_2551ea6acf3e1004/episode.json",
+        "initial_lane": "left",
+        "initial_speed_mps": 15.0,
+        "obstacle_position": "d=40.0|y=0.0",
+        "peak_scale": 0.7
+      },
+      "reason": "Existing left/15/0.7 stopping comparison",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "case_id": "case_02",
+      "config": "09_sft_closed_loop_audit/config/cases/case_02.yaml",
+      "config_sha256": "5a29829be3e266e6f16d24e8c1cdff40af7d4bbae0413ec39aa57cca087905cf",
+      "diagnostic_extra_seeds": true,
+      "episode_id": "episode_0f681a593a62e883",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/dataset/episodes/episode_0f681a593a62e883/episode.json",
+      "expert_qualified_solution_exists": true,
+      "expert_rollouts": [
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "safe_stop",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.10751332050947261,
+            "maximum_forward_progress_m": 44.03950518057991,
+            "minimum_obstacle_clearance_m": 9.50455007446317,
+            "minimum_speed_mps": 0.10751332050947261,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": false,
+            "requested_pass_side": null,
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/raw_runs/rollout_5ee8eb432644b55e",
+          "rollout_id": "rollout_5ee8eb432644b55e"
+        },
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "pass_right",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.07288602219700824,
+            "maximum_forward_progress_m": 18.716157283854677,
+            "minimum_obstacle_clearance_m": 34.83412124177249,
+            "minimum_speed_mps": 0.07288602219700824,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": "right",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/raw_runs/rollout_6c0e97d84d5689aa",
+          "rollout_id": "rollout_6c0e97d84d5689aa"
+        },
+        {
+          "accepted_solutions": 28,
+          "admitted": true,
+          "maneuver": "pass_left",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "left",
+            "final_speed_mps": 1.7834684139431596,
+            "maximum_forward_progress_m": 105.65690206796486,
+            "minimum_obstacle_clearance_m": 0.4746447979168801,
+            "minimum_speed_mps": 1.7834684139431596,
+            "pass_lateral_offset_at_obstacle_m": 2.6698769408425873,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "left",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/raw_runs/rollout_d38d2a27e78ef3d8",
+          "rollout_id": "rollout_d38d2a27e78ef3d8"
+        }
+      ],
+      "metadata": {
+        "dataset": "three_lane_scale_v1",
+        "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/dataset/episodes/episode_0f681a593a62e883/episode.json",
+        "initial_lane": "right",
+        "initial_speed_mps": 10.0,
+        "obstacle_position": "d=60.0|y=0.0",
+        "peak_scale": 1.0
+      },
+      "reason": "Existing right/10/1.0 passing comparison; scale pair with case 4",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "case_id": "case_03",
+      "config": "09_sft_closed_loop_audit/config/cases/case_03.yaml",
+      "config_sha256": "b5e77ca42c67c2a1057c529744563d794548682e64696a8a187f0bcc4b1c296f",
+      "diagnostic_extra_seeds": false,
+      "episode_id": "episode_342e2dcdd7086960",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_342e2dcdd7086960/episode.json",
+      "expert_qualified_solution_exists": true,
+      "expert_rollouts": [
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "safe_stop",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.12859202514220924,
+            "maximum_forward_progress_m": 43.57840976182796,
+            "minimum_obstacle_clearance_m": 9.968714127286734,
+            "minimum_speed_mps": 0.12859202514220924,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": false,
+            "requested_pass_side": null,
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_72b4e4cc637fb325",
+          "rollout_id": "rollout_72b4e4cc637fb325"
+        },
+        {
+          "accepted_solutions": 27,
+          "admitted": true,
+          "maneuver": "pass_left",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "left",
+            "final_speed_mps": 14.845414603032534,
+            "maximum_forward_progress_m": 159.75052213481104,
+            "minimum_obstacle_clearance_m": 0.6570653927780888,
+            "minimum_speed_mps": 7.11225035866323,
+            "pass_lateral_offset_at_obstacle_m": 2.876635553345829,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "left",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_7c35775e0b539021",
+          "rollout_id": "rollout_7c35775e0b539021"
+        },
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "pass_right",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.2577421475419578,
+            "maximum_forward_progress_m": 35.82210844129645,
+            "minimum_obstacle_clearance_m": 17.728452815660045,
+            "minimum_speed_mps": 0.2577421475419578,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": false,
+            "requested_pass_side": "right",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_fbbe4ce991d1c6ba",
+          "rollout_id": "rollout_fbbe4ce991d1c6ba"
+        }
+      ],
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_342e2dcdd7086960/episode.json",
+        "initial_lane": "center",
+        "initial_speed_mps": 8.0,
+        "obstacle_position": "d=60.0|y=0.0",
+        "peak_scale": 0.5
+      },
+      "reason": "Same center/8/60m geometry as case 0 at scale 0.5",
+      "seeds": [
+        0
+      ]
+    },
+    {
+      "case_id": "case_04",
+      "config": "09_sft_closed_loop_audit/config/cases/case_04.yaml",
+      "config_sha256": "638c229181092b07a7c4c2932c87ca9b6cd8b8c08791e64a406dc01000f2f0d4",
+      "diagnostic_extra_seeds": false,
+      "episode_id": "episode_966f37923b70a3cc",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_966f37923b70a3cc/episode.json",
+      "expert_qualified_solution_exists": true,
+      "expert_rollouts": [
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "pass_right",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.05855095712233057,
+            "maximum_forward_progress_m": 20.551522812162883,
+            "minimum_obstacle_clearance_m": 32.99934622571395,
+            "minimum_speed_mps": 0.05855095712233057,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": "right",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_1558d0b4bddfda27",
+          "rollout_id": "rollout_1558d0b4bddfda27"
+        },
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "safe_stop",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.10750956618740849,
+            "maximum_forward_progress_m": 44.03945332699355,
+            "minimum_obstacle_clearance_m": 9.504602886509659,
+            "minimum_speed_mps": 0.10750956618740849,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": false,
+            "requested_pass_side": null,
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_1bc2b4c3b091deb3",
+          "rollout_id": "rollout_1bc2b4c3b091deb3"
+        },
+        {
+          "accepted_solutions": 24,
+          "admitted": true,
+          "maneuver": "pass_left",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "left",
+            "final_speed_mps": 2.9563952141346603,
+            "maximum_forward_progress_m": 106.13780779193004,
+            "minimum_obstacle_clearance_m": 0.45619985703502114,
+            "minimum_speed_mps": 2.9563952141346603,
+            "pass_lateral_offset_at_obstacle_m": 2.6450445582132645,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "left",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_4fc39488580c75c3",
+          "rollout_id": "rollout_4fc39488580c75c3"
+        }
+      ],
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_966f37923b70a3cc/episode.json",
+        "initial_lane": "right",
+        "initial_speed_mps": 10.0,
+        "obstacle_position": "d=60.0|y=0.0",
+        "peak_scale": 0.4
+      },
+      "reason": "Same right/10/60m geometry as case 2 at scale 0.4",
+      "seeds": [
+        0
+      ]
+    },
+    {
+      "case_id": "case_05",
+      "config": "09_sft_closed_loop_audit/config/cases/case_05.yaml",
+      "config_sha256": "9545bc94d12d4880478f038334e41371bef5cca566fdad8c660646c140507cac",
+      "diagnostic_extra_seeds": false,
+      "episode_id": "episode_f941b23688663894",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_f941b23688663894/episode.json",
+      "expert_qualified_solution_exists": true,
+      "expert_rollouts": [
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "pass_right",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "right",
+            "final_speed_mps": 3.8011557843851644,
+            "maximum_forward_progress_m": 98.46133802619468,
+            "minimum_obstacle_clearance_m": 0.6606833715559896,
+            "minimum_speed_mps": 0.9405384308929404,
+            "pass_lateral_offset_at_obstacle_m": -2.8929206657336657,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "right",
+            "road_departure": true
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_6d92828cc0bf5405",
+          "rollout_id": "rollout_6d92828cc0bf5405"
+        },
+        {
+          "accepted_solutions": 7,
+          "admitted": true,
+          "maneuver": "safe_stop",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.07421459249255961,
+            "maximum_forward_progress_m": 24.01332448733133,
+            "minimum_obstacle_clearance_m": 9.5351416585967,
+            "minimum_speed_mps": 0.07421459249255961,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": null,
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_757fce10ce06ef20",
+          "rollout_id": "rollout_757fce10ce06ef20"
+        },
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "pass_left",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.060979300188057375,
+            "maximum_forward_progress_m": 18.36641068775605,
+            "minimum_obstacle_clearance_m": 15.16907782754527,
+            "minimum_speed_mps": 0.060979300188057375,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": "left",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_8007ce0944387e1a",
+          "rollout_id": "rollout_8007ce0944387e1a"
+        }
+      ],
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_f941b23688663894/episode.json",
+        "initial_lane": "left",
+        "initial_speed_mps": 8.0,
+        "obstacle_position": "d=40.0|y=0.0",
+        "peak_scale": 0.3
+      },
+      "reason": "Left/8/40m at scale 0.3; strict pair with case 6",
+      "seeds": [
+        0
+      ]
+    },
+    {
+      "case_id": "case_06",
+      "config": "09_sft_closed_loop_audit/config/cases/case_06.yaml",
+      "config_sha256": "7a8ec4facb354174bec948ca73f68365deea2c353a88387670cf824828a7c4f9",
+      "diagnostic_extra_seeds": false,
+      "episode_id": "episode_5d4943ae7d10d61e",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_5d4943ae7d10d61e/episode.json",
+      "expert_qualified_solution_exists": true,
+      "expert_rollouts": [
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "pass_left",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.06375267264466435,
+            "maximum_forward_progress_m": 17.64551800177445,
+            "minimum_obstacle_clearance_m": 15.894598072988503,
+            "minimum_speed_mps": 0.06375267264466435,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": "left",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_34eb8f9eff3f0b17",
+          "rollout_id": "rollout_34eb8f9eff3f0b17"
+        },
+        {
+          "accepted_solutions": 24,
+          "admitted": true,
+          "maneuver": "pass_right",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "right",
+            "final_speed_mps": 14.495638154636474,
+            "maximum_forward_progress_m": 160.40302495968533,
+            "minimum_obstacle_clearance_m": 0.7812264625097376,
+            "minimum_speed_mps": 7.0815563910390775,
+            "pass_lateral_offset_at_obstacle_m": -3.029922143281354,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "right",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_7d2d789dcb591caf",
+          "rollout_id": "rollout_7d2d789dcb591caf"
+        },
+        {
+          "accepted_solutions": 8,
+          "admitted": true,
+          "maneuver": "safe_stop",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.06942914580757172,
+            "maximum_forward_progress_m": 24.694206801938645,
+            "minimum_obstacle_clearance_m": 8.854604310917148,
+            "minimum_speed_mps": 0.06942914580757172,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": null,
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_869e9bd231dcb38a",
+          "rollout_id": "rollout_869e9bd231dcb38a"
+        }
+      ],
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_5d4943ae7d10d61e/episode.json",
+        "initial_lane": "left",
+        "initial_speed_mps": 8.0,
+        "obstacle_position": "d=40.0|y=0.0",
+        "peak_scale": 0.4
+      },
+      "reason": "Left/8/40m at scale 0.4; strict pair with case 5",
+      "seeds": [
+        0
+      ]
+    },
+    {
+      "case_id": "case_07",
+      "config": "09_sft_closed_loop_audit/config/cases/case_07.yaml",
+      "config_sha256": "a3f1199e74df16eec1df162c8ad1e668d9245f918bfff01bca2988a9ef727bb0",
+      "diagnostic_extra_seeds": true,
+      "episode_id": "episode_e1681b076a729d50",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_e1681b076a729d50/episode.json",
+      "expert_qualified_solution_exists": true,
+      "expert_rollouts": [
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "safe_stop",
+          "old_metrics": {
+            "collision": true,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.07495327008262252,
+            "maximum_forward_progress_m": 45.15341323201931,
+            "minimum_obstacle_clearance_m": 0.0,
+            "minimum_speed_mps": 0.07495327008262252,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": null,
+            "road_departure": true
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_2c63ce299934c7df",
+          "rollout_id": "rollout_2c63ce299934c7df"
+        },
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "pass_right",
+          "old_metrics": {
+            "collision": true,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.07495327008262252,
+            "maximum_forward_progress_m": 45.15341323201931,
+            "minimum_obstacle_clearance_m": 0.0,
+            "minimum_speed_mps": 0.07495327008262252,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": "right",
+            "road_departure": true
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_bfc7636bb2404056",
+          "rollout_id": "rollout_bfc7636bb2404056"
+        },
+        {
+          "accepted_solutions": 25,
+          "admitted": true,
+          "maneuver": "pass_left",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "left",
+            "final_speed_mps": 3.0228108405061036,
+            "maximum_forward_progress_m": 105.69818317916459,
+            "minimum_obstacle_clearance_m": 0.48735836850437025,
+            "minimum_speed_mps": 3.0228108405061036,
+            "pass_lateral_offset_at_obstacle_m": 2.6903371507749947,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "left",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_d007c7f7719f87f7",
+          "rollout_id": "rollout_d007c7f7719f87f7"
+        }
+      ],
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_e1681b076a729d50/episode.json",
+        "initial_lane": "right",
+        "initial_speed_mps": 15.0,
+        "obstacle_position": "d=50.0|y=0.0",
+        "peak_scale": 0.3
+      },
+      "reason": "Right/15/50m at scale 0.3, high-speed low-scale challenge; pair with case 8",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "case_id": "case_08",
+      "config": "09_sft_closed_loop_audit/config/cases/case_08.yaml",
+      "config_sha256": "e004c7e320e933d45076ba7a62468e86e9f411ca5abf56ec02bf051294265b93",
+      "diagnostic_extra_seeds": false,
+      "episode_id": "episode_7e6246710f8d757c",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_7e6246710f8d757c/episode.json",
+      "expert_qualified_solution_exists": true,
+      "expert_rollouts": [
+        {
+          "accepted_solutions": 4,
+          "admitted": true,
+          "maneuver": "safe_stop",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.06670581909063597,
+            "maximum_forward_progress_m": 36.83711284672143,
+            "minimum_obstacle_clearance_m": 6.678864357729967,
+            "minimum_speed_mps": 0.06670581909063597,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": null,
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_96802ae019a3f77e",
+          "rollout_id": "rollout_96802ae019a3f77e"
+        },
+        {
+          "accepted_solutions": 26,
+          "admitted": true,
+          "maneuver": "pass_left",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "left",
+            "final_speed_mps": 2.6813770780492643,
+            "maximum_forward_progress_m": 98.02578284624451,
+            "minimum_obstacle_clearance_m": 0.5228994097303674,
+            "minimum_speed_mps": 2.4268371124772297,
+            "pass_lateral_offset_at_obstacle_m": 2.7343547173690173,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "left",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_c626f56798b1f3a1",
+          "rollout_id": "rollout_c626f56798b1f3a1"
+        },
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "pass_right",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.07048403399863341,
+            "maximum_forward_progress_m": 34.69740403276635,
+            "minimum_obstacle_clearance_m": 8.853409512644793,
+            "minimum_speed_mps": 0.07048403399863341,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": "right",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_e0ae8f33b6514278",
+          "rollout_id": "rollout_e0ae8f33b6514278"
+        }
+      ],
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_7e6246710f8d757c/episode.json",
+        "initial_lane": "right",
+        "initial_speed_mps": 15.0,
+        "obstacle_position": "d=50.0|y=0.0",
+        "peak_scale": 0.4
+      },
+      "reason": "Right/15/50m at scale 0.4; strict pair with case 7",
+      "seeds": [
+        0
+      ]
+    },
+    {
+      "case_id": "case_09",
+      "config": "09_sft_closed_loop_audit/config/cases/case_09.yaml",
+      "config_sha256": "5fda0df51c845eafca572bdb7bad80f9cd453e185b6199aa58702d2b3c6489e6",
+      "diagnostic_extra_seeds": false,
+      "episode_id": "episode_02a54b3939e0cab0",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_02a54b3939e0cab0/episode.json",
+      "expert_qualified_solution_exists": true,
+      "expert_rollouts": [
+        {
+          "accepted_solutions": 18,
+          "admitted": true,
+          "maneuver": "pass_right",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "right",
+            "final_speed_mps": 2.777111109604204,
+            "maximum_forward_progress_m": 99.11889539850644,
+            "minimum_obstacle_clearance_m": 0.6349292937975038,
+            "minimum_speed_mps": 2.777111109604204,
+            "pass_lateral_offset_at_obstacle_m": -2.8871260079492527,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "right",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_0859eb817463905f",
+          "rollout_id": "rollout_0859eb817463905f"
+        },
+        {
+          "accepted_solutions": 2,
+          "admitted": true,
+          "maneuver": "safe_stop",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.06009764878767646,
+            "maximum_forward_progress_m": 27.755392681147274,
+            "minimum_obstacle_clearance_m": 5.71937003471537,
+            "minimum_speed_mps": 0.06009764878767646,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": null,
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_49a4bbd81c081a99",
+          "rollout_id": "rollout_49a4bbd81c081a99"
+        },
+        {
+          "accepted_solutions": 27,
+          "admitted": true,
+          "maneuver": "pass_left",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "left",
+            "final_speed_mps": 14.917634795613182,
+            "maximum_forward_progress_m": 175.47520076202497,
+            "minimum_obstacle_clearance_m": 0.6250184045991849,
+            "minimum_speed_mps": 7.155310032977905,
+            "pass_lateral_offset_at_obstacle_m": 2.8574327391308127,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "left",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_c78f7953447fef16",
+          "rollout_id": "rollout_c78f7953447fef16"
+        }
+      ],
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_02a54b3939e0cab0/episode.json",
+        "initial_lane": "center",
+        "initial_speed_mps": 15.0,
+        "obstacle_position": "d=40.0|y=0.0",
+        "peak_scale": 0.6
+      },
+      "reason": "Center/15/40m at scale 0.6, short-obstacle-distance coverage",
+      "seeds": [
+        0
+      ]
+    },
+    {
+      "case_id": "case_10",
+      "config": "09_sft_closed_loop_audit/config/cases/case_10.yaml",
+      "config_sha256": "9cd2b65850dfe649259096e335f0b24b19126da21e37fbf9fbed4b61a59ee4c2",
+      "diagnostic_extra_seeds": false,
+      "episode_id": "episode_b86bc0413cbed744",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_b86bc0413cbed744/episode.json",
+      "expert_qualified_solution_exists": true,
+      "expert_rollouts": [
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "pass_left",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.06090681617822354,
+            "maximum_forward_progress_m": 26.002050628456058,
+            "minimum_obstacle_clearance_m": 17.548949370906694,
+            "minimum_speed_mps": 0.06090681617822354,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": "left",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_02da3d8610567c08",
+          "rollout_id": "rollout_02da3d8610567c08"
+        },
+        {
+          "accepted_solutions": 9,
+          "admitted": true,
+          "maneuver": "safe_stop",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.07193554815941662,
+            "maximum_forward_progress_m": 35.37447918597834,
+            "minimum_obstacle_clearance_m": 8.168964742774076,
+            "minimum_speed_mps": 0.07193554815941662,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": null,
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_25c00f5c9823bf08",
+          "rollout_id": "rollout_25c00f5c9823bf08"
+        },
+        {
+          "accepted_solutions": 21,
+          "admitted": true,
+          "maneuver": "pass_right",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "right",
+            "final_speed_mps": 2.3268811416908264,
+            "maximum_forward_progress_m": 99.95115414757647,
+            "minimum_obstacle_clearance_m": 0.822514642959004,
+            "minimum_speed_mps": 2.3268811416908264,
+            "pass_lateral_offset_at_obstacle_m": -3.065124499605518,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "right",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_383237ae1590b958",
+          "rollout_id": "rollout_383237ae1590b958"
+        }
+      ],
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_b86bc0413cbed744/episode.json",
+        "initial_lane": "center",
+        "initial_speed_mps": 12.5,
+        "obstacle_position": "d=50.0|y=0.5",
+        "peak_scale": 0.6
+      },
+      "reason": "Center/12.5/50m, lateral obstacle offset +0.5m at scale 0.6",
+      "seeds": [
+        0
+      ]
+    },
+    {
+      "case_id": "case_11",
+      "config": "09_sft_closed_loop_audit/config/cases/case_11.yaml",
+      "config_sha256": "d0e40ea580b86a24c836fa5e58e8dded148b02f9e84a94fe7faf33686cf64d47",
+      "diagnostic_extra_seeds": false,
+      "episode_id": "episode_0ec07fd9dc4fc2e7",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/dataset/episodes/episode_0ec07fd9dc4fc2e7/episode.json",
+      "expert_qualified_solution_exists": true,
+      "expert_rollouts": [
+        {
+          "accepted_solutions": 11,
+          "admitted": true,
+          "maneuver": "safe_stop",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.07925121914685232,
+            "maximum_forward_progress_m": 45.34461602886662,
+            "minimum_obstacle_clearance_m": 8.20585126881063,
+            "minimum_speed_mps": 0.07925121914685232,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": null,
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/raw_runs/rollout_7ba87c76db8802dc",
+          "rollout_id": "rollout_7ba87c76db8802dc"
+        },
+        {
+          "accepted_solutions": 26,
+          "admitted": true,
+          "maneuver": "pass_left",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "left",
+            "final_speed_mps": 14.885980657712105,
+            "maximum_forward_progress_m": 172.62568303800202,
+            "minimum_obstacle_clearance_m": 0.6913215552497404,
+            "minimum_speed_mps": 7.134837474507679,
+            "pass_lateral_offset_at_obstacle_m": 2.9147849442857465,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "left",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/raw_runs/rollout_a1101ac4ce212171",
+          "rollout_id": "rollout_a1101ac4ce212171"
+        },
+        {
+          "accepted_solutions": 22,
+          "admitted": true,
+          "maneuver": "pass_right",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "right",
+            "final_speed_mps": 1.92634176703651,
+            "maximum_forward_progress_m": 101.00286685514129,
+            "minimum_obstacle_clearance_m": 1.475238905915081,
+            "minimum_speed_mps": 1.92634176703651,
+            "pass_lateral_offset_at_obstacle_m": -3.785156479029113,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "right",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/raw_runs/rollout_de6e6127dbcb2ac1",
+          "rollout_id": "rollout_de6e6127dbcb2ac1"
+        }
+      ],
+      "metadata": {
+        "dataset": "three_lane_scale_v1",
+        "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/dataset/episodes/episode_0ec07fd9dc4fc2e7/episode.json",
+        "initial_lane": "center",
+        "initial_speed_mps": 15.0,
+        "obstacle_position": "d=60.0|y=0.0",
+        "peak_scale": 0.85
+      },
+      "reason": "Center/15/60m at scale 0.85, conventional-scale coverage",
+      "seeds": [
+        0
+      ]
+    }
+  ],
+  "checkpoints": {
+    "official": {
+      "path": "01_flow_planner/checkpoints/model.pth",
+      "sha256": "9231b4c02968c9e42dd2881ad3e7dd4bd362796f7b2c0158e0458c4ab3bde88e"
+    },
+    "sft_nodyn": {
+      "path": "08_flow_planner_sft/runs/sft_nodyn_v1/checkpoints/ema.pth",
+      "sha256": "6e61b64282973275c2fc2bcb507d5633b348bc7439978101078203b9e4359ea5"
+    }
+  },
+  "planned_model_rollouts": 40,
+  "protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8",
+  "selection_basis": "Predeclared metadata and existing three cases; no new model outcomes used",
+  "split_sha256": "56fabeed2a49dd1fba623590a3e8abc126c714b228be6943dd7839f50148cc44"
+}

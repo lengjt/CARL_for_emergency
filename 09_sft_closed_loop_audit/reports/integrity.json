@@ -1,0 +1,40 @@
+{
+  "checks": {
+    "02_extreme_avoidance/configs/vehicle.json": true,
+    "02_extreme_avoidance/extreme_avoidance/backend.py": true,
+    "04_nuplan_static_obstacle/run_experiment.py": true,
+    "04_nuplan_static_obstacle/run_three_lane_flow_ocd.py": true,
+    "05_nuplan_ocd_comparison/ocd_motion_model.py": true,
+    "Flow-Planner_unchanged": true,
+    "baseline_export_ema_state_dict": true,
+    "baseline_export_model": true,
+    "baseline_recoverable_checkpoint": true,
+    "frozen_expert_manifests": true,
+    "nuplan-devkit_unchanged": true,
+    "official_checkpoint": true,
+    "sft_nodyn_checkpoint": true
+  },
+  "file_sha256": {
+    "/home/ljt23/research_ca/08_flow_planner_sft/runs/sft_nodyn_v1/checkpoints/ema.pth": "6e61b64282973275c2fc2bcb507d5633b348bc7439978101078203b9e4359ea5",
+    "/home/ljt23/research_ca/08_flow_planner_sft/runs/sft_nodyn_v1/checkpoints/model.pth": "9777d1fc050a58502e9ffc96fd7a5b450eadfe5522db454e9f0da23717ebb27e",
+    "01_flow_planner/checkpoints/model.pth": "9231b4c02968c9e42dd2881ad3e7dd4bd362796f7b2c0158e0458c4ab3bde88e",
+    "02_extreme_avoidance/configs/vehicle.json": "b6a8ee3ca2742681c0ae51a5504e126c4bea5c13c78072b7ba8dcd63f45abcd8",
+    "02_extreme_avoidance/extreme_avoidance/backend.py": "de63c3edb974d979eb5c86f88e737d04e68e3ffd9edcc34e11356b47ead5a98d",
+    "04_nuplan_static_obstacle/run_experiment.py": "77f7815c240ca658baf225b5d7e9ce826c2068d91fff85410c4a6678cab70444",
+    "04_nuplan_static_obstacle/run_three_lane_flow_ocd.py": "ef63f9ee0474ae1175d5a9e49be2c2ef6878b6fc3346cfbd5e85dd40ce3b3b9e",
+    "05_nuplan_ocd_comparison/ocd_motion_model.py": "25f0f4d37102cad19bbfde499b4be4293091cc9d86d61a8cba471c5876fa57dd",
+    "08_flow_planner_sft/runs/sft_nodyn_v1/checkpoints/best.pth": "c73f38d6b225e74728cf645e5d932dbec26b6cebe9934474056f3ff581de7e15",
+    "08_flow_planner_sft/runs/sft_nodyn_v1/checkpoints/ema.pth": "6e61b64282973275c2fc2bcb507d5633b348bc7439978101078203b9e4359ea5"
+  },
+  "passed": true,
+  "upstream": {
+    "Flow-Planner": {
+      "revision": "366df7654d7b7fa77f9d2577279da63127c6d2f8",
+      "tracked_source_clean": true
+    },
+    "nuplan-devkit": {
+      "revision": "e9241677997dd86bfc0bcd44817ab04fe631405b",
+      "tracked_source_clean": true
+    }
+  }
+}
