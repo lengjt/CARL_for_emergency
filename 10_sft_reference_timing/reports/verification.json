@@ -1,0 +1,12 @@
+{
+  "all_timing_modules_ast_parse_passed": true,
+  "disabled_full_rollout_reproduction_passed": true,
+  "runtime_intervention_protocol_changed": false,
+  "runtime_sampling_assertions_queries": 1937,
+  "targeted_and_previous_tests": {
+    "command": "01_flow_planner/.venv/bin/python -m pytest -q 10_sft_reference_timing/tests 09_sft_closed_loop_audit/tests 08_flow_planner_sft/tests",
+    "passed": 22,
+    "wall_seconds": 12.41,
+    "warnings": 12
+  }
+}

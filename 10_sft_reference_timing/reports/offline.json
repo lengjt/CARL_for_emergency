@@ -1,0 +1,2305 @@
+{
+  "all_selected_disabled_position_lqr_acceleration_checks_passed": true,
+  "archived_queries": 1788,
+  "bypasses": {
+    "large_sideslip": 101,
+    "negative_longitudinal_velocity": 128
+  },
+  "compute_seconds": {
+    "max": 0.00040340982377529144,
+    "median": 0.00024402444250881672,
+    "p95": 0.0002774586901068687
+  },
+  "max_output_knot_distance_to_original_polyline_m": 2.2493903754874896e-15,
+  "protocol": "arc_speed_offset_v1",
+  "rows": [
+    {
+      "archived_calls_retimed": 149,
+      "case_id": "case_00",
+      "seed": 0,
+      "selected_queries": [
+        {
+          "actual_vx_mps": 8.0,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 12.323886546750701,
+              "lqr_acceleration_request_mps2": 4.337821052604111,
+              "lqr_lookahead_speed_mps": 12.771603157864522,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 11.659616037895008
+            },
+            "timed": {
+              "first_segment_speed_mps": 7.999912300516774,
+              "lqr_acceleration_request_mps2": 2.452249768846141,
+              "lqr_lookahead_speed_mps": 10.697474745730755,
+              "max_same_timestamp_position_shift_m": 4.431887376122177,
+              "stored_first_future_speed_mps": 8.231456849140553
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.0003454899415373802,
+            "corrected_first_speed_mps": 7.999912301923717,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 69.83596276925634,
+            "initial_tangent_angle_rad": -0.004682366829741456,
+            "measured_path_projection_mps": 7.9999123019237155,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 12.323886547227778,
+            "original_path_length_m": 74.26803637069301,
+            "same_timestamp_max_heading_shift_rad": 0.03312931879484549,
+            "same_timestamp_max_position_shift_m": 4.432011187220592,
+            "terminal_distance_shortfall_m": 4.43207360143667,
+            "vx_mps": 8.0,
+            "vy_mps": 0.0
+          },
+          "elapsed_s": 0.0,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.0334419304886562,
+            "max_output_knot_distance_to_original_polyline_m": 7.181468154172986e-16,
+            "symmetric_polyline_hausdorff_m": 4.428622817135427
+          },
+          "ordinal": 0
+        },
+        {
+          "actual_vx_mps": 9.540128947946366,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 14.598810327550495,
+              "lqr_acceleration_request_mps2": 4.2705313763092505,
+              "lqr_lookahead_speed_mps": 14.23771346188654,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 13.781186888941725
+            },
+            "timed": {
+              "first_segment_speed_mps": 9.539521033346324,
+              "lqr_acceleration_request_mps2": 2.066338983300107,
+              "lqr_lookahead_speed_mps": 11.813101829576484,
+              "max_same_timestamp_position_shift_m": 5.184692498296499,
+              "stored_first_future_speed_mps": 9.769712575343972
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00023375218734145164,
+            "corrected_first_speed_mps": 9.53952103416122,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 70.8022207431802,
+            "initial_tangent_angle_rad": -0.03556844586775966,
+            "measured_path_projection_mps": 9.53952103416122,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 14.598810329823767,
+            "original_path_length_m": 75.9879922712343,
+            "same_timestamp_max_heading_shift_rad": 0.028803534934497936,
+            "same_timestamp_max_position_shift_m": 5.185468721234022,
+            "terminal_distance_shortfall_m": 5.185771528054104,
+            "vx_mps": 9.540128947946366,
+            "vy_mps": -0.1525866861099236
+          },
+          "elapsed_s": 0.9991519999999999,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.01795615535271156,
+            "max_output_knot_distance_to_original_polyline_m": 6.251824959885334e-16,
+            "symmetric_polyline_hausdorff_m": 5.181887035845219
+          },
+          "ordinal": 10
+        },
+        {
+          "actual_vx_mps": 10.325514408152753,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 8.513420849779537,
+              "lqr_acceleration_request_mps2": -1.893862246594551,
+              "lqr_lookahead_speed_mps": 8.242265936898747,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 8.739605472064943
+            },
+            "timed": {
+              "first_segment_speed_mps": 10.070441808930203,
+              "lqr_acceleration_request_mps2": -1.2137494052291022,
+              "lqr_lookahead_speed_mps": 8.99039006240074,
+              "max_same_timestamp_position_shift_m": 1.5963722416199744,
+              "stored_first_future_speed_mps": 9.973698142722286
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.000257719773799181,
+            "corrected_first_speed_mps": 10.070441808964219,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 1,
+            "executed_arc_length_m": 69.87791394684744,
+            "initial_tangent_angle_rad": 0.0696896260806055,
+            "measured_path_projection_mps": 10.070897852100714,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 8.513420851408622,
+            "original_path_length_m": 69.87791394684744,
+            "same_timestamp_max_heading_shift_rad": 0.03726467316837012,
+            "same_timestamp_max_position_shift_m": 1.5964139253682899,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 10.325514408152753,
+            "vy_mps": -3.2966017517158264
+          },
+          "elapsed_s": 1.99914,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.033344335984265394,
+            "max_output_knot_distance_to_original_polyline_m": 2.2493903754874896e-15,
+            "symmetric_polyline_hausdorff_m": 0.03815320128785964
+          },
+          "ordinal": 20
+        },
+        {
+          "actual_vx_mps": 3.035461979896135,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 3.962274510407984,
+              "lqr_acceleration_request_mps2": -1.8251604182964647,
+              "lqr_lookahead_speed_mps": 1.027785519770024,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 3.6468626658304895
+            },
+            "timed": {
+              "first_segment_speed_mps": 3.962274510407984,
+              "lqr_acceleration_request_mps2": -1.8251604182964647,
+              "lqr_lookahead_speed_mps": 1.027785519770024,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 3.6468626658304895
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": "large_sideslip",
+            "compute_seconds": 8.750380948185921e-05,
+            "corrected_first_speed_mps": 3.96227451016971,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 12.698806123966772,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 3.96227451016971,
+            "original_path_length_m": 12.698806123966772,
+            "same_timestamp_max_heading_shift_rad": 0.0,
+            "same_timestamp_max_position_shift_m": 0.0,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 3.035461979896135,
+            "vy_mps": -11.276441867154166
+          },
+          "elapsed_s": 2.999513,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 6.934575975812677e-16,
+            "max_output_knot_distance_to_original_polyline_m": 0.0,
+            "symmetric_polyline_hausdorff_m": 0.0
+          },
+          "ordinal": 30
+        }
+      ]
+    },
+    {
+      "archived_calls_retimed": 149,
+      "case_id": "case_00",
+      "seed": 1,
+      "selected_queries": [
+        {
+          "actual_vx_mps": 8.0,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 11.300665571007942,
+              "lqr_acceleration_request_mps2": 2.915317980659016,
+              "lqr_lookahead_speed_mps": 11.206849778724917,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 11.313573314614619
+            },
+            "timed": {
+              "first_segment_speed_mps": 7.996700850009287,
+              "lqr_acceleration_request_mps2": 1.4843527089126953,
+              "lqr_lookahead_speed_mps": 9.632787979803965,
+              "max_same_timestamp_position_shift_m": 3.3862842028029263,
+              "stored_first_future_speed_mps": 8.694015129599368
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00037872232496738434,
+            "corrected_first_speed_mps": 7.996700852261062,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 40.9081934850382,
+            "initial_tangent_angle_rad": -0.028720091058809846,
+            "measured_path_projection_mps": 7.996700852261063,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 11.300665569681273,
+            "original_path_length_m": 44.2947573203939,
+            "same_timestamp_max_heading_shift_rad": 0.01441181766610923,
+            "same_timestamp_max_position_shift_m": 3.3864157286534784,
+            "terminal_distance_shortfall_m": 3.3865638353557017,
+            "vx_mps": 8.0,
+            "vy_mps": 0.0
+          },
+          "elapsed_s": 0.0,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.016241518458476593,
+            "max_output_knot_distance_to_original_polyline_m": 2.802741429185724e-16,
+            "symmetric_polyline_hausdorff_m": 3.2834224946285033
+          },
+          "ordinal": 0
+        },
+        {
+          "actual_vx_mps": 9.53702803792086,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 12.371431114704507,
+              "lqr_acceleration_request_mps2": 3.549196375319282,
+              "lqr_lookahead_speed_mps": 13.44114405077207,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 12.482245670745401
+            },
+            "timed": {
+              "first_segment_speed_mps": 9.537412812880039,
+              "lqr_acceleration_request_mps2": 2.314361571041239,
+              "lqr_lookahead_speed_mps": 12.082825766066223,
+              "max_same_timestamp_position_shift_m": 2.904454428702593,
+              "stored_first_future_speed_mps": 10.234783683896053
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.0002473429776728153,
+            "corrected_first_speed_mps": 9.537412810835704,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 66.85145658395861,
+            "initial_tangent_angle_rad": -0.005055200710430627,
+            "measured_path_projection_mps": 9.537412810835704,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 12.371431116731348,
+            "original_path_length_m": 69.7563253475017,
+            "same_timestamp_max_heading_shift_rad": 0.0447805958245274,
+            "same_timestamp_max_position_shift_m": 2.9048527692443518,
+            "terminal_distance_shortfall_m": 2.9048687635430923,
+            "vx_mps": 9.53702803792086,
+            "vy_mps": -0.10022044158336381
+          },
+          "elapsed_s": 0.9991519999999999,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.019952631416029556,
+            "max_output_knot_distance_to_original_polyline_m": 6.596277093330765e-16,
+            "symmetric_polyline_hausdorff_m": 2.9015377713885524
+          },
+          "ordinal": 10
+        },
+        {
+          "actual_vx_mps": 9.598281124372956,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 12.195722273008128,
+              "lqr_acceleration_request_mps2": 0.9382761122216157,
+              "lqr_lookahead_speed_mps": 10.630384847816734,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 11.265986214867224
+            },
+            "timed": {
+              "first_segment_speed_mps": 9.588678899499174,
+              "lqr_acceleration_request_mps2": -0.19776499874595127,
+              "lqr_lookahead_speed_mps": 9.38073962575241,
+              "max_same_timestamp_position_shift_m": 2.6721884766593575,
+              "stored_first_future_speed_mps": 9.200542162422034
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00024323491379618645,
+            "corrected_first_speed_mps": 9.588678899413088,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 69.99985354099361,
+            "initial_tangent_angle_rad": 0.04583681905163669,
+            "measured_path_projection_mps": 9.58867889941309,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 12.195722275069365,
+            "original_path_length_m": 72.67207300104131,
+            "same_timestamp_max_heading_shift_rad": 0.021565081489675675,
+            "same_timestamp_max_position_shift_m": 2.6721939329788174,
+            "terminal_distance_shortfall_m": 2.6722194600476996,
+            "vx_mps": 9.598281124372956,
+            "vy_mps": 0.01045532826633255
+          },
+          "elapsed_s": 1.99914,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.025140938194991642,
+            "max_output_knot_distance_to_original_polyline_m": 5.856751981704302e-16,
+            "symmetric_polyline_hausdorff_m": 2.6720357576278366
+          },
+          "ordinal": 20
+        },
+        {
+          "actual_vx_mps": 4.0828733183162855,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 6.590343059276976,
+              "lqr_acceleration_request_mps2": 2.993196111052063,
+              "lqr_lookahead_speed_mps": 7.3753890404735545,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 5.8291397560506475
+            },
+            "timed": {
+              "first_segment_speed_mps": 4.083360055000066,
+              "lqr_acceleration_request_mps2": 1.9063863483743446,
+              "lqr_lookahead_speed_mps": 6.179898301528064,
+              "max_same_timestamp_position_shift_m": 2.569530447013676,
+              "stored_first_future_speed_mps": 3.8422171377307848
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00024523213505744934,
+            "corrected_first_speed_mps": 4.0833600571071464,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 88.39656850473386,
+            "initial_tangent_angle_rad": -0.013774360989267135,
+            "measured_path_projection_mps": 4.0833600571071464,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 6.590343057952955,
+            "original_path_length_m": 90.96622608060082,
+            "same_timestamp_max_heading_shift_rad": 0.04689387910419991,
+            "same_timestamp_max_position_shift_m": 2.56965754580638,
+            "terminal_distance_shortfall_m": 2.5696575758669553,
+            "vx_mps": 4.0828733183162855,
+            "vy_mps": -0.06345762621175338
+          },
+          "elapsed_s": 7.499956,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.03171562557260998,
+            "max_output_knot_distance_to_original_polyline_m": 4.2288480231242964e-16,
+            "symmetric_polyline_hausdorff_m": 2.5694346565065063
+          },
+          "ordinal": 75
+        }
+      ]
+    },
+    {
+      "archived_calls_retimed": 149,
+      "case_id": "case_00",
+      "seed": 2,
+      "selected_queries": [
+        {
+          "actual_vx_mps": 8.0,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 13.296321873759487,
+              "lqr_acceleration_request_mps2": 4.564153717657421,
+              "lqr_lookahead_speed_mps": 13.020569089423162,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 12.705893866905601
+            },
+            "timed": {
+              "first_segment_speed_mps": 7.994385963007838,
+              "lqr_acceleration_request_mps2": 2.261866609572998,
+              "lqr_lookahead_speed_mps": 10.488053270530298,
+              "max_same_timestamp_position_shift_m": 5.43321122135967,
+              "stored_first_future_speed_mps": 8.502512281815907
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00037681590765714645,
+            "corrected_first_speed_mps": 7.99438596328915,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 53.64448098149352,
+            "initial_tangent_angle_rad": -0.0374656290699397,
+            "measured_path_projection_mps": 7.994385963289148,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 13.29632187427495,
+            "original_path_length_m": 59.07896529025398,
+            "same_timestamp_max_heading_shift_rad": 0.02044333097248875,
+            "same_timestamp_max_position_shift_m": 5.434010268815496,
+            "terminal_distance_shortfall_m": 5.43448430876046,
+            "vx_mps": 8.0,
+            "vy_mps": 0.0
+          },
+          "elapsed_s": 0.0,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.035972700312002545,
+            "max_output_knot_distance_to_original_polyline_m": 1.118053574295747e-15,
+            "symmetric_polyline_hausdorff_m": 5.406570198731602
+          },
+          "ordinal": 0
+        },
+        {
+          "actual_vx_mps": 9.546953009273777,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 15.467839032220134,
+              "lqr_acceleration_request_mps2": 3.500080589117188,
+              "lqr_lookahead_speed_mps": 13.397041657302683,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 13.70912294035046
+            },
+            "timed": {
+              "first_segment_speed_mps": 9.547687965365604,
+              "lqr_acceleration_request_mps2": 0.9179785520055928,
+              "lqr_lookahead_speed_mps": 10.556729416479929,
+              "max_same_timestamp_position_shift_m": 6.065731212031096,
+              "stored_first_future_speed_mps": 9.018932062846838
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.000256907194852829,
+            "corrected_first_speed_mps": 9.547687966640227,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 67.9994124861217,
+            "initial_tangent_angle_rad": -0.013254929761673933,
+            "measured_path_projection_mps": 9.547687966640227,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 15.467839032014847,
+            "original_path_length_m": 74.06756732813072,
+            "same_timestamp_max_heading_shift_rad": 0.11614705857098026,
+            "same_timestamp_max_position_shift_m": 6.0673753664193395,
+            "terminal_distance_shortfall_m": 6.068154842009022,
+            "vx_mps": 9.546953009273777,
+            "vy_mps": -0.1187224965440915
+          },
+          "elapsed_s": 0.9991519999999999,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.032758232306925573,
+            "max_output_knot_distance_to_original_polyline_m": 1.0915201918418194e-15,
+            "symmetric_polyline_hausdorff_m": 6.062805080685036
+          },
+          "ordinal": 10
+        },
+        {
+          "actual_vx_mps": 10.059898499956862,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 11.40264933912815,
+              "lqr_acceleration_request_mps2": -0.2536670770540394,
+              "lqr_lookahead_speed_mps": 9.780864715197419,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 10.347652426272843
+            },
+            "timed": {
+              "first_segment_speed_mps": 9.974288188217582,
+              "lqr_acceleration_request_mps2": -0.8770513429362207,
+              "lqr_lookahead_speed_mps": 9.09514202272702,
+              "max_same_timestamp_position_shift_m": 1.4640649128705263,
+              "stored_first_future_speed_mps": 9.215237458496166
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.0002573598176240921,
+            "corrected_first_speed_mps": 9.97428818954321,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 70.47688687211695,
+            "initial_tangent_angle_rad": 0.038725825416076866,
+            "measured_path_projection_mps": 9.974288189543207,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 11.402649337757238,
+            "original_path_length_m": 71.94095704903634,
+            "same_timestamp_max_heading_shift_rad": 0.024752781467048873,
+            "same_timestamp_max_position_shift_m": 1.4640701676914367,
+            "terminal_distance_shortfall_m": 1.4640701769193925,
+            "vx_mps": 10.059898499956862,
+            "vy_mps": -2.016416854967758
+          },
+          "elapsed_s": 1.99914,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.03407612162767488,
+            "max_output_knot_distance_to_original_polyline_m": 1.6580242170437843e-15,
+            "symmetric_polyline_hausdorff_m": 1.4640652830497909
+          },
+          "ordinal": 20
+        },
+        {
+          "actual_vx_mps": 7.980795992384148,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 5.363838361349503,
+              "lqr_acceleration_request_mps2": -4.715564600932448,
+              "lqr_lookahead_speed_mps": 2.7936749313584555,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 5.234234070386395
+            },
+            "timed": {
+              "first_segment_speed_mps": 5.363838361349503,
+              "lqr_acceleration_request_mps2": -4.715564600932448,
+              "lqr_lookahead_speed_mps": 2.7936749313584555,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 5.234234070386395
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": "large_sideslip",
+            "compute_seconds": 8.750520646572113e-05,
+            "corrected_first_speed_mps": 5.363838360732212,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 42.11295989273035,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 5.363838360732212,
+            "original_path_length_m": 42.11295989273035,
+            "same_timestamp_max_heading_shift_rad": 0.0,
+            "same_timestamp_max_position_shift_m": 0.0,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 7.980795992384148,
+            "vy_mps": -5.290119031319606
+          },
+          "elapsed_s": 2.899476,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 2.841919562419339e-15,
+            "max_output_knot_distance_to_original_polyline_m": 0.0,
+            "symmetric_polyline_hausdorff_m": 0.0
+          },
+          "ordinal": 29
+        }
+      ]
+    },
+    {
+      "archived_calls_retimed": 149,
+      "case_id": "case_01",
+      "seed": 0,
+      "selected_queries": [
+        {
+          "actual_vx_mps": 15.0,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 11.70400113850078,
+              "lqr_acceleration_request_mps2": -4.7125461740822665,
+              "lqr_lookahead_speed_mps": 9.816199208509508,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 11.54498214320285
+            },
+            "timed": {
+              "first_segment_speed_mps": 14.995295015697044,
+              "lqr_acceleration_request_mps2": -3.2744200085730624,
+              "lqr_lookahead_speed_mps": 11.398137990569632,
+              "max_same_timestamp_position_shift_m": 3.3739517512731254,
+              "stored_first_future_speed_mps": 14.15524725308192
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00028546759858727455,
+            "corrected_first_speed_mps": 14.995295016362592,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 3,
+            "executed_arc_length_m": 67.08530246317804,
+            "initial_tangent_angle_rad": 0.022091900525375886,
+            "measured_path_projection_mps": 14.99633975835317,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 11.704001136945541,
+            "original_path_length_m": 67.08530246317804,
+            "same_timestamp_max_heading_shift_rad": 0.048200079975004834,
+            "same_timestamp_max_position_shift_m": 3.374584065579257,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 15.0,
+            "vy_mps": 0.0
+          },
+          "elapsed_s": 0.0,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.054804300475996756,
+            "max_output_knot_distance_to_original_polyline_m": 1.4452619772137508e-15,
+            "symmetric_polyline_hausdorff_m": 0.07218424583874329
+          },
+          "ordinal": 0
+        },
+        {
+          "actual_vx_mps": 10.550319589135933,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 14.979928817919866,
+              "lqr_acceleration_request_mps2": -1.5715579513684832,
+              "lqr_lookahead_speed_mps": 8.821605842630602,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 11.357203081164368
+            },
+            "timed": {
+              "first_segment_speed_mps": 10.548673843567675,
+              "lqr_acceleration_request_mps2": -3.4707337893403145,
+              "lqr_lookahead_speed_mps": 6.732512420861587,
+              "max_same_timestamp_position_shift_m": 4.541271843481809,
+              "stored_first_future_speed_mps": 7.84495593214935
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00022686878219246864,
+            "corrected_first_speed_mps": 10.548673843406858,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 63.37982210803926,
+            "initial_tangent_angle_rad": 0.017783936363815735,
+            "measured_path_projection_mps": 10.548673843406858,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 14.97992881990772,
+            "original_path_length_m": 67.92185845895267,
+            "same_timestamp_max_heading_shift_rad": 0.08296886093901573,
+            "same_timestamp_max_position_shift_m": 4.541685500193644,
+            "terminal_distance_shortfall_m": 4.542036350913413,
+            "vx_mps": 10.550319589135933,
+            "vy_mps": 0.001269561414834205
+          },
+          "elapsed_s": 0.9991519999999999,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.025391037490540037,
+            "max_output_knot_distance_to_original_polyline_m": 4.704916471268286e-16,
+            "symmetric_polyline_hausdorff_m": 4.541089221959535
+          },
+          "ordinal": 10
+        },
+        {
+          "actual_vx_mps": 4.8994085651240615,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 4.556837835837377,
+              "lqr_acceleration_request_mps2": -4.755167823480091,
+              "lqr_lookahead_speed_mps": -0.33127604070403827,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 3.045384524709639
+            },
+            "timed": {
+              "first_segment_speed_mps": 4.886383374248388,
+              "lqr_acceleration_request_mps2": -4.3195473385861725,
+              "lqr_lookahead_speed_mps": 0.14790649267927236,
+              "max_same_timestamp_position_shift_m": 0.16225420217961073,
+              "stored_first_future_speed_mps": 3.2871019525873666
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00024569034576416016,
+            "corrected_first_speed_mps": 4.886383374193514,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 5,
+            "executed_arc_length_m": 3.199321467666224,
+            "initial_tangent_angle_rad": -0.044970636000229595,
+            "measured_path_projection_mps": 4.894440714585636,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 4.556837837425638,
+            "original_path_length_m": 3.199321467666224,
+            "same_timestamp_max_heading_shift_rad": 0.0092936068570389,
+            "same_timestamp_max_position_shift_m": 0.16363546632854287,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 4.8994085651240615,
+            "vy_mps": 0.0003226771305052936
+          },
+          "elapsed_s": 1.99914,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.029926320952774085,
+            "max_output_knot_distance_to_original_polyline_m": 1.04105704095815e-16,
+            "symmetric_polyline_hausdorff_m": 0.032061510516052646
+          },
+          "ordinal": 20
+        },
+        {
+          "actual_vx_mps": 0.011289082791635369,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 4.768640137731801,
+              "lqr_acceleration_request_mps2": -0.20283679828709839,
+              "lqr_lookahead_speed_mps": -0.3943845137825614,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 1.9538969082945488
+            },
+            "timed": {
+              "first_segment_speed_mps": 0.011288990261119096,
+              "lqr_acceleration_request_mps2": -0.005740205040002751,
+              "lqr_lookahead_speed_mps": -0.0001913272883701325,
+              "max_same_timestamp_position_shift_m": 0.9546215124428272,
+              "stored_first_future_speed_mps": 0.005645305957127717
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00024146027863025665,
+            "corrected_first_speed_mps": 0.011288989426841312,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 2.276748883666382,
+            "initial_tangent_angle_rad": -0.004079156574180941,
+            "measured_path_projection_mps": 0.011288989426841744,
+            "negative_speed_clamped_intervals": 15,
+            "original_first_speed_mps": 4.7686401377497285,
+            "original_path_length_m": 3.6635062914585714,
+            "same_timestamp_max_heading_shift_rad": 0.010402852266210832,
+            "same_timestamp_max_position_shift_m": 0.9548668824942628,
+            "terminal_distance_shortfall_m": 1.3867574077921896,
+            "vx_mps": 0.011289082791635369,
+            "vy_mps": -1.3667723865502468e-07
+          },
+          "elapsed_s": 10.000301,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.008160124280470683,
+            "max_output_knot_distance_to_original_polyline_m": 5.147415648069295e-17,
+            "symmetric_polyline_hausdorff_m": 0.3986021538615542
+          },
+          "ordinal": 100
+        }
+      ]
+    },
+    {
+      "archived_calls_retimed": 149,
+      "case_id": "case_01",
+      "seed": 1,
+      "selected_queries": [
+        {
+          "actual_vx_mps": 15.0,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 7.9374580043408836,
+              "lqr_acceleration_request_mps2": -7.826640907545144,
+              "lqr_lookahead_speed_mps": 6.390695001700342,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 8.982057930767281
+            },
+            "timed": {
+              "first_segment_speed_mps": 14.996794519811418,
+              "lqr_acceleration_request_mps2": -4.750604275953514,
+              "lqr_lookahead_speed_mps": 9.774335296451135,
+              "max_same_timestamp_position_shift_m": 7.233080653008074,
+              "stored_first_future_speed_mps": 14.578233037544738
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.0003678849898278713,
+            "corrected_first_speed_mps": 14.996794521405427,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 52,
+            "executed_arc_length_m": 22.687935872429478,
+            "initial_tangent_angle_rad": 0.019161867571455462,
+            "measured_path_projection_mps": 14.997246255494694,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 7.937458006065962,
+            "original_path_length_m": 22.687935872429478,
+            "same_timestamp_max_heading_shift_rad": 0.020515786221503463,
+            "same_timestamp_max_position_shift_m": 7.233081679827566,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 15.0,
+            "vy_mps": 0.0
+          },
+          "elapsed_s": 0.0,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.017233925845592538,
+            "max_output_knot_distance_to_original_polyline_m": 2.5469505511742483e-16,
+            "symmetric_polyline_hausdorff_m": 0.026727973552732626
+          },
+          "ordinal": 0
+        },
+        {
+          "actual_vx_mps": 9.130051114442017,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 6.159787072004586,
+              "lqr_acceleration_request_mps2": -5.635239326982463,
+              "lqr_lookahead_speed_mps": 2.931287854761308,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 5.828722366587878
+            },
+            "timed": {
+              "first_segment_speed_mps": 9.125096677626269,
+              "lqr_acceleration_request_mps2": -4.277551617912384,
+              "lqr_lookahead_speed_mps": 4.424744334738395,
+              "max_same_timestamp_position_shift_m": 2.831513707060367,
+              "stored_first_future_speed_mps": 8.180988166224786
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00025389110669493675,
+            "corrected_first_speed_mps": 9.125096676246773,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 61,
+            "executed_arc_length_m": 8.750759774147067,
+            "initial_tangent_angle_rad": 0.00939230662641858,
+            "measured_path_projection_mps": 9.129640039518716,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 6.159787072975551,
+            "original_path_length_m": 8.750759774147067,
+            "same_timestamp_max_heading_shift_rad": 0.00844356365684398,
+            "same_timestamp_max_position_shift_m": 2.8315258296219667,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 9.130051114442017,
+            "vy_mps": -0.0008914043268876517
+          },
+          "elapsed_s": 0.9991519999999999,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.02880641872661506,
+            "max_output_knot_distance_to_original_polyline_m": 2.1401318664068316e-16,
+            "symmetric_polyline_hausdorff_m": 0.031617381048701244
+          },
+          "ordinal": 10
+        },
+        {
+          "actual_vx_mps": 4.3060340130687464,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 3.5917511051431066,
+              "lqr_acceleration_request_mps2": -3.8659000725719657,
+              "lqr_lookahead_speed_mps": 0.05354393323958462,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 3.0275298550897918
+            },
+            "timed": {
+              "first_segment_speed_mps": 4.278222375494482,
+              "lqr_acceleration_request_mps2": -3.5977795909506147,
+              "lqr_lookahead_speed_mps": 0.3484764630230708,
+              "max_same_timestamp_position_shift_m": 0.37347545055672526,
+              "stored_first_future_speed_mps": 3.569413216797081
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00024846382439136505,
+            "corrected_first_speed_mps": 4.27822237512879,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 23,
+            "executed_arc_length_m": 3.8799548332523845,
+            "initial_tangent_angle_rad": -0.08779006359902601,
+            "measured_path_projection_mps": 4.28941530774649,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 3.591751103112264,
+            "original_path_length_m": 3.8799548332523845,
+            "same_timestamp_max_heading_shift_rad": 0.011857104013024247,
+            "same_timestamp_max_position_shift_m": 0.3734785170237855,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 4.3060340130687464,
+            "vy_mps": 0.0004089165627667972
+          },
+          "elapsed_s": 1.99914,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.031192771917445485,
+            "max_output_knot_distance_to_original_polyline_m": 1.0544461182540321e-16,
+            "symmetric_polyline_hausdorff_m": 0.032159647799359176
+          },
+          "ordinal": 20
+        },
+        {
+          "actual_vx_mps": 0.011139647715840686,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 4.634497174502813,
+              "lqr_acceleration_request_mps2": -0.1869860489962251,
+              "lqr_lookahead_speed_mps": -0.3628324502766095,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 1.9874365607300442
+            },
+            "timed": {
+              "first_segment_speed_mps": 0.011137557413816338,
+              "lqr_acceleration_request_mps2": -0.005597636483206668,
+              "lqr_lookahead_speed_mps": -5.562525057265023e-05,
+              "max_same_timestamp_position_shift_m": 1.0123920370824635,
+              "stored_first_future_speed_mps": 0.00556973851183711
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00023940298706293106,
+            "corrected_first_speed_mps": 0.011137555637197313,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 1.906154418723913,
+            "initial_tangent_angle_rad": -0.019379325662949507,
+            "measured_path_projection_mps": 0.01113755563719723,
+            "negative_speed_clamped_intervals": 16,
+            "original_first_speed_mps": 4.6344971724847195,
+            "original_path_length_m": 3.3413831952839472,
+            "same_timestamp_max_heading_shift_rad": 0.012317281429744033,
+            "same_timestamp_max_position_shift_m": 1.0123994079890544,
+            "terminal_distance_shortfall_m": 1.4352287765600342,
+            "vx_mps": 0.011139647715840686,
+            "vy_mps": 1.8099510846548027e-08
+          },
+          "elapsed_s": 10.000301,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.006957710489109824,
+            "max_output_knot_distance_to_original_polyline_m": 9.398422840457468e-17,
+            "symmetric_polyline_hausdorff_m": 0.03643825476370553
+          },
+          "ordinal": 100
+        }
+      ]
+    },
+    {
+      "archived_calls_retimed": 149,
+      "case_id": "case_01",
+      "seed": 2,
+      "selected_queries": [
+        {
+          "actual_vx_mps": 15.0,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 9.763191251270467,
+              "lqr_acceleration_request_mps2": -7.19462220168662,
+              "lqr_lookahead_speed_mps": 7.085915578144719,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 10.19204116077546
+            },
+            "timed": {
+              "first_segment_speed_mps": 14.999617071413095,
+              "lqr_acceleration_request_mps2": -4.916421325926773,
+              "lqr_lookahead_speed_mps": 9.59193654148055,
+              "max_same_timestamp_position_shift_m": 5.363103211391717,
+              "stored_first_future_speed_mps": 14.341687749123855
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00040340982377529144,
+            "corrected_first_speed_mps": 14.999617069248067,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 47,
+            "executed_arc_length_m": 24.41535648138885,
+            "initial_tangent_angle_rad": 0.007099912543012573,
+            "measured_path_projection_mps": 14.99962193590226,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 9.76319124931028,
+            "original_path_length_m": 24.41535648138885,
+            "same_timestamp_max_heading_shift_rad": 0.023832482015918706,
+            "same_timestamp_max_position_shift_m": 5.36365072505822,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 15.0,
+            "vy_mps": 0.0
+          },
+          "elapsed_s": 0.0,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.024884060281977326,
+            "max_output_knot_distance_to_original_polyline_m": 3.177365940841639e-16,
+            "symmetric_polyline_hausdorff_m": 0.03156407659494809
+          },
+          "ordinal": 0
+        },
+        {
+          "actual_vx_mps": 8.740764537802905,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 6.31234670647059,
+              "lqr_acceleration_request_mps2": -5.081235378225898,
+              "lqr_lookahead_speed_mps": 3.1514056217544177,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 6.369159136044929
+            },
+            "timed": {
+              "first_segment_speed_mps": 8.739842977489094,
+              "lqr_acceleration_request_mps2": -4.061245488711613,
+              "lqr_lookahead_speed_mps": 4.273394500220131,
+              "max_same_timestamp_position_shift_m": 2.448514007497579,
+              "stored_first_future_speed_mps": 8.291396487296359
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.0002430332824587822,
+            "corrected_first_speed_mps": 8.739842978024038,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 54,
+            "executed_arc_length_m": 10.610899545109413,
+            "initial_tangent_angle_rad": 0.012717568172153929,
+            "measured_path_projection_mps": 8.740032165548277,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 6.3123467043539945,
+            "original_path_length_m": 10.610899545109413,
+            "same_timestamp_max_heading_shift_rad": 0.015474043357894597,
+            "same_timestamp_max_position_shift_m": 2.4525601914698885,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 8.740764537802905,
+            "vy_mps": -0.0020076135505887605
+          },
+          "elapsed_s": 0.9991519999999999,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.027889017191060742,
+            "max_output_knot_distance_to_original_polyline_m": 4.906957476017667e-16,
+            "symmetric_polyline_hausdorff_m": 0.034049726899249955
+          },
+          "ordinal": 10
+        },
+        {
+          "actual_vx_mps": 4.27718921078979,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 3.0612646021052448,
+              "lqr_acceleration_request_mps2": -3.271855301597106,
+              "lqr_lookahead_speed_mps": 0.6781483790329736,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 3.144266684760632
+            },
+            "timed": {
+              "first_segment_speed_mps": 4.223622300150186,
+              "lqr_acceleration_request_mps2": -3.4027091872749717,
+              "lqr_lookahead_speed_mps": 0.5342091047873212,
+              "max_same_timestamp_position_shift_m": 0.833674325607717,
+              "stored_first_future_speed_mps": 4.072072538600934
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00025208620354533195,
+            "corrected_first_speed_mps": 4.223622298234406,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 37,
+            "executed_arc_length_m": 4.5670760618559925,
+            "initial_tangent_angle_rad": -0.1265974002176658,
+            "measured_path_projection_mps": 4.242905225845072,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 3.0612645998321186,
+            "original_path_length_m": 4.5670760618559925,
+            "same_timestamp_max_heading_shift_rad": 0.0129561943278846,
+            "same_timestamp_max_position_shift_m": 0.8354182245189145,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 4.27718921078979,
+            "vy_mps": 0.00043316965819536514
+          },
+          "elapsed_s": 1.99914,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.026980595602868807,
+            "max_output_knot_distance_to_original_polyline_m": 1.7596958349576838e-16,
+            "symmetric_polyline_hausdorff_m": 0.04308209875924978
+          },
+          "ordinal": 20
+        },
+        {
+          "actual_vx_mps": 0.01125909331943111,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 4.711396964125805,
+              "lqr_acceleration_request_mps2": -0.17765956227429391,
+              "lqr_lookahead_speed_mps": -0.34406003122915674,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 2.0314175464446893
+            },
+            "timed": {
+              "first_segment_speed_mps": 0.011251373327841624,
+              "lqr_acceleration_request_mps2": -0.005362644918292724,
+              "lqr_lookahead_speed_mps": 0.0005338034828456626,
+              "max_same_timestamp_position_shift_m": 1.0315981996245682,
+              "stored_first_future_speed_mps": 0.005627106187703988
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.0002399650402367115,
+            "corrected_first_speed_mps": 0.011251371653167475,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 1.9597936738217223,
+            "initial_tangent_angle_rad": -0.03703588621402453,
+            "measured_path_projection_mps": 0.011251371653167632,
+            "negative_speed_clamped_intervals": 15,
+            "original_first_speed_mps": 4.711396963111151,
+            "original_path_length_m": 3.405382590048389,
+            "same_timestamp_max_heading_shift_rad": 0.007873077689778227,
+            "same_timestamp_max_position_shift_m": 1.0316263995135362,
+            "terminal_distance_shortfall_m": 1.4455889162266669,
+            "vx_mps": 0.01125909331943111,
+            "vy_mps": 2.0053370671092418e-08
+          },
+          "elapsed_s": 10.000301,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.007878621037975585,
+            "max_output_knot_distance_to_original_polyline_m": 9.905437232176794e-17,
+            "symmetric_polyline_hausdorff_m": 0.05626886436361337
+          },
+          "ordinal": 100
+        }
+      ]
+    },
+    {
+      "archived_calls_retimed": 149,
+      "case_id": "case_02",
+      "seed": 0,
+      "selected_queries": [
+        {
+          "actual_vx_mps": 10.0,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 12.145381703404322,
+              "lqr_acceleration_request_mps2": 2.611106956800407,
+              "lqr_lookahead_speed_mps": 12.872217652480447,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 11.997480199389798
+            },
+            "timed": {
+              "first_segment_speed_mps": 9.999422265081451,
+              "lqr_acceleration_request_mps2": 1.6793673373186768,
+              "lqr_lookahead_speed_mps": 11.847304071050544,
+              "max_same_timestamp_position_shift_m": 2.199516604654491,
+              "stored_first_future_speed_mps": 10.296848197290005
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00028171297162771225,
+            "corrected_first_speed_mps": 9.99942226639783,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 72.78038296046996,
+            "initial_tangent_angle_rad": 0.01074931779411772,
+            "measured_path_projection_mps": 9.999422266397827,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 12.145381702705446,
+            "original_path_length_m": 74.97999138268527,
+            "same_timestamp_max_heading_shift_rad": 0.017628004520434074,
+            "same_timestamp_max_position_shift_m": 2.199607987303399,
+            "terminal_distance_shortfall_m": 2.199608422215306,
+            "vx_mps": 10.0,
+            "vy_mps": 0.0
+          },
+          "elapsed_s": 0.0,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.03373841106476456,
+            "max_output_knot_distance_to_original_polyline_m": 7.909960801216732e-16,
+            "symmetric_polyline_hausdorff_m": 2.196918942246086
+          },
+          "ordinal": 0
+        },
+        {
+          "actual_vx_mps": 12.411933319845705,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 13.826750718436593,
+              "lqr_acceleration_request_mps2": 0.8071200515312476,
+              "lqr_lookahead_speed_mps": 13.299765376530077,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 13.697019381565733
+            },
+            "timed": {
+              "first_segment_speed_mps": 12.410683486977879,
+              "lqr_acceleration_request_mps2": 0.19024472177060858,
+              "lqr_lookahead_speed_mps": 12.621202513793374,
+              "max_same_timestamp_position_shift_m": 1.4513769438490272,
+              "stored_first_future_speed_mps": 12.574126223575702
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00022606691345572472,
+            "corrected_first_speed_mps": 12.410683485194701,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 74.25862974449203,
+            "initial_tangent_angle_rad": -0.015577134334902999,
+            "measured_path_projection_mps": 12.410683485194701,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 13.826750718847084,
+            "original_path_length_m": 75.71009865898567,
+            "same_timestamp_max_heading_shift_rad": 0.011060663855176608,
+            "same_timestamp_max_position_shift_m": 1.4514688539298042,
+            "terminal_distance_shortfall_m": 1.4514689144936455,
+            "vx_mps": 12.411933319845705,
+            "vy_mps": -0.01643467582288006
+          },
+          "elapsed_s": 0.9991519999999999,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.02406309592435964,
+            "max_output_knot_distance_to_original_polyline_m": 8.299891251473791e-16,
+            "symmetric_polyline_hausdorff_m": 1.4513777629271636
+          },
+          "ordinal": 10
+        },
+        {
+          "actual_vx_mps": 10.77761194480199,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 10.950950604785723,
+              "lqr_acceleration_request_mps2": -1.0364932323056826,
+              "lqr_lookahead_speed_mps": 9.637469389265739,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 10.662035442475874
+            },
+            "timed": {
+              "first_segment_speed_mps": 10.767287255828682,
+              "lqr_acceleration_request_mps2": -1.1163549233733538,
+              "lqr_lookahead_speed_mps": 9.5496215290913,
+              "max_same_timestamp_position_shift_m": 0.18825493240728974,
+              "stored_first_future_speed_mps": 10.516550981486947
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00024785101413726807,
+            "corrected_first_speed_mps": 10.767287255333203,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 69.17041792432467,
+            "initial_tangent_angle_rad": 0.04348284061776428,
+            "measured_path_projection_mps": 10.767287255333201,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 10.950950606014388,
+            "original_path_length_m": 69.3586728587729,
+            "same_timestamp_max_heading_shift_rad": 0.0036212071022741626,
+            "same_timestamp_max_position_shift_m": 0.18825493444824615,
+            "terminal_distance_shortfall_m": 0.1882549344482385,
+            "vx_mps": 10.77761194480199,
+            "vy_mps": -0.0031601694243935277
+          },
+          "elapsed_s": 1.99914,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.032126317912282355,
+            "max_output_knot_distance_to_original_polyline_m": 6.104694157617541e-16,
+            "symmetric_polyline_hausdorff_m": 0.18825493444823793
+          },
+          "ordinal": 20
+        },
+        {
+          "actual_vx_mps": 11.90335573268978,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 12.946344276053315,
+              "lqr_acceleration_request_mps2": 2.9350127345067327,
+              "lqr_lookahead_speed_mps": 15.131869740647186,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 13.207422206468086
+            },
+            "timed": {
+              "first_segment_speed_mps": 11.897237599614352,
+              "lqr_acceleration_request_mps2": 2.477066527594642,
+              "lqr_lookahead_speed_mps": 14.628128913043886,
+              "max_same_timestamp_position_shift_m": 1.0753343114629388,
+              "stored_first_future_speed_mps": 12.37565176735523
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00024157296866178513,
+            "corrected_first_speed_mps": 11.8972376007147,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 117.81289199272229,
+            "initial_tangent_angle_rad": 0.032174444637480176,
+            "measured_path_projection_mps": 11.897237600714702,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 12.94634427651853,
+            "original_path_length_m": 118.88822633542121,
+            "same_timestamp_max_heading_shift_rad": 0.005166759143320102,
+            "same_timestamp_max_position_shift_m": 1.0753343426989501,
+            "terminal_distance_shortfall_m": 1.0753343426989233,
+            "vx_mps": 11.90335573268978,
+            "vy_mps": 0.0013206249880418478
+          },
+          "elapsed_s": 10.000301,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.017685564467687123,
+            "max_output_knot_distance_to_original_polyline_m": 3.2018221538658316e-16,
+            "symmetric_polyline_hausdorff_m": 1.0753343426989135
+          },
+          "ordinal": 100
+        }
+      ]
+    },
+    {
+      "archived_calls_retimed": 149,
+      "case_id": "case_02",
+      "seed": 1,
+      "selected_queries": [
+        {
+          "actual_vx_mps": 10.0,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 11.826156422919908,
+              "lqr_acceleration_request_mps2": 2.419877338625363,
+              "lqr_lookahead_speed_mps": 12.661865072487899,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 12.099533716729063
+            },
+            "timed": {
+              "first_segment_speed_mps": 9.999932426054055,
+              "lqr_acceleration_request_mps2": 1.630306726201604,
+              "lqr_lookahead_speed_mps": 11.793337398821764,
+              "max_same_timestamp_position_shift_m": 1.8718764767982066,
+              "stored_first_future_speed_mps": 10.651719125904833
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.0003743530251085758,
+            "corrected_first_speed_mps": 9.99993242657067,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 63.95451150135109,
+            "initial_tangent_angle_rad": -0.0036762346343521897,
+            "measured_path_projection_mps": 9.99993242657067,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 11.826156420962876,
+            "original_path_length_m": 65.82639109560314,
+            "same_timestamp_max_heading_shift_rad": 0.013906994062785047,
+            "same_timestamp_max_position_shift_m": 1.871879561346326,
+            "terminal_distance_shortfall_m": 1.87187959425205,
+            "vx_mps": 10.0,
+            "vy_mps": 0.0
+          },
+          "elapsed_s": 0.0,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.03855526567882635,
+            "max_output_knot_distance_to_original_polyline_m": 6.266684586094346e-16,
+            "symmetric_polyline_hausdorff_m": 1.8662165150622279
+          },
+          "ordinal": 0
+        },
+        {
+          "actual_vx_mps": 10.926223564600765,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 10.380341344614568,
+              "lqr_acceleration_request_mps2": -2.2186331804695847,
+              "lqr_lookahead_speed_mps": 8.485727066084221,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 10.19511848487017
+            },
+            "timed": {
+              "first_segment_speed_mps": 10.924157382311677,
+              "lqr_acceleration_request_mps2": -1.9807629099004407,
+              "lqr_lookahead_speed_mps": 8.74738436371028,
+              "max_same_timestamp_position_shift_m": 0.5577673828229308,
+              "stored_first_future_speed_mps": 10.626638833884364
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.0002478277310729027,
+            "corrected_first_speed_mps": 10.924157380439086,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 6,
+            "executed_arc_length_m": 29.698516402669338,
+            "initial_tangent_angle_rad": 0.016967661507120535,
+            "measured_path_projection_mps": 10.924513223322037,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 10.380341344456724,
+            "original_path_length_m": 29.698516402669338,
+            "same_timestamp_max_heading_shift_rad": 0.006710445580723763,
+            "same_timestamp_max_position_shift_m": 0.5577761758369522,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 10.926223564600765,
+            "vy_mps": -0.008106440265983925
+          },
+          "elapsed_s": 0.9991519999999999,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.024090854176658016,
+            "max_output_knot_distance_to_original_polyline_m": 1.3097364053088281e-15,
+            "symmetric_polyline_hausdorff_m": 0.04316593923644791
+          },
+          "ordinal": 10
+        },
+        {
+          "actual_vx_mps": 10.06192320650998,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 11.917667690057005,
+              "lqr_acceleration_request_mps2": 1.0434798753486374,
+              "lqr_lookahead_speed_mps": 11.209751069393482,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 11.73618505494315
+            },
+            "timed": {
+              "first_segment_speed_mps": 10.061692125306136,
+              "lqr_acceleration_request_mps2": 0.23689941292702765,
+              "lqr_lookahead_speed_mps": 10.322512560729711,
+              "max_same_timestamp_position_shift_m": 1.9023567116819322,
+              "stored_first_future_speed_mps": 10.264497409686276
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.0002528470940887928,
+            "corrected_first_speed_mps": 10.061692123620668,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 69.20469983851176,
+            "initial_tangent_angle_rad": 0.006201736381037998,
+            "measured_path_projection_mps": 10.061692123620668,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 11.917667692236915,
+            "original_path_length_m": 71.1070747963434,
+            "same_timestamp_max_heading_shift_rad": 0.01811415054408328,
+            "same_timestamp_max_position_shift_m": 1.9023719291978236,
+            "terminal_distance_shortfall_m": 1.9023749578316398,
+            "vx_mps": 10.06192320650998,
+            "vy_mps": -0.0060604396350373915
+          },
+          "elapsed_s": 1.99914,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.04872573290140203,
+            "max_output_knot_distance_to_original_polyline_m": 1.3398849352418877e-15,
+            "symmetric_polyline_hausdorff_m": 1.9023558498905746
+          },
+          "ordinal": 20
+        },
+        {
+          "actual_vx_mps": 12.93915742518426,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 5.279068344661519,
+              "lqr_acceleration_request_mps2": -9.468808025794713,
+              "lqr_lookahead_speed_mps": 2.5234685968100763,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 5.838147223289483
+            },
+            "timed": {
+              "first_segment_speed_mps": 12.786063512986091,
+              "lqr_acceleration_request_mps2": -6.145505053527565,
+              "lqr_lookahead_speed_mps": 6.179101866303939,
+              "max_same_timestamp_position_shift_m": 7.728685514535755,
+              "stored_first_future_speed_mps": 11.786165043036656
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00024214619770646095,
+            "corrected_first_speed_mps": 12.786063513481471,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 17,
+            "executed_arc_length_m": 23.840245421139077,
+            "initial_tangent_angle_rad": 0.13425792898231345,
+            "measured_path_projection_mps": 12.823318777825843,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 5.279068345570379,
+            "original_path_length_m": 23.840245421139077,
+            "same_timestamp_max_heading_shift_rad": 0.08180515475860364,
+            "same_timestamp_max_position_shift_m": 7.728690879090024,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 12.93915742518426,
+            "vy_mps": 0.004495053154525693
+          },
+          "elapsed_s": 10.000301,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.046626211529287816,
+            "max_output_knot_distance_to_original_polyline_m": 1.4427282093963627e-16,
+            "symmetric_polyline_hausdorff_m": 0.04728228627507192
+          },
+          "ordinal": 100
+        }
+      ]
+    },
+    {
+      "archived_calls_retimed": 149,
+      "case_id": "case_02",
+      "seed": 2,
+      "selected_queries": [
+        {
+          "actual_vx_mps": 10.0,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 12.760564938943352,
+              "lqr_acceleration_request_mps2": 3.273865035194364,
+              "lqr_lookahead_speed_mps": 13.6012515387138,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 12.915216830900745
+            },
+            "timed": {
+              "first_segment_speed_mps": 9.999168829368015,
+              "lqr_acceleration_request_mps2": 2.079372015149914,
+              "lqr_lookahead_speed_mps": 12.287309216664905,
+              "max_same_timestamp_position_shift_m": 2.829836684279144,
+              "stored_first_future_speed_mps": 10.72587639175967
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.0003937389701604843,
+            "corrected_first_speed_mps": 9.999168830572064,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 67.75745302243675,
+            "initial_tangent_angle_rad": -0.012893261358064952,
+            "measured_path_projection_mps": 9.999168830572064,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 12.76056493738322,
+            "original_path_length_m": 70.58788403191815,
+            "same_timestamp_max_heading_shift_rad": 0.018359729709312107,
+            "same_timestamp_max_position_shift_m": 2.83043070181975,
+            "terminal_distance_shortfall_m": 2.8304310094814014,
+            "vx_mps": 10.0,
+            "vy_mps": 0.0
+          },
+          "elapsed_s": 0.0,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.04442170262479312,
+            "max_output_knot_distance_to_original_polyline_m": 6.006653470351379e-16,
+            "symmetric_polyline_hausdorff_m": 2.8258758759712985
+          },
+          "ordinal": 0
+        },
+        {
+          "actual_vx_mps": 11.299695358180545,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 14.44993349371119,
+              "lqr_acceleration_request_mps2": 0.7749029714346569,
+              "lqr_lookahead_speed_mps": 12.152088626758667,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 13.277524568387944
+            },
+            "timed": {
+              "first_segment_speed_mps": 11.29897147002253,
+              "lqr_acceleration_request_mps2": -0.5930267448811771,
+              "lqr_lookahead_speed_mps": 10.64736593881125,
+              "max_same_timestamp_position_shift_m": 3.2294535068795085,
+              "stored_first_future_speed_mps": 10.783060493716286
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.0002489672042429447,
+            "corrected_first_speed_mps": 11.298971470944283,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 69.2673377918337,
+            "initial_tangent_angle_rad": 0.009906334587081197,
+            "measured_path_projection_mps": 11.298971470944283,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 14.4499334917184,
+            "original_path_length_m": 72.49707386312717,
+            "same_timestamp_max_heading_shift_rad": 0.03924006042166435,
+            "same_timestamp_max_position_shift_m": 3.2296851125974504,
+            "terminal_distance_shortfall_m": 3.2297360712934733,
+            "vx_mps": 11.299695358180545,
+            "vy_mps": -0.017104622455116687
+          },
+          "elapsed_s": 0.9991519999999999,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.029066210404716474,
+            "max_output_knot_distance_to_original_polyline_m": 7.332105367925185e-16,
+            "symmetric_polyline_hausdorff_m": 3.227334838396469
+          },
+          "ordinal": 10
+        },
+        {
+          "actual_vx_mps": 10.434231597255648,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 12.062838499849342,
+              "lqr_acceleration_request_mps2": 0.6788388766876369,
+              "lqr_lookahead_speed_mps": 11.180954361612049,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 11.765694700413308
+            },
+            "timed": {
+              "first_segment_speed_mps": 10.432074646678512,
+              "lqr_acceleration_request_mps2": -0.03282418913717419,
+              "lqr_lookahead_speed_mps": 10.398124989204756,
+              "max_same_timestamp_position_shift_m": 1.6714653349481523,
+              "stored_first_future_speed_mps": 10.472604019416384
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.0002417219802737236,
+            "corrected_first_speed_mps": 10.432074648733051,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 70.10638678410287,
+            "initial_tangent_angle_rad": 0.019451961796477575,
+            "measured_path_projection_mps": 10.43207464873305,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 12.062838501069209,
+            "original_path_length_m": 71.77791973274743,
+            "same_timestamp_max_heading_shift_rad": 0.025317151460205037,
+            "same_timestamp_max_position_shift_m": 1.671532889677387,
+            "terminal_distance_shortfall_m": 1.6715329486445683,
+            "vx_mps": 10.434231597255648,
+            "vy_mps": -0.009406567804309728
+          },
+          "elapsed_s": 1.99914,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.03832482706137098,
+            "max_output_knot_distance_to_original_polyline_m": 8.719031038389108e-16,
+            "symmetric_polyline_hausdorff_m": 1.6715298247568697
+          },
+          "ordinal": 20
+        },
+        {
+          "actual_vx_mps": 11.983867426233514,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 6.352937204639867,
+              "lqr_acceleration_request_mps2": -8.076994989728098,
+              "lqr_lookahead_speed_mps": 3.099172937532608,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 6.672081821275633
+            },
+            "timed": {
+              "first_segment_speed_mps": 11.949326238908784,
+              "lqr_acceleration_request_mps2": -5.66578058875425,
+              "lqr_lookahead_speed_mps": 5.75150877860384,
+              "max_same_timestamp_position_shift_m": 5.745131919160485,
+              "stored_first_future_speed_mps": 11.117178472146003
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00023962603881955147,
+            "corrected_first_speed_mps": 11.949326237778294,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 13,
+            "executed_arc_length_m": 19.327636161952757,
+            "initial_tangent_angle_rad": 0.05829941063322503,
+            "measured_path_projection_mps": 11.963961233951691,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 6.352937204001138,
+            "original_path_length_m": 19.327636161952757,
+            "same_timestamp_max_heading_shift_rad": 0.03690416553736776,
+            "same_timestamp_max_position_shift_m": 5.745220627527631,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 11.983867426233514,
+            "vy_mps": 0.007784109272634794
+          },
+          "elapsed_s": 10.000301,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.03937677820431738,
+            "max_output_knot_distance_to_original_polyline_m": 1.63423373703303e-16,
+            "symmetric_polyline_hausdorff_m": 0.03996375546495037
+          },
+          "ordinal": 100
+        }
+      ]
+    },
+    {
+      "archived_calls_retimed": 149,
+      "case_id": "case_07",
+      "seed": 0,
+      "selected_queries": [
+        {
+          "actual_vx_mps": 15.0,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 11.175228637807013,
+              "lqr_acceleration_request_mps2": -3.8275700775719317,
+              "lqr_lookahead_speed_mps": 10.789672914670875,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 12.311849923828387
+            },
+            "timed": {
+              "first_segment_speed_mps": 14.999475280307141,
+              "lqr_acceleration_request_mps2": -2.148996508980749,
+              "lqr_lookahead_speed_mps": 12.636103840121176,
+              "max_same_timestamp_position_shift_m": 3.9196497895754874,
+              "stored_first_future_speed_mps": 15.3435573706473
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00029879389330744743,
+            "corrected_first_speed_mps": 14.999475280190781,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 8,
+            "executed_arc_length_m": 52.64586911662811,
+            "initial_tangent_angle_rad": -0.0036144822540099875,
+            "measured_path_projection_mps": 14.99990201649194,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 11.175228638855463,
+            "original_path_length_m": 52.64586911662811,
+            "same_timestamp_max_heading_shift_rad": 0.042238151196479876,
+            "same_timestamp_max_position_shift_m": 3.920244165736568,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 15.0,
+            "vy_mps": 0.0
+          },
+          "elapsed_s": 0.0,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.03840818545483625,
+            "max_output_knot_distance_to_original_polyline_m": 7.61189944277565e-16,
+            "symmetric_polyline_hausdorff_m": 0.04475252860170642
+          },
+          "ordinal": 0
+        },
+        {
+          "actual_vx_mps": 12.666609984426103,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 13.417071477293643,
+              "lqr_acceleration_request_mps2": -1.4926298037795054,
+              "lqr_lookahead_speed_mps": 11.024717200268647,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 12.909859835821893
+            },
+            "timed": {
+              "first_segment_speed_mps": 12.666621983709131,
+              "lqr_acceleration_request_mps2": -1.8201723622548438,
+              "lqr_lookahead_speed_mps": 10.664420385945775,
+              "max_same_timestamp_position_shift_m": 0.7692077872343361,
+              "stored_first_future_speed_mps": 12.31479115105259
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.0002475460059940815,
+            "corrected_first_speed_mps": 12.666621985826847,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 69.98636542495233,
+            "initial_tangent_angle_rad": -0.0023589421713538276,
+            "measured_path_projection_mps": 12.666621985826845,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 13.417071479525381,
+            "original_path_length_m": 70.75557615599332,
+            "same_timestamp_max_heading_shift_rad": 0.017063736486195705,
+            "same_timestamp_max_position_shift_m": 0.7692107310410423,
+            "terminal_distance_shortfall_m": 0.7692107310409995,
+            "vx_mps": 12.666609984426103,
+            "vy_mps": -0.020027531610616725
+          },
+          "elapsed_s": 0.9991519999999999,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.029333096272302298,
+            "max_output_knot_distance_to_original_polyline_m": 1.1416229825455264e-15,
+            "symmetric_polyline_hausdorff_m": 0.7692107310409986
+          },
+          "ordinal": 10
+        },
+        {
+          "actual_vx_mps": 10.202905401713041,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 4.251635283480358,
+              "lqr_acceleration_request_mps2": -7.846343643131359,
+              "lqr_lookahead_speed_mps": 1.5719273942685468,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 5.115082721726562
+            },
+            "timed": {
+              "first_segment_speed_mps": 10.194538415412357,
+              "lqr_acceleration_request_mps2": -9.352770296725316,
+              "lqr_lookahead_speed_mps": -0.0851419246848053,
+              "max_same_timestamp_position_shift_m": 2.9355381219647825,
+              "stored_first_future_speed_mps": 9.8212736203548
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00024337926879525185,
+            "corrected_first_speed_mps": 10.194538415579439,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 72,
+            "executed_arc_length_m": 6.142573651519692,
+            "initial_tangent_angle_rad": -0.023325291459623386,
+            "measured_path_projection_mps": 10.200168053428536,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 4.25163528401886,
+            "original_path_length_m": 6.142573651519692,
+            "same_timestamp_max_heading_shift_rad": 0.026191425109477008,
+            "same_timestamp_max_position_shift_m": 2.9391595636315597,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 10.202905401713041,
+            "vy_mps": -0.0016322509772625036
+          },
+          "elapsed_s": 1.99914,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.026334754425510098,
+            "max_output_knot_distance_to_original_polyline_m": 6.48675152987925e-17,
+            "symmetric_polyline_hausdorff_m": 0.06969248002442335
+          },
+          "ordinal": 20
+        },
+        {
+          "actual_vx_mps": -1.0710374024449163,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 6.2581828031226205,
+              "lqr_acceleration_request_mps2": 2.443305312570111,
+              "lqr_lookahead_speed_mps": 1.616598441382206,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 3.7450917730025304
+            },
+            "timed": {
+              "first_segment_speed_mps": 6.2581828031226205,
+              "lqr_acceleration_request_mps2": 2.443305312570111,
+              "lqr_lookahead_speed_mps": 1.616598441382206,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 3.7450917730025304
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": "negative_longitudinal_velocity",
+            "compute_seconds": 8.285697549581528e-05,
+            "corrected_first_speed_mps": 6.258182803016344,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 16.638494808234604,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 6.258182803016344,
+            "original_path_length_m": 16.638494808234604,
+            "same_timestamp_max_heading_shift_rad": 0.0,
+            "same_timestamp_max_position_shift_m": 0.0,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": -1.0710374024449163,
+            "vy_mps": -12.8826053473882
+          },
+          "elapsed_s": 10.300025999999999,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 5.42366781713283e-16,
+            "max_output_knot_distance_to_original_polyline_m": 0.0,
+            "symmetric_polyline_hausdorff_m": 0.0
+          },
+          "ordinal": 103
+        }
+      ]
+    },
+    {
+      "archived_calls_retimed": 149,
+      "case_id": "case_07",
+      "seed": 1,
+      "selected_queries": [
+        {
+          "actual_vx_mps": 15.0,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 9.971245474010638,
+              "lqr_acceleration_request_mps2": -5.596155909573262,
+              "lqr_lookahead_speed_mps": 8.844228499469413,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 11.1367175424562
+            },
+            "timed": {
+              "first_segment_speed_mps": 14.999803565924896,
+              "lqr_acceleration_request_mps2": -3.3891965784159326,
+              "lqr_lookahead_speed_mps": 11.271883763742474,
+              "max_same_timestamp_position_shift_m": 5.1524486425332725,
+              "stored_first_future_speed_mps": 15.121958609968038
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00037732813507318497,
+            "corrected_first_speed_mps": 14.999803564257896,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 40,
+            "executed_arc_length_m": 31.990112066243146,
+            "initial_tangent_angle_rad": 0.004559769459900895,
+            "measured_path_projection_mps": 14.999844064038722,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 9.97124547356875,
+            "original_path_length_m": 31.990112066243146,
+            "same_timestamp_max_heading_shift_rad": 0.015501001312432853,
+            "same_timestamp_max_position_shift_m": 5.1532134417243585,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 15.0,
+            "vy_mps": 0.0
+          },
+          "elapsed_s": 0.0,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.029553663287197107,
+            "max_output_knot_distance_to_original_polyline_m": 7.371362737882887e-16,
+            "symmetric_polyline_hausdorff_m": 0.04113377397921435
+          },
+          "ordinal": 0
+        },
+        {
+          "actual_vx_mps": 12.232293650453823,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 8.31037550660395,
+              "lqr_acceleration_request_mps2": -5.95586568574663,
+              "lqr_lookahead_speed_mps": 5.6808413961325295,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 8.162478142912585
+            },
+            "timed": {
+              "first_segment_speed_mps": 12.218293790516805,
+              "lqr_acceleration_request_mps2": -4.252294556956469,
+              "lqr_lookahead_speed_mps": 7.554769637801707,
+              "max_same_timestamp_position_shift_m": 4.010772363748401,
+              "stored_first_future_speed_mps": 11.26695572135595
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00025090668350458145,
+            "corrected_first_speed_mps": 12.218293791255999,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 51,
+            "executed_arc_length_m": 17.681063528270894,
+            "initial_tangent_angle_rad": 0.03242432839989281,
+            "measured_path_projection_mps": 12.225653307933449,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 8.310375505462893,
+            "original_path_length_m": 17.681063528270894,
+            "same_timestamp_max_heading_shift_rad": 0.015208393186691378,
+            "same_timestamp_max_position_shift_m": 4.011067538738489,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 12.232293650453823,
+            "vy_mps": -0.006501627163963155
+          },
+          "elapsed_s": 0.9991519999999999,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.025459605712427846,
+            "max_output_knot_distance_to_original_polyline_m": 6.105835245384052e-16,
+            "symmetric_polyline_hausdorff_m": 0.03715166268717941
+          },
+          "ordinal": 10
+        },
+        {
+          "actual_vx_mps": 9.331399175455234,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 9.227093699555498,
+              "lqr_acceleration_request_mps2": 0.2846136204557048,
+              "lqr_lookahead_speed_mps": 9.644474157956509,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 9.669276179327388
+            },
+            "timed": {
+              "first_segment_speed_mps": 9.330962421536588,
+              "lqr_acceleration_request_mps2": 0.32984908241036304,
+              "lqr_lookahead_speed_mps": 9.694233166106633,
+              "max_same_timestamp_position_shift_m": 0.10646496899425983,
+              "stored_first_future_speed_mps": 9.751629794212132
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00024878885596990585,
+            "corrected_first_speed_mps": 9.330962420706511,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 70.17411138797237,
+            "initial_tangent_angle_rad": 0.009194926337720758,
+            "measured_path_projection_mps": 9.33096242099047,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 9.22709370107539,
+            "original_path_length_m": 70.17411138797237,
+            "same_timestamp_max_heading_shift_rad": 0.0027830680912787065,
+            "same_timestamp_max_position_shift_m": 0.10646543791299305,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 9.331399175455234,
+            "vy_mps": -0.004599109696303411
+          },
+          "elapsed_s": 1.99914,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.032448339253368215,
+            "max_output_knot_distance_to_original_polyline_m": 6.741725212549474e-16,
+            "symmetric_polyline_hausdorff_m": 0.04136412053283161
+          },
+          "ordinal": 20
+        },
+        {
+          "actual_vx_mps": 4.234626356651563,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 7.4955933125295005,
+              "lqr_acceleration_request_mps2": 3.1556760202262817,
+              "lqr_lookahead_speed_mps": 7.7058699789004725,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 6.8186398016094305
+            },
+            "timed": {
+              "first_segment_speed_mps": 4.230187090657047,
+              "lqr_acceleration_request_mps2": 1.7331004803679315,
+              "lqr_lookahead_speed_mps": 6.1410368850562875,
+              "max_same_timestamp_position_shift_m": 3.3463911288417876,
+              "stored_first_future_speed_mps": 4.229894580519341
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00024043535813689232,
+            "corrected_first_speed_mps": 4.230187091259472,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 61.26363778739211,
+            "initial_tangent_angle_rad": 0.0376136789865269,
+            "measured_path_projection_mps": 4.230187091259473,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 7.495593311256237,
+            "original_path_length_m": 64.61067916288883,
+            "same_timestamp_max_heading_shift_rad": 0.04033478583037898,
+            "same_timestamp_max_position_shift_m": 3.3470307083085777,
+            "terminal_distance_shortfall_m": 3.3470413754967154,
+            "vx_mps": 4.234626356651563,
+            "vy_mps": -0.03840113707532708
+          },
+          "elapsed_s": 5.400253,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.03598699997306009,
+            "max_output_knot_distance_to_original_polyline_m": 4.223905788073706e-16,
+            "symmetric_polyline_hausdorff_m": 3.3453015697077793
+          },
+          "ordinal": 54
+        }
+      ]
+    },
+    {
+      "archived_calls_retimed": 149,
+      "case_id": "case_07",
+      "seed": 2,
+      "selected_queries": [
+        {
+          "actual_vx_mps": 15.0,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 11.493041049735018,
+              "lqr_acceleration_request_mps2": -5.007302075129772,
+              "lqr_lookahead_speed_mps": 9.491967717357252,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 12.323847680951006
+            },
+            "timed": {
+              "first_segment_speed_mps": 14.996978067728357,
+              "lqr_acceleration_request_mps2": -3.4670859826366414,
+              "lqr_lookahead_speed_mps": 11.186205419099695,
+              "max_same_timestamp_position_shift_m": 3.590858362149447,
+              "stored_first_future_speed_mps": 15.101917844932172
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.0003954460844397545,
+            "corrected_first_speed_mps": 14.99697806829037,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 34,
+            "executed_arc_length_m": 33.99675561279483,
+            "initial_tangent_angle_rad": -0.0164322805879369,
+            "measured_path_projection_mps": 14.997974896728884,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 11.493041050068761,
+            "original_path_length_m": 33.99675561279483,
+            "same_timestamp_max_heading_shift_rad": 0.02286918906427349,
+            "same_timestamp_max_position_shift_m": 3.591913247686468,
+            "terminal_distance_shortfall_m": 0.0,
+            "vx_mps": 15.0,
+            "vy_mps": 0.0
+          },
+          "elapsed_s": 0.0,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.032890606663617566,
+            "max_output_knot_distance_to_original_polyline_m": 7.039092643112579e-16,
+            "symmetric_polyline_hausdorff_m": 0.041931120833247515
+          },
+          "ordinal": 0
+        },
+        {
+          "actual_vx_mps": 12.326366785382922,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 13.531335565420283,
+              "lqr_acceleration_request_mps2": -1.5365227072711383,
+              "lqr_lookahead_speed_mps": 10.63619180738467,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 12.810429147057702
+            },
+            "timed": {
+              "first_segment_speed_mps": 12.323448596386612,
+              "lqr_acceleration_request_mps2": -2.0622616044079,
+              "lqr_lookahead_speed_mps": 10.057879020534232,
+              "max_same_timestamp_position_shift_m": 1.2379636652767658,
+              "stored_first_future_speed_mps": 11.854278651164975
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00024841073900461197,
+            "corrected_first_speed_mps": 12.323448595169525,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 69.2405611620291,
+            "initial_tangent_angle_rad": 0.01941376512585403,
+            "measured_path_projection_mps": 12.323448595169525,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 13.531335566942571,
+            "original_path_length_m": 70.47864530809652,
+            "same_timestamp_max_heading_shift_rad": 0.01797154856860444,
+            "same_timestamp_max_position_shift_m": 1.2380841460673906,
+            "terminal_distance_shortfall_m": 1.238084146067422,
+            "vx_mps": 12.326366785382922,
+            "vy_mps": -0.030670610355524305
+          },
+          "elapsed_s": 0.9991519999999999,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.033694160022256836,
+            "max_output_knot_distance_to_original_polyline_m": 8.664103440325088e-16,
+            "symmetric_polyline_hausdorff_m": 1.2380753306605967
+          },
+          "ordinal": 10
+        },
+        {
+          "actual_vx_mps": 9.849832835914677,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 10.428656818376824,
+              "lqr_acceleration_request_mps2": -0.6947135574813034,
+              "lqr_lookahead_speed_mps": 9.085647922685244,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 10.071500823982056
+            },
+            "timed": {
+              "first_segment_speed_mps": 9.84503623014512,
+              "lqr_acceleration_request_mps2": -0.9468007133963142,
+              "lqr_lookahead_speed_mps": 8.808352051178732,
+              "max_same_timestamp_position_shift_m": 0.5982068097218871,
+              "stored_first_future_speed_mps": 9.608963784585448
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00025827204808592796,
+            "corrected_first_speed_mps": 9.845036230380396,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 70.65325698471237,
+            "initial_tangent_angle_rad": 0.02947332240113011,
+            "measured_path_projection_mps": 9.845036230380394,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 10.428656816619215,
+            "original_path_length_m": 71.25146808560713,
+            "same_timestamp_max_heading_shift_rad": 0.02148448714762691,
+            "same_timestamp_max_position_shift_m": 0.5982111008947971,
+            "terminal_distance_shortfall_m": 0.5982111008947584,
+            "vx_mps": 9.849832835914677,
+            "vy_mps": -0.017603377717450804
+          },
+          "elapsed_s": 1.99914,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.03471126218175941,
+            "max_output_knot_distance_to_original_polyline_m": 4.3534254293992285e-16,
+            "symmetric_polyline_hausdorff_m": 0.5982111008947497
+          },
+          "ordinal": 20
+        },
+        {
+          "actual_vx_mps": 6.029135226780817,
+          "arms": {
+            "original": {
+              "first_segment_speed_mps": 7.788616401223535,
+              "lqr_acceleration_request_mps2": -0.2527870127119543,
+              "lqr_lookahead_speed_mps": 5.751069512797668,
+              "max_same_timestamp_position_shift_m": 0.0,
+              "stored_first_future_speed_mps": 6.698889522657079
+            },
+            "timed": {
+              "first_segment_speed_mps": 6.0287116258335045,
+              "lqr_acceleration_request_mps2": -1.0213030403147514,
+              "lqr_lookahead_speed_mps": 4.905701882434591,
+              "max_same_timestamp_position_shift_m": 1.8036615010350943,
+              "stored_first_future_speed_mps": 5.3036185515739644
+            }
+          },
+          "diagnostic": {
+            "arc_progress_monotone": true,
+            "bypass_reason": null,
+            "compute_seconds": 0.00024800002574920654,
+            "corrected_first_speed_mps": 6.0287116239796275,
+            "duplicate_edge_count": 0,
+            "enabled": true,
+            "endpoint_hold_intervals": 0,
+            "executed_arc_length_m": 47.72176595094567,
+            "initial_tangent_angle_rad": 0.011243715796215139,
+            "measured_path_projection_mps": 6.0287116239796275,
+            "negative_speed_clamped_intervals": 0,
+            "original_first_speed_mps": 7.788616402187408,
+            "original_path_length_m": 49.52566834860865,
+            "same_timestamp_max_heading_shift_rad": 0.12719587476783412,
+            "same_timestamp_max_position_shift_m": 1.8038995520154275,
+            "terminal_distance_shortfall_m": 1.8039023976629807,
+            "vx_mps": 6.029135226780817,
+            "vy_mps": -0.003780122458895724
+          },
+          "elapsed_s": 10.000301,
+          "geometry": {
+            "max_interpolated_output_distance_to_original_polyline_m": 0.11077782932660564,
+            "max_output_knot_distance_to_original_polyline_m": 1.7837060179833673e-15,
+            "symmetric_polyline_hausdorff_m": 1.8030615734913606
+          },
+          "ordinal": 100
+        }
+      ]
+    }
+  ],
+  "scope": "Open-loop replay of archived states/references; these trajectories are not counterfactual closed-loop outcomes. No future state enters the retimer.",
+  "wall_seconds": 8.285741644911468
+}

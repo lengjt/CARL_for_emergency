@@ -1,0 +1,26 @@
+{
+  "version": "arc_speed_offset_v1",
+  "frozen_before_offline_and_closed_loop": true,
+  "cases": ["case_00", "case_01", "case_02", "case_07"],
+  "seeds": [0, 1, 2],
+  "new_intervention_rollouts": 12,
+  "disabled_reproduction_rollouts": 1,
+  "budget_wall_seconds": 1800,
+  "algorithm": {
+    "blend_seconds": 2.0,
+    "dt_seconds": 0.1,
+    "future_poses": 80,
+    "horizon_seconds": 8.0,
+    "point_epsilon_m": 0.00000001,
+    "negative_vx_bypass_mps": -0.1,
+    "large_sideslip_bypass_rad": 0.5235987755982988,
+    "path_tangent_bypass_rad": 1.0471975511965976
+  },
+  "rationale": "Subtract the initial chord-speed mismatch with a raised-cosine fade over twice the unchanged LQR 1 s lookahead. First interval uses weight 1, then weights smoothly decay to zero at 2 s. Integrate nonnegative corrected interval speeds and resample monotonically along the original XY polyline; interpolate unwrapped model heading at the same arc length. No calibrated acceleration/speed limits. No endpoint extrapolation, repeated/zero-length edges do not add distance. Stop by holding endpoint when path runs out. For reverse motion, >30 degree sideslip, or >60 degree initial path-heading mismatch, bypass rather than invent a reverse/recovery path. These are method-domain guards, not safety guarantees; freeze all values before looking at intervention outcomes.",
+  "state_used": ["current rear-axle vx", "current rear-axle vy", "current pose for local frame"],
+  "forbidden_inputs": ["peak scale", "expert trajectories", "future realized states"],
+  "random_stream": "Legacy CUDA Gaussian draws isolated by replan ordinal; fork_rng and precomputed states from the legacy post-initialization state. Assert each inference consumes exactly one official-shaped draw, preserve CPU RNG. Same ordinal noise is paired even after state divergence.",
+  "evaluation": "Unmodified stage 09 full_rollout_v1 metrics schema 3; no test-set runs or threshold tuning",
+  "mechanism_prefixes_s": [1.0, 2.0],
+  "comparison_window": "Fixed 1 s/2 s prefixes and common paired prefix strictly before earliest actual collision/map/corridor event in either run. Each run's own pre-first-geometric-collision summary is also reported. No post-collision dynamics used for attribution."
+}

@@ -1,0 +1,624 @@
+{
+  "baseline_commit": "596200193e45d3a9a879d5de51706c29e39e5b80",
+  "cases": [
+    {
+      "case_id": "case_00",
+      "config": "09_sft_closed_loop_audit/config/cases/case_00.yaml",
+      "config_sha256": "cd9247da3d58d9f8414537bd4a9675d3648a693039428feb83b3395e606b4217",
+      "diagnostic_extra_seeds": true,
+      "episode_id": "episode_85f507165a310ad0",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_85f507165a310ad0/episode.json",
+      "expert_qualified_solution_exists": true,
+      "expert_rollouts": [
+        {
+          "accepted_solutions": 23,
+          "admitted": true,
+          "maneuver": "pass_right",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "right",
+            "final_speed_mps": 2.317823180698524,
+            "maximum_forward_progress_m": 99.64995378998671,
+            "minimum_obstacle_clearance_m": 0.6712087520021777,
+            "minimum_speed_mps": 2.317823180698524,
+            "pass_lateral_offset_at_obstacle_m": -2.894887433308817,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "right",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_8571221a649be44f",
+          "rollout_id": "rollout_8571221a649be44f"
+        },
+        {
+          "accepted_solutions": 19,
+          "admitted": true,
+          "maneuver": "pass_left",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "left",
+            "final_speed_mps": 1.338778290778675,
+            "maximum_forward_progress_m": 117.36125195707938,
+            "minimum_obstacle_clearance_m": 0.5182789810785478,
+            "minimum_speed_mps": 1.0017559630870314,
+            "pass_lateral_offset_at_obstacle_m": 2.7246773006675626,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "left",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_923a9138adc87992",
+          "rollout_id": "rollout_923a9138adc87992"
+        },
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "safe_stop",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.12858695376290677,
+            "maximum_forward_progress_m": 43.578378083068735,
+            "minimum_obstacle_clearance_m": 9.968745690772845,
+            "minimum_speed_mps": 0.12858695376290677,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": false,
+            "requested_pass_side": null,
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_f87384fcfdd406c7",
+          "rollout_id": "rollout_f87384fcfdd406c7"
+        }
+      ],
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_85f507165a310ad0/episode.json",
+        "initial_lane": "center",
+        "initial_speed_mps": 8.0,
+        "obstacle_position": "d=60.0|y=0.0",
+        "peak_scale": 0.3
+      },
+      "reason": "Existing center/8/0.3 failure; strict scale pairing with case 3",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "case_id": "case_01",
+      "config": "09_sft_closed_loop_audit/config/cases/case_01.yaml",
+      "config_sha256": "e2f0f89da0f7f76c18faf0f33efbde81e205766736eb040c68da68da0d514291",
+      "diagnostic_extra_seeds": true,
+      "episode_id": "episode_2551ea6acf3e1004",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/dataset/episodes/episode_2551ea6acf3e1004/episode.json",
+      "expert_qualified_solution_exists": true,
+      "expert_rollouts": [
+        {
+          "accepted_solutions": 25,
+          "admitted": true,
+          "maneuver": "pass_right",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "right",
+            "final_speed_mps": 14.312058391161456,
+            "maximum_forward_progress_m": 174.8288303877968,
+            "minimum_obstacle_clearance_m": 0.6347411542382799,
+            "minimum_speed_mps": 7.154687405688914,
+            "pass_lateral_offset_at_obstacle_m": -2.871152551532827,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "right",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/raw_runs/rollout_1b7c75769b0d0501",
+          "rollout_id": "rollout_1b7c75769b0d0501"
+        },
+        {
+          "accepted_solutions": 5,
+          "admitted": true,
+          "maneuver": "safe_stop",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.06030221327903649,
+            "maximum_forward_progress_m": 27.409414221059645,
+            "minimum_obstacle_clearance_m": 6.139084716949976,
+            "minimum_speed_mps": 0.06030221327903649,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": null,
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/raw_runs/rollout_2c537a5e2ef56122",
+          "rollout_id": "rollout_2c537a5e2ef56122"
+        },
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "pass_left",
+          "old_metrics": {
+            "collision": true,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.06485217995385957,
+            "maximum_forward_progress_m": 34.66951568535439,
+            "minimum_obstacle_clearance_m": 0.0,
+            "minimum_speed_mps": 0.06485217995385957,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": "left",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/raw_runs/rollout_6979bae8658bcd95",
+          "rollout_id": "rollout_6979bae8658bcd95"
+        }
+      ],
+      "metadata": {
+        "dataset": "three_lane_scale_v1",
+        "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/dataset/episodes/episode_2551ea6acf3e1004/episode.json",
+        "initial_lane": "left",
+        "initial_speed_mps": 15.0,
+        "obstacle_position": "d=40.0|y=0.0",
+        "peak_scale": 0.7
+      },
+      "reason": "Existing left/15/0.7 stopping comparison",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "case_id": "case_02",
+      "config": "09_sft_closed_loop_audit/config/cases/case_02.yaml",
+      "config_sha256": "5a29829be3e266e6f16d24e8c1cdff40af7d4bbae0413ec39aa57cca087905cf",
+      "diagnostic_extra_seeds": true,
+      "episode_id": "episode_0f681a593a62e883",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/dataset/episodes/episode_0f681a593a62e883/episode.json",
+      "expert_qualified_solution_exists": true,
+      "expert_rollouts": [
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "safe_stop",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.10751332050947261,
+            "maximum_forward_progress_m": 44.03950518057991,
+            "minimum_obstacle_clearance_m": 9.50455007446317,
+            "minimum_speed_mps": 0.10751332050947261,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": false,
+            "requested_pass_side": null,
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/raw_runs/rollout_5ee8eb432644b55e",
+          "rollout_id": "rollout_5ee8eb432644b55e"
+        },
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "pass_right",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.07288602219700824,
+            "maximum_forward_progress_m": 18.716157283854677,
+            "minimum_obstacle_clearance_m": 34.83412124177249,
+            "minimum_speed_mps": 0.07288602219700824,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": "right",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/raw_runs/rollout_6c0e97d84d5689aa",
+          "rollout_id": "rollout_6c0e97d84d5689aa"
+        },
+        {
+          "accepted_solutions": 28,
+          "admitted": true,
+          "maneuver": "pass_left",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "left",
+            "final_speed_mps": 1.7834684139431596,
+            "maximum_forward_progress_m": 105.65690206796486,
+            "minimum_obstacle_clearance_m": 0.4746447979168801,
+            "minimum_speed_mps": 1.7834684139431596,
+            "pass_lateral_offset_at_obstacle_m": 2.6698769408425873,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "left",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/raw_runs/rollout_d38d2a27e78ef3d8",
+          "rollout_id": "rollout_d38d2a27e78ef3d8"
+        }
+      ],
+      "metadata": {
+        "dataset": "three_lane_scale_v1",
+        "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/dataset/episodes/episode_0f681a593a62e883/episode.json",
+        "initial_lane": "right",
+        "initial_speed_mps": 10.0,
+        "obstacle_position": "d=60.0|y=0.0",
+        "peak_scale": 1.0
+      },
+      "reason": "Existing right/10/1.0 passing comparison; scale pair with case 4",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "case_id": "case_07",
+      "config": "09_sft_closed_loop_audit/config/cases/case_07.yaml",
+      "config_sha256": "a3f1199e74df16eec1df162c8ad1e668d9245f918bfff01bca2988a9ef727bb0",
+      "diagnostic_extra_seeds": true,
+      "episode_id": "episode_e1681b076a729d50",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_e1681b076a729d50/episode.json",
+      "expert_qualified_solution_exists": true,
+      "expert_rollouts": [
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "safe_stop",
+          "old_metrics": {
+            "collision": true,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.07495327008262252,
+            "maximum_forward_progress_m": 45.15341323201931,
+            "minimum_obstacle_clearance_m": 0.0,
+            "minimum_speed_mps": 0.07495327008262252,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": null,
+            "road_departure": true
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_2c63ce299934c7df",
+          "rollout_id": "rollout_2c63ce299934c7df"
+        },
+        {
+          "accepted_solutions": 0,
+          "admitted": false,
+          "maneuver": "pass_right",
+          "old_metrics": {
+            "collision": true,
+            "detected_pass_side": null,
+            "final_speed_mps": 0.07495327008262252,
+            "maximum_forward_progress_m": 45.15341323201931,
+            "minimum_obstacle_clearance_m": 0.0,
+            "minimum_speed_mps": 0.07495327008262252,
+            "pass_lateral_offset_at_obstacle_m": null,
+            "passed_obstacle": false,
+            "reached_safe_stop": true,
+            "requested_pass_side": "right",
+            "road_departure": true
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_bfc7636bb2404056",
+          "rollout_id": "rollout_bfc7636bb2404056"
+        },
+        {
+          "accepted_solutions": 25,
+          "admitted": true,
+          "maneuver": "pass_left",
+          "old_metrics": {
+            "collision": false,
+            "detected_pass_side": "left",
+            "final_speed_mps": 3.0228108405061036,
+            "maximum_forward_progress_m": 105.69818317916459,
+            "minimum_obstacle_clearance_m": 0.48735836850437025,
+            "minimum_speed_mps": 3.0228108405061036,
+            "pass_lateral_offset_at_obstacle_m": 2.6903371507749947,
+            "passed_obstacle": true,
+            "reached_safe_stop": false,
+            "requested_pass_side": "left",
+            "road_departure": false
+          },
+          "raw_run_directory": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/raw_runs/rollout_d007c7f7719f87f7",
+          "rollout_id": "rollout_d007c7f7719f87f7"
+        }
+      ],
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_e1681b076a729d50/episode.json",
+        "initial_lane": "right",
+        "initial_speed_mps": 15.0,
+        "obstacle_position": "d=50.0|y=0.0",
+        "peak_scale": 0.3
+      },
+      "reason": "Right/15/50m at scale 0.3, high-speed low-scale challenge; pair with case 8",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "checkpoint": {
+    "path": "08_flow_planner_sft/runs/sft_nodyn_v1/checkpoints/ema.pth",
+    "sha256": "6e61b64282973275c2fc2bcb507d5633b348bc7439978101078203b9e4359ea5"
+  },
+  "controls": [
+    {
+      "case_id": "case_00",
+      "files_sha256": {
+        "aligned_diagnostics.json": "474c352a99eccbb22e6d19bea215423f7dedd2898bb35edb4a26cafff466500a",
+        "config.yaml": "b90cd30d439cc87fe8905703233f8f4e279d77ec0db00aca25221daa49fe743d",
+        "full_metrics.json": "72f375920cedd891f48962ae80d5fcc381c01d5a9e60d00211922253667ad339",
+        "lqr_profiles.json": "211d39dfc366fc9803dab823e63e6ad41ca554ab6df479e093643ac466cd1176",
+        "obstacle/ego_states.csv": "d691cd3e1d8a4cd60ae98331499fc853a781419927282fd02261cb538684e8b3",
+        "obstacle/lqr_controls.csv": "d17ea3c8094909f34330b9d4cfdce62ff4be5e8fb288eb79eb2a7d9538939527",
+        "obstacle/ocd_states_controls.csv": "a332d9f78743f7f23da3a55f7d937c42bb82bf6a0078afdf7d424a9c57990230",
+        "obstacle/reference_trajectories_global.npz": "e23591abfca6a1523d8e9615195d3de0a6d444e0022df93f46fa2fde901a2fdf",
+        "planner_outputs.npz": "7c82e4f16219f5e1fbd173aee961b4908cbb3f6264da1a94bfad2769970d2a0f",
+        "planner_queries.json": "ce9e7b87e6d34220ba19be5628aece46d2c477b019a69c1a49e76bc84305516b",
+        "status.json": "a70dae03b31097cb020fc13deb1af91cfb573a4a4c1c55e8bdb8af07d3041d9e"
+      },
+      "original_status_protocol_sha256": "033885175548aaaef8a7a71d28f7505527b1138ae756c22e6baecff18d1f2cff",
+      "path": "09_sft_closed_loop_audit/runs/cohort_v1/case_00_sft_nodyn_seed0",
+      "seed": 0,
+      "verified_final_analysis_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8"
+    },
+    {
+      "case_id": "case_00",
+      "files_sha256": {
+        "aligned_diagnostics.json": "d970d9a7ec788617c2f856ac3760d2c5873aac75cf72efe201a8f2ee6694e385",
+        "config.yaml": "e68630a13dbe2c9eb0883b57defce27be764c91af138c861650396e34f21e5e7",
+        "full_metrics.json": "ad90fc37f50430f523f34060a464ad41e881d1e8e4e086006927e07ac29ac8b7",
+        "lqr_profiles.json": "5465d8f24e488b2c20ee4744a9c834e19e1563da5d71b7169f0a2b2e0b07e36b",
+        "obstacle/ego_states.csv": "7960162e07e6911121bc2d5c9b857c3287ec2f175a3d39777e2030c77362452a",
+        "obstacle/lqr_controls.csv": "cf3cab0cd05370537ccb7f1e1311389e913002bf5002e9a4b39e1f7fa50e2400",
+        "obstacle/ocd_states_controls.csv": "c5075f25c1f33c38ae540f719033e3dd305f24e82ebfe3d7f923b0b4ed70d049",
+        "obstacle/reference_trajectories_global.npz": "4cd5f6edba3f5f7cdd356143ef2a7e7fa3fd872426bdab828ccda5972bb2948c",
+        "planner_outputs.npz": "23b0dece63a024691457836fdf0e47286b62a45ee13278e516896c5bb600aed2",
+        "planner_queries.json": "f9520b88cf4065ff360d549925afe633f268c82337d62a7ddcc4d868c6c6608c",
+        "status.json": "52afff7b1bde7506aba3d78c8766daa8de3f2287f900ae3fb1b7d895f6c048c4"
+      },
+      "original_status_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8",
+      "path": "09_sft_closed_loop_audit/runs/cohort_v1/case_00_sft_nodyn_seed1",
+      "seed": 1,
+      "verified_final_analysis_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8"
+    },
+    {
+      "case_id": "case_00",
+      "files_sha256": {
+        "aligned_diagnostics.json": "fafe7030b8ac429d3ea3140ba45114f031d6b9726d8cf81395947a8d8d8d080e",
+        "config.yaml": "0f8070c2ce88dfc8159d3ab319c47cfb59cf5d63fbe6cd5f07faa08e9ade75ec",
+        "full_metrics.json": "b53a5ad434e2c03bfc4b2fb65488ffbca016ca89cdb642a3a485f026dd6f179b",
+        "lqr_profiles.json": "12cbfc50635458d4184cc2c647ecde60dc61258dd7858a99a80def2f2eacddeb",
+        "obstacle/ego_states.csv": "d1a42c92fcac20f97a0eed9c6d0a7240aed877bcb08ffd5facd5b25490ea6a96",
+        "obstacle/lqr_controls.csv": "fa7cb459daa850be22e1135aee413e9cfa512c7e61502624ab7c7c51d8524df1",
+        "obstacle/ocd_states_controls.csv": "d3b3df5f5846e3667a5bb9ab50300c0ae3a63a99742388c0d3bf6c8ec9c53a85",
+        "obstacle/reference_trajectories_global.npz": "e2739fd13e2f053a56d593e29219510a31a3eb6ff6926eeafdf125e558d67477",
+        "planner_outputs.npz": "430421f1c74250082fd45036d31d55d960f5ccff47f607d2118ecffa3658e7e6",
+        "planner_queries.json": "2bbd5d16117fae5b4a4adf1fd290b5bf1df81829536ab6ac52cc66dc73baf213",
+        "status.json": "fdc3ead36432c5ad0ec61607ebd757d27e8e59d8126ded5334c20d4909fe267a"
+      },
+      "original_status_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8",
+      "path": "09_sft_closed_loop_audit/runs/cohort_v1/case_00_sft_nodyn_seed2",
+      "seed": 2,
+      "verified_final_analysis_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8"
+    },
+    {
+      "case_id": "case_01",
+      "files_sha256": {
+        "aligned_diagnostics.json": "d2497003e4f726a5a2b0ac7deb96f9a95f6a520c3bc719466da59dba32cc2b1d",
+        "config.yaml": "67f7f5900425ed09b02fcf173fe1b761b6f9838692b2ccf15bb6af54069ae3c6",
+        "full_metrics.json": "3885b8ce8d1ab2934c19b834890273756b1a7a596cd36b6872d4701f8756d0da",
+        "lqr_profiles.json": "28cf0ec674eaf6a6ec8cd639c8aabf0d018d2bcccb5670356ec4e4b97f2c70ca",
+        "obstacle/ego_states.csv": "5efafe46fb294c64b55e781e668305fea6f25c944de35a39a2c0681976e71151",
+        "obstacle/lqr_controls.csv": "fdbc4149a8b94143c12f52abb32ce395b31037bd8fd5f847b39f0409cd576d84",
+        "obstacle/ocd_states_controls.csv": "bdd9f63bc02ed6589183fee94b338fdbdf1b8b5d4ea5746eaba6065a4325e2fc",
+        "obstacle/reference_trajectories_global.npz": "599a0e275a039814dbf289de78af2c14e945eb613d614d5f121adfb518680412",
+        "planner_outputs.npz": "4592a1088bd0907444400754ecb91c7bdf85269b95728d61e8edec43dbc0268d",
+        "planner_queries.json": "8fad395f3094c3eb5ce0f8f658a3713b1fb888fbac30c54ec31c9847de839a43",
+        "status.json": "5524f67a71ab486f7955dc3a5e79c5fe632a97dd02ca5ebae8babcbde3016f13"
+      },
+      "original_status_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8",
+      "path": "09_sft_closed_loop_audit/runs/cohort_v1/case_01_sft_nodyn_seed0",
+      "seed": 0,
+      "verified_final_analysis_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8"
+    },
+    {
+      "case_id": "case_01",
+      "files_sha256": {
+        "aligned_diagnostics.json": "cc7fa406fb4757f2500aa45f84957c611324b7b31e0709d1109af413ca6264e2",
+        "config.yaml": "0459d2ea1d193a05d12e678db72bd1773e73f07732e85e95c8d08fa2a798e9df",
+        "full_metrics.json": "12cd1dca2d317745b0f2100a075b167a9a8da99031e753dd1a396c06de50b19b",
+        "lqr_profiles.json": "230eee9407390ac1212bcd4197ed451e1963feba765241ec535edac3b3e6f74d",
+        "obstacle/ego_states.csv": "63239e94a4ed9e84ed921877c5a062f44e2c9124848899e3e7d002d498f15b0d",
+        "obstacle/lqr_controls.csv": "9d76b78edf5e1490e42566b5e1999a945c4d362209446e01c26cf3fb1eb1b435",
+        "obstacle/ocd_states_controls.csv": "33d5ea0abe80a591e8c36637d33e06bfe8f0f3be0e78ec27ed26155b62a3319a",
+        "obstacle/reference_trajectories_global.npz": "82774ba8576e03f7dc9d2dd20f3b0108404a102916a2aa33095f295d850fcfdc",
+        "planner_outputs.npz": "dea496d3f2f28954cdd4a70fc147186e37bbcda8b2dc266808edcad19dc72b33",
+        "planner_queries.json": "d5b0305839abca632fef6f847be25edb0ba9313d84595140e7a4c39bc8ee7e35",
+        "status.json": "4d6ec452e10fcc6ee3dc289615e8a2c34278371d1030ad0edb0c03992df2ccb9"
+      },
+      "original_status_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8",
+      "path": "09_sft_closed_loop_audit/runs/cohort_v1/case_01_sft_nodyn_seed1",
+      "seed": 1,
+      "verified_final_analysis_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8"
+    },
+    {
+      "case_id": "case_01",
+      "files_sha256": {
+        "aligned_diagnostics.json": "392e8864eed4f46c2dec9b5843d4987ee35c5d6fa743b212aa0d61ba00974015",
+        "config.yaml": "3319fffeb462f04c2c6dbda40faa6efe021683e410171b6b8840e94ba376c36c",
+        "full_metrics.json": "9ddce86691578a3577f405f9f13d235e1ba8e0e13b08f2f156441cbba24cdbe5",
+        "lqr_profiles.json": "0b994772886673b59ef57b8f56df70836c904c24a43d22b9cfd6acdb183df2a7",
+        "obstacle/ego_states.csv": "05997f9f397ad116d280392e96fcfa4760c28fc4209b93a5026ce206b79ca93f",
+        "obstacle/lqr_controls.csv": "a81d97f092afd8aad5b149afe3fa26ac81e8b4a437d2b786bb9bec94dd04fe84",
+        "obstacle/ocd_states_controls.csv": "327fe89b9071a735db4403c900472ce8cf9f9f51f47999419cc8b2cb3ab05e9f",
+        "obstacle/reference_trajectories_global.npz": "a25c9df3e660b65b362630a20343309600648964735484e5265719802c65bf92",
+        "planner_outputs.npz": "4d031166bc9e9da88c99e9f8d495049ce45e0f93ccdde8deb4e1b919fc6779b9",
+        "planner_queries.json": "bbe4354622a16d5f062daef66d487d7d13cccc9afeae90aed03ae6f492303d85",
+        "status.json": "b19d7b075f12cecaa2006d46b041037b8e39048954714051647e85793fa08cb6"
+      },
+      "original_status_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8",
+      "path": "09_sft_closed_loop_audit/runs/cohort_v1/case_01_sft_nodyn_seed2",
+      "seed": 2,
+      "verified_final_analysis_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8"
+    },
+    {
+      "case_id": "case_02",
+      "files_sha256": {
+        "aligned_diagnostics.json": "79731498dac3bc5785b8af7f9433a26266531a0c29daba23b44cc649e376bbc9",
+        "config.yaml": "70051f2eba32868ffe15f52c8432a4a5beb7f43f020582d620ef2d8ab8f00326",
+        "full_metrics.json": "9a5c69c86f5707661ded504efbffc6fbe989b66569f09d1a5c70d257b29061bc",
+        "lqr_profiles.json": "6562db0c3dcabce4445c14d8a2ce62380b4731c2f6429347732734770b6b1ca8",
+        "obstacle/ego_states.csv": "86d7e85472be5e5e098d81618488d2a7a4dc0e721affed1314a8c93d9e9fd0cd",
+        "obstacle/lqr_controls.csv": "330da0d76d9f92a9608da9139dc78c4d806a24a3b00ef42b0645fcdff8362300",
+        "obstacle/ocd_states_controls.csv": "4c2ad7ad4324c2b707f72db0eba241cb1cff9ca35696c07de5f28bcccaa4da95",
+        "obstacle/reference_trajectories_global.npz": "29ab941b7c374562c2a8d020e73e3fc4a14281ae47bdff1ec29d08f80c6ca6ba",
+        "planner_outputs.npz": "4d8b2a7d4c7ce4cc6a9a81dabbdcdc2a5cf89ecbb9e7772040f65deff0ec4388",
+        "planner_queries.json": "d161fec2bfc3c90ffc51e068d5f76e2b83a98cacebbf51a1db70db7a9a1a1ca5",
+        "status.json": "ecf254471322c9c354cd212266438363f2625fc6d59ea304cefdf580d59b3a31"
+      },
+      "original_status_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8",
+      "path": "09_sft_closed_loop_audit/runs/cohort_v1/case_02_sft_nodyn_seed0",
+      "seed": 0,
+      "verified_final_analysis_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8"
+    },
+    {
+      "case_id": "case_02",
+      "files_sha256": {
+        "aligned_diagnostics.json": "fde5501c1f271eb8563141c10801b423ff5f4dac3b9366f27e517209dffe7b7f",
+        "config.yaml": "57493a1de98c5aa31ac657d7e075fb97c63b63f8d63beba59e75ce5999d44f0f",
+        "full_metrics.json": "20fcf8f5fac848ff960a2c177c4c7a238c626662e1549736d5920fb1b2d88899",
+        "lqr_profiles.json": "017fd00b570c0b703fc4baa9ac0b61d4e807bd2f05d2627e452f5be3d284f5b8",
+        "obstacle/ego_states.csv": "b6b6e9d65e87a6369906a70a530f75775cd6d53f72ca85bf316d06aeb5168eb3",
+        "obstacle/lqr_controls.csv": "8a7954cf8cf674f77a6d02913a4dc3d1c95ced9d0e02d3ddddd704618ee1e514",
+        "obstacle/ocd_states_controls.csv": "30c60e1d53f35c75311ed3ca983f95be164e791bf59e681901ea41df7f563bdf",
+        "obstacle/reference_trajectories_global.npz": "1be727a5989e85d98ab567224339642713f63aee71110da296522652c7abdba5",
+        "planner_outputs.npz": "89e0457e0cf138cf0efe092d07bdab6631414ac8899956ce9f0f0fecf554d6f2",
+        "planner_queries.json": "cde01266e9fbb235938529c43d769f0158055716365699304404a7efad7c1c38",
+        "status.json": "f6be97618e65def1fbad2c07f8a16e0dba76a1ea17cdd5beea154c5f5107140d"
+      },
+      "original_status_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8",
+      "path": "09_sft_closed_loop_audit/runs/cohort_v1/case_02_sft_nodyn_seed1",
+      "seed": 1,
+      "verified_final_analysis_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8"
+    },
+    {
+      "case_id": "case_02",
+      "files_sha256": {
+        "aligned_diagnostics.json": "6c0b044904943a246676e86b17c00b49d5d31fd33d558c6be5e2b37293c02b9c",
+        "config.yaml": "5513bef82ba3dab58138d84cf475458552e6c2402af5dccbbf62f4327ba26fc3",
+        "full_metrics.json": "49e7f6c4dd81429c40309d2f8318e0a9214b649d4418a1503125c306af19b6ad",
+        "lqr_profiles.json": "250bc0efc84dafa1610ea11a1bb077b3dd2e45cf015425060b4f5627f342c393",
+        "obstacle/ego_states.csv": "b816044df9cf32347f05423e6b65295dc7bf5c12150347a3e3dd0e0c4026b76e",
+        "obstacle/lqr_controls.csv": "53642898c22d29cdd8c60d3eb9a2c8540be109e24f23c6791059c0be13b54d06",
+        "obstacle/ocd_states_controls.csv": "f860aa0a5a71de83d7d171185962ee1c533dca301ea66e60df2244dafe1fcb64",
+        "obstacle/reference_trajectories_global.npz": "7e084dd7209a8116f03d46d417b633e51f5be1eddff1e7a0ebe5ef8556991bb7",
+        "planner_outputs.npz": "15c2ae386d1830b0632799fcf462df52591d25523e152ad80faa7b3240144f75",
+        "planner_queries.json": "d1faa5a66d5927fdb5a5f7effe41dda710d82215101c95199ddcbce94fb9b947",
+        "status.json": "c3785d368b2515255a83e7e6136b9590a64187c2445367b7aaab36d36ed64656"
+      },
+      "original_status_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8",
+      "path": "09_sft_closed_loop_audit/runs/cohort_v1/case_02_sft_nodyn_seed2",
+      "seed": 2,
+      "verified_final_analysis_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8"
+    },
+    {
+      "case_id": "case_07",
+      "files_sha256": {
+        "aligned_diagnostics.json": "419f3632fe51fedab61280d994fb6f77fc3125b92245a3131f61e05a84221e7c",
+        "config.yaml": "8215c75b4a29a1cd60dc66d29bfb3b498e97531efa8bc6ad56c97a3fb8b4d540",
+        "full_metrics.json": "142a4d2ce6a44a8706abdd78ce8296ed76b369dfdb9b601122eb5c79718d081a",
+        "lqr_profiles.json": "2d12524705e50c8e31f2622d79eff8132c5e601dd0c44deb74369f90e80e3963",
+        "obstacle/ego_states.csv": "1f681d1e1103d8b86af33dbae96bcfd74b2fac90670445580567240a1f531211",
+        "obstacle/lqr_controls.csv": "92097b384af2ca24ab52e991ba8338f204fabc0d758329c8b7bdd11209077147",
+        "obstacle/ocd_states_controls.csv": "7b014aa260995e6103091f4f897398f51ed67cfed942932d52b990957b5fe186",
+        "obstacle/reference_trajectories_global.npz": "36d52fd09bcf9a090412458b8c2f641343b27a6f4d17293a1f3cf04d3403bcb0",
+        "planner_outputs.npz": "b3dcaf9daefcb4c7a34dac7f2a3e64e36d69cce626e850bbe66ba36d0ed1d573",
+        "planner_queries.json": "8d45a07740bb087ccb5517d71d79fa58ad1b1865fb18c79c2fa39797b4ad49b8",
+        "status.json": "484cad5188fbc1b2edd3234b5901add6009b982c56073f8ed5848d938f278386"
+      },
+      "original_status_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8",
+      "path": "09_sft_closed_loop_audit/runs/cohort_v1/case_07_sft_nodyn_seed0",
+      "seed": 0,
+      "verified_final_analysis_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8"
+    },
+    {
+      "case_id": "case_07",
+      "files_sha256": {
+        "aligned_diagnostics.json": "038b3e633de8ba617a3a528b6a58110dd48d9d26b5715bd259261df0665dbb09",
+        "config.yaml": "c866109efb235b7d56594c18f43eddd4f4a9da7d9b6d8ac84ece1cf6dcea55a9",
+        "full_metrics.json": "69e52b18664088f4010d7eff94e2ba984ebab754fa1548912ca942c1a2129259",
+        "lqr_profiles.json": "ace06e49f141f2533685788a4337effd811744338d760f8726c62db76750e0be",
+        "obstacle/ego_states.csv": "a14fc46dff9b7fac2e63c0a2e88d0927ec138439e2e5f0cf5e185a5937695cac",
+        "obstacle/lqr_controls.csv": "7ec9a9232a3aa1c48e6b94c01ef0d3242b156a3ac56aafe238bab40ac457fca1",
+        "obstacle/ocd_states_controls.csv": "0aa139e73e4fc73ec864a9bd698e504bfbb87ee6c0e02589b19bfde114dcab6b",
+        "obstacle/reference_trajectories_global.npz": "3aee71e8277d24ee096edaed3b497b564cf53146658ba2ea69d51b42394023d9",
+        "planner_outputs.npz": "c9e028bfc895d6c73d6e776fd10fb0020b9169c7299cc1a70a5c7903210b26b5",
+        "planner_queries.json": "28c2182315a3673e926fd3bd9dbc0871496bd606499223e1c65fb77c75962ee5",
+        "status.json": "a4105f66a3579d3464672786ac5073bc829bfb5a0f26e89f4467430f5583cee8"
+      },
+      "original_status_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8",
+      "path": "09_sft_closed_loop_audit/runs/cohort_v1/case_07_sft_nodyn_seed1",
+      "seed": 1,
+      "verified_final_analysis_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8"
+    },
+    {
+      "case_id": "case_07",
+      "files_sha256": {
+        "aligned_diagnostics.json": "13ef44f79b25578caa5f122417479fc0caa4ad364f9f1c8af52804127de01ef7",
+        "config.yaml": "14af4db84e29f169641964887e3eb73096b9762236bd5d945685d1b029946db5",
+        "full_metrics.json": "577237d7c45c24488c7d33d235ac07e18232956108141c72044d3124f484a42f",
+        "lqr_profiles.json": "e0e946b602f136d7bbf464ba8c3fb41f89d05d2a9e29f6905fa0042f7ee6e4a2",
+        "obstacle/ego_states.csv": "ca377633f94ad3532a64ff49aa7bc4e5724049dc985c3cac8d894f2b9df868d0",
+        "obstacle/lqr_controls.csv": "bb2790fa7f4fcdd910c665f77a2310dcf5d3b72cd45d8a29353c204b37ae86a8",
+        "obstacle/ocd_states_controls.csv": "49bdd424b3b5381d4660a840e537474db965929cc066b369cc1153fda9f523df",
+        "obstacle/reference_trajectories_global.npz": "ae4b9fd784058032bd802e479ee260b081ba99e7fa5336565dfdd9efd0b58bc6",
+        "planner_outputs.npz": "7d1c188874fa2f4fe30ffd44c3f420e6a65a964ef3d9f1c067054112041b3d0d",
+        "planner_queries.json": "c8dd88cdd2f0b030bb69ec04dbd4d2bb5838d9a3a60077f395ac2e9600d040b8",
+        "status.json": "364a69390c1c7d17ae44f98b691019b23a9f445e8f2db695b7db40dd9ba74298"
+      },
+      "original_status_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8",
+      "path": "09_sft_closed_loop_audit/runs/cohort_v1/case_07_sft_nodyn_seed2",
+      "seed": 2,
+      "verified_final_analysis_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8"
+    }
+  ],
+  "evaluation_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8",
+  "frozen_expert_selection_verified": true,
+  "frozen_files_sha256": {
+    "01_flow_planner/artifacts/nuplan/exp/simulation/closed_loop_nonreactive_agents/flow_planner_mini/2026-10-13_21-31-26/code/hydra/config.yaml": "abbe5ba241444372fb63691fc4350b1e00943e635d1dfb609310d4483e63ad14",
+    "01_flow_planner/artifacts/nuplan/inference_config.yaml": "5d8f4798172ce583caefb0c7a91d1665953a3206b8f17de214a559248490b3cf",
+    "01_flow_planner/upstream/Flow-Planner/flow_planner/model/flow_planner_model/flow_planner.py": "d53ed36579f467efd876c0951071c5916b82d600b5eaac9a4d1a742ad84f20d8",
+    "01_flow_planner/upstream/Flow-Planner/flow_planner/planner.py": "b85bb0c125db65ac50a4fc7b020430413472368f77b3532b773b435a9e6bb309",
+    "01_flow_planner/upstream/nuplan-devkit/nuplan/planning/simulation/controller/tracker/lqr.py": "34c2ca40a6111824b6b3865520df145a860f71fda0b416108d7c62a0fa3fad5b",
+    "01_flow_planner/upstream/nuplan-devkit/nuplan/planning/simulation/controller/tracker/tracker_utils.py": "a1e6d3a39201ee6bd6839a058293236e971a68e7f383ac6b3314104ac341b87a",
+    "01_flow_planner/upstream/nuplan-devkit/nuplan/planning/simulation/planner/ml_planner/transform_utils.py": "f133c81ccb6c3bdbcebbd6ecb3a539496e18c26e52e4d3a560adf39a08ee73d8",
+    "02_extreme_avoidance/configs/vehicle.json": "b6a8ee3ca2742681c0ae51a5504e126c4bea5c13c78072b7ba8dcd63f45abcd8",
+    "02_extreme_avoidance/extreme_avoidance/backend.py": "de63c3edb974d979eb5c86f88e737d04e68e3ffd9edcc34e11356b47ead5a98d",
+    "04_nuplan_static_obstacle/run_experiment.py": "77f7815c240ca658baf225b5d7e9ce826c2068d91fff85410c4a6678cab70444",
+    "04_nuplan_static_obstacle/run_three_lane_flow_ocd.py": "ef63f9ee0474ae1175d5a9e49be2c2ef6878b6fc3346cfbd5e85dd40ce3b3b9e",
+    "05_nuplan_ocd_comparison/ocd_motion_model.py": "25f0f4d37102cad19bbfde499b4be4293091cc9d86d61a8cba471c5876fa57dd",
+    "05_nuplan_ocd_comparison/run_comparison.py": "73b7b3ef6b9161787e8f01f08162a646132c609d5ed14dbc7c03de7c7bf5a577",
+    "08_flow_planner_sft/runs/sft_nodyn_v1/checkpoints/ema.pth": "6e61b64282973275c2fc2bcb507d5633b348bc7439978101078203b9e4359ea5",
+    "09_sft_closed_loop_audit/audit/geometry.py": "583a66f2253c12779d7fcb29518f7ea7caad89e65dfa122b3243059fa08d8de2",
+    "09_sft_closed_loop_audit/audit/metrics.py": "58d644ffa107412ff10a06bd56ffa8bb31e3f2854224bfeb7bbeb834446b5428",
+    "09_sft_closed_loop_audit/audit/run_case.py": "c255d35bc402509c5c7b59befdf48dee0ae9719c225b01ede9a0aa61fddc6e19",
+    "09_sft_closed_loop_audit/config/case_manifest.json": "d56f280497a3a432991c1d8dc2aef5e860965fdba208164d449a0aa47132a4a9",
+    "09_sft_closed_loop_audit/config/cases/case_00.yaml": "cd9247da3d58d9f8414537bd4a9675d3648a693039428feb83b3395e606b4217",
+    "09_sft_closed_loop_audit/config/cases/case_01.yaml": "e2f0f89da0f7f76c18faf0f33efbde81e205766736eb040c68da68da0d514291",
+    "09_sft_closed_loop_audit/config/cases/case_02.yaml": "5a29829be3e266e6f16d24e8c1cdff40af7d4bbae0413ec39aa57cca087905cf",
+    "09_sft_closed_loop_audit/config/cases/case_07.yaml": "a3f1199e74df16eec1df162c8ad1e668d9245f918bfff01bca2988a9ef727bb0",
+    "09_sft_closed_loop_audit/config/protocol.json": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8",
+    "10_sft_reference_timing/config/protocol.json": "b9c6f204b8b2faa93eee176bf83450376ff0da1b71c985950daa682af7ae0fbb",
+    "10_sft_reference_timing/timing/bridge.py": "d13000475f4c69f5b89506f1cea4a596e0b5283ab68598f5d904d456f2287c87",
+    "10_sft_reference_timing/timing/random_stream.py": "d57097619b88998d9c13e9e7fde813255f604b83f531bc1d07f942e839b092f1",
+    "10_sft_reference_timing/timing/retime.py": "44e06ed9f21987aa44f56a3696a2487a3cdda136cfe9230209da062236fd778d",
+    "10_sft_reference_timing/timing/run_case.py": "937804c58d7d9a72f5bea5d5913999d45a54ba3c0ffc57d4262bba385d7ed077"
+  },
+  "note": "Full archived control log hashes verified before reuse. All prior tracked execution/evaluation code matches 5962001; upstream files recorded read-only."
+}

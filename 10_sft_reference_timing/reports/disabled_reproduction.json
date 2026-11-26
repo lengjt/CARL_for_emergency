@@ -1,0 +1,45 @@
+{
+  "checks": {
+    "input_fingerprints": {
+      "exactly_equal": true
+    },
+    "lqr_profiles": {
+      "exactly_equal": true
+    },
+    "obstacle/ego_states.csv": {
+      "exactly_equal": true,
+      "rows": 149
+    },
+    "obstacle/lqr_controls.csv": {
+      "exactly_equal": true,
+      "rows": 148
+    },
+    "obstacle/ocd_states_controls.csv": {
+      "exactly_equal": true,
+      "rows": 148
+    },
+    "obstacle/reference_trajectories_global.npz": {
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0,
+      "shape": [
+        149,
+        81,
+        5
+      ]
+    },
+    "planner_outputs.npz": {
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0,
+      "shape": [
+        149,
+        80,
+        4
+      ]
+    }
+  },
+  "new_disabled_rollouts": 1,
+  "ordinal_noise_records": 149,
+  "passed": true,
+  "scope": "One complete 149-query rollout; exact legacy sequence/trajectory/execution equivalence, not an assertion that later intervention inputs remain equal.",
+  "wall_seconds": 30.142312698066235
+}
