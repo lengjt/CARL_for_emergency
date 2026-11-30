@@ -1,0 +1,290 @@
+{
+  "cases": [
+    {
+      "admitted_expert_maneuvers": [
+        "safe_stop"
+      ],
+      "case_id": "val_case_00",
+      "config": "11_flow_planner_dyn_sft/config/cases/val_case_00.yaml",
+      "config_sha256": "71423f7cc0903136846fb6ddaea6b85e7025cd4202490c88293923d25aff26dd",
+      "diagnostic_extra_seeds": true,
+      "episode_id": "episode_90962a55d0845f82",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_90962a55d0845f82/episode.json",
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "initial_lane": "left",
+        "initial_speed_mps": 15.0,
+        "obstacle_position": "d=60.0|y=0.0",
+        "peak_scale": 0.3,
+        "physical_group": "three_lane|left|d=60.0|y=0.0|v=15"
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "admitted_expert_maneuvers": [
+        "safe_stop"
+      ],
+      "case_id": "val_case_01",
+      "config": "11_flow_planner_dyn_sft/config/cases/val_case_01.yaml",
+      "config_sha256": "c00223aaaad224c7dfe195d09e0e03aada5d0022e2cdcc2fe101ee01e7d84c1b",
+      "diagnostic_extra_seeds": true,
+      "episode_id": "episode_8b2d62bfe85ddf8d",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_8b2d62bfe85ddf8d/episode.json",
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "initial_lane": "center",
+        "initial_speed_mps": 12.5,
+        "obstacle_position": "d=50.0|y=-1.5",
+        "peak_scale": 0.3,
+        "physical_group": "three_lane|center|d=50.0|y=-1.5|v=12.5"
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "admitted_expert_maneuvers": [
+        "pass_left"
+      ],
+      "case_id": "val_case_02",
+      "config": "11_flow_planner_dyn_sft/config/cases/val_case_02.yaml",
+      "config_sha256": "50a812e7912196fa04ca05658e5171b4f0825f407f31fa9fea79a861fa277abe",
+      "diagnostic_extra_seeds": false,
+      "episode_id": "episode_bc19567c4d5118f0",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_bc19567c4d5118f0/episode.json",
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "initial_lane": "right",
+        "initial_speed_mps": 10.0,
+        "obstacle_position": "d=60.0|y=0.0",
+        "peak_scale": 0.3,
+        "physical_group": "three_lane|right|d=60.0|y=0.0|v=10"
+      },
+      "seeds": [
+        0
+      ]
+    },
+    {
+      "admitted_expert_maneuvers": [
+        "pass_left",
+        "safe_stop"
+      ],
+      "case_id": "val_case_03",
+      "config": "11_flow_planner_dyn_sft/config/cases/val_case_03.yaml",
+      "config_sha256": "bbb1182891546e3ebcb8b355eadba00210c6e93682365c3b1f64210e32a72bbd",
+      "diagnostic_extra_seeds": true,
+      "episode_id": "episode_8e8d5f6a32db4a73",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_8e8d5f6a32db4a73/episode.json",
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "initial_lane": "center",
+        "initial_speed_mps": 8.0,
+        "obstacle_position": "d=50.0|y=-1.5",
+        "peak_scale": 0.4,
+        "physical_group": "three_lane|center|d=50.0|y=-1.5|v=8"
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "admitted_expert_maneuvers": [
+        "pass_left",
+        "safe_stop"
+      ],
+      "case_id": "val_case_04",
+      "config": "11_flow_planner_dyn_sft/config/cases/val_case_04.yaml",
+      "config_sha256": "55f2d0edc5b6bca88c4461185d94c34445b81fab8d75646bd513824f19d66b27",
+      "diagnostic_extra_seeds": true,
+      "episode_id": "episode_2c32ef4cb3354ff0",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_2c32ef4cb3354ff0/episode.json",
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "initial_lane": "right",
+        "initial_speed_mps": 15.0,
+        "obstacle_position": "d=60.0|y=0.0",
+        "peak_scale": 0.4,
+        "physical_group": "three_lane|right|d=60.0|y=0.0|v=15"
+      },
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "admitted_expert_maneuvers": [
+        "pass_right",
+        "safe_stop"
+      ],
+      "case_id": "val_case_05",
+      "config": "11_flow_planner_dyn_sft/config/cases/val_case_05.yaml",
+      "config_sha256": "3e0ed30bf6a530b8ab204f07be5c74294f2844ebcbb9eb6a5cce4835f1b95dbd",
+      "diagnostic_extra_seeds": false,
+      "episode_id": "episode_1831d539c816337c",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_1831d539c816337c/episode.json",
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "initial_lane": "left",
+        "initial_speed_mps": 10.0,
+        "obstacle_position": "d=40.0|y=0.0",
+        "peak_scale": 0.4,
+        "physical_group": "three_lane|left|d=40.0|y=0.0|v=10"
+      },
+      "seeds": [
+        0
+      ]
+    },
+    {
+      "admitted_expert_maneuvers": [
+        "pass_left"
+      ],
+      "case_id": "val_case_06",
+      "config": "11_flow_planner_dyn_sft/config/cases/val_case_06.yaml",
+      "config_sha256": "ee1db2c7613b8a92795ae5f02db5f0e4dec0749d3632e73483f5316315052387",
+      "diagnostic_extra_seeds": false,
+      "episode_id": "episode_9ca68198277e0f1a",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_9ca68198277e0f1a/episode.json",
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "initial_lane": "center",
+        "initial_speed_mps": 10.0,
+        "obstacle_position": "d=60.0|y=0.0",
+        "peak_scale": 0.5,
+        "physical_group": "three_lane|center|d=60.0|y=0.0|v=10"
+      },
+      "seeds": [
+        0
+      ]
+    },
+    {
+      "admitted_expert_maneuvers": [
+        "pass_right",
+        "safe_stop"
+      ],
+      "case_id": "val_case_07",
+      "config": "11_flow_planner_dyn_sft/config/cases/val_case_07.yaml",
+      "config_sha256": "9bccf3c379ddc8c59219c0378575c8d53f4a94615a7f21fa326ef4f2137cfffe",
+      "diagnostic_extra_seeds": false,
+      "episode_id": "episode_e68082ad58082062",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_e68082ad58082062/episode.json",
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "initial_lane": "center",
+        "initial_speed_mps": 15.0,
+        "obstacle_position": "d=50.0|y=1.0",
+        "peak_scale": 0.5,
+        "physical_group": "three_lane|center|d=50.0|y=1.0|v=15"
+      },
+      "seeds": [
+        0
+      ]
+    },
+    {
+      "admitted_expert_maneuvers": [
+        "pass_left",
+        "pass_right",
+        "safe_stop"
+      ],
+      "case_id": "val_case_08",
+      "config": "11_flow_planner_dyn_sft/config/cases/val_case_08.yaml",
+      "config_sha256": "cb5ce245a1f8680c998714736eab2f712ec05cde18995d339d9474376cf7fefb",
+      "diagnostic_extra_seeds": false,
+      "episode_id": "episode_acd40956d0710ec6",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_low_adhesion_v1/dataset/episodes/episode_acd40956d0710ec6/episode.json",
+      "metadata": {
+        "dataset": "three_lane_low_adhesion_v1",
+        "initial_lane": "center",
+        "initial_speed_mps": 10.0,
+        "obstacle_position": "d=50.0|y=0.0",
+        "peak_scale": 0.6,
+        "physical_group": "three_lane|center|d=50.0|y=0.0|v=10"
+      },
+      "seeds": [
+        0
+      ]
+    },
+    {
+      "admitted_expert_maneuvers": [
+        "pass_left",
+        "safe_stop"
+      ],
+      "case_id": "val_case_09",
+      "config": "11_flow_planner_dyn_sft/config/cases/val_case_09.yaml",
+      "config_sha256": "afd0f3bfc50b6342ebee3e6c39fa256f21fb43ad36511c40c4f95a50c6397ffd",
+      "diagnostic_extra_seeds": false,
+      "episode_id": "episode_acc6e392d729a7e0",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/dataset/episodes/episode_acc6e392d729a7e0/episode.json",
+      "metadata": {
+        "dataset": "three_lane_scale_v1",
+        "initial_lane": "right",
+        "initial_speed_mps": 15.0,
+        "obstacle_position": "d=60.0|y=0.0",
+        "peak_scale": 0.7,
+        "physical_group": "three_lane|right|d=60.0|y=0.0|v=15"
+      },
+      "seeds": [
+        0
+      ]
+    },
+    {
+      "admitted_expert_maneuvers": [
+        "pass_right",
+        "safe_stop"
+      ],
+      "case_id": "val_case_10",
+      "config": "11_flow_planner_dyn_sft/config/cases/val_case_10.yaml",
+      "config_sha256": "e30407358aab9ee1959d02e39f55b4834571b23ccb4a26cbd3b10198d07bf4e3",
+      "diagnostic_extra_seeds": false,
+      "episode_id": "episode_112dca642bea05e1",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/dataset/episodes/episode_112dca642bea05e1/episode.json",
+      "metadata": {
+        "dataset": "three_lane_scale_v1",
+        "initial_lane": "left",
+        "initial_speed_mps": 15.0,
+        "obstacle_position": "d=60.0|y=0.0",
+        "peak_scale": 0.85,
+        "physical_group": "three_lane|left|d=60.0|y=0.0|v=15"
+      },
+      "seeds": [
+        0
+      ]
+    },
+    {
+      "admitted_expert_maneuvers": [
+        "pass_left"
+      ],
+      "case_id": "val_case_11",
+      "config": "11_flow_planner_dyn_sft/config/cases/val_case_11.yaml",
+      "config_sha256": "29753b9cdeaebf534f631ef3c08aaa9eb27cea99b13ad7aeeb970dee031a6b52",
+      "diagnostic_extra_seeds": false,
+      "episode_id": "episode_0f681a593a62e883",
+      "episode_path": "/home/ljt23/research_ca/07_expert_data_collection/outputs/three_lane_scale_v1/dataset/episodes/episode_0f681a593a62e883/episode.json",
+      "metadata": {
+        "dataset": "three_lane_scale_v1",
+        "initial_lane": "right",
+        "initial_speed_mps": 10.0,
+        "obstacle_position": "d=60.0|y=0.0",
+        "peak_scale": 1.0,
+        "physical_group": "three_lane|right|d=60.0|y=0.0|v=10"
+      },
+      "seeds": [
+        0
+      ]
+    }
+  ],
+  "protocol_path": "09_sft_closed_loop_audit/config/protocol.json",
+  "protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8",
+  "rollouts_per_arm": 20,
+  "split_name": "validation",
+  "split_source": "11_flow_planner_dyn_sft/manifests/group_split_seed3402.json",
+  "version": "stage11_leakfree_val_cohort_v1"
+}

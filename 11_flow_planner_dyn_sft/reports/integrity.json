@@ -1,0 +1,8 @@
+{
+  "dataset_baseline_sha256": "df72c77c72bf2ed8ac78426e7349672a35a0c4329b47aa8f6f31ac7b9660c529",
+  "frozen_expert_selection_passed": true,
+  "official_checkpoint_sha256": "9231b4c02968c9e42dd2881ad3e7dd4bd362796f7b2c0158e0458c4ab3bde88e",
+  "official_model_config_sha256": "2914c4f174e7fba8baf9ee7d42300c640a285f9d6fa13d36b78f0a3cbb9a03fe",
+  "stage08_accepted_manifest_sha256": "b033e8e6c90b94d13bbf8247f8bf4fcfe06539bb1d5b4c4166959dba5d361401",
+  "stage09_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8"
+}

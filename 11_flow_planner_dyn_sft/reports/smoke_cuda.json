@@ -1,0 +1,9 @@
+{
+  "device": "NVIDIA GeForce RTX 4090",
+  "pretrained_tensors": 338,
+  "initial_loss": 0.283979207277298,
+  "final_loss": 0.05612897127866745,
+  "max_abs_vx_output_diff": 0.41901588439941406,
+  "max_abs_scale_output_diff": 0.3231525421142578,
+  "passed": true
+}

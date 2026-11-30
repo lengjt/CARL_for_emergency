@@ -1,0 +1,187 @@
+{
+  "excluded_solution_ids": [
+    "solution_08c7607991e701d2",
+    "solution_4c90a804ef936e17",
+    "solution_5c70499fe15dec14",
+    "solution_6d3465fb45fa168d",
+    "solution_6d3d95cab17fad8e",
+    "solution_75e822d8c44385e0",
+    "solution_a6b416eba4cf71c9",
+    "solution_ab713fcd7b0fdab7",
+    "solution_b418f8cb97d172b3",
+    "solution_b90430a9d220b798",
+    "solution_c08dac46f7a065c1",
+    "solution_c477cad2a914c3c7",
+    "solution_c7823153a7e4749b",
+    "solution_c94eadc19753efcd"
+  ],
+  "excluded_training_sample_count": 14,
+  "flagged_rollouts": [
+    {
+      "episode_id": "episode_9415520cebcd7b9b",
+      "excluded_details": [
+        {
+          "query_timestamp_us": 1623267528401437.0,
+          "solution_id": "solution_6d3465fb45fa168d",
+          "vx_mps": 10.324103055559759,
+          "vy_mps": -3.7420386367900917,
+          "yaw_rate_radps": 0.9549885577774903
+        },
+        {
+          "query_timestamp_us": 1623267533100624.0,
+          "solution_id": "solution_c08dac46f7a065c1",
+          "vx_mps": 0.5120889414631041,
+          "vy_mps": 0.8577228565003053,
+          "yaw_rate_radps": 0.20464304170431724
+        },
+        {
+          "query_timestamp_us": 1623267533500810.0,
+          "solution_id": "solution_b418f8cb97d172b3",
+          "vx_mps": 1.1565679453145488,
+          "vy_mps": 0.41830744668776415,
+          "yaw_rate_radps": -0.008329268185298274
+        }
+      ],
+      "excluded_tail_samples": 3,
+      "first_spin_rel_time_s": 9.000691999999999,
+      "initial_speed_mps": 10.0,
+      "maneuver_type": "pass_left",
+      "max_exec_abs_vy_mps": 12.256406496033815,
+      "max_exec_abs_yaw_rate_radps": 1.6423547338275726,
+      "peak_scale": 0.3,
+      "retained_pre_spin_samples": 16,
+      "rollout_id": "rollout_7e983ed7e0e0714f",
+      "total_accepted_in_rollout": 19
+    },
+    {
+      "episode_id": "episode_85f507165a310ad0",
+      "excluded_details": [
+        {
+          "query_timestamp_us": 1623267528801273.0,
+          "solution_id": "solution_6d3d95cab17fad8e",
+          "vx_mps": 10.202406042564366,
+          "vy_mps": -4.725479565229426,
+          "yaw_rate_radps": 1.0894392327833158
+        },
+        {
+          "query_timestamp_us": 1623267533400761.0,
+          "solution_id": "solution_c7823153a7e4749b",
+          "vx_mps": 0.5082419912073319,
+          "vy_mps": 0.872097287534423,
+          "yaw_rate_radps": 0.21139155327704734
+        },
+        {
+          "query_timestamp_us": 1623267533800987.0,
+          "solution_id": "solution_5c70499fe15dec14",
+          "vx_mps": 1.1620049833081774,
+          "vy_mps": 0.4407737525972039,
+          "yaw_rate_radps": -0.02009625739856023
+        }
+      ],
+      "excluded_tail_samples": 3,
+      "first_spin_rel_time_s": 9.300685999999999,
+      "initial_speed_mps": 8.0,
+      "maneuver_type": "pass_left",
+      "max_exec_abs_vy_mps": 12.2641983854461,
+      "max_exec_abs_yaw_rate_radps": 1.6418076274666642,
+      "peak_scale": 0.3,
+      "retained_pre_spin_samples": 16,
+      "rollout_id": "rollout_923a9138adc87992",
+      "total_accepted_in_rollout": 19
+    },
+    {
+      "episode_id": "episode_2499f4c9c9c03bf0",
+      "excluded_details": [
+        {
+          "query_timestamp_us": 1623267528001399.0,
+          "solution_id": "solution_c477cad2a914c3c7",
+          "vx_mps": 10.172543333639595,
+          "vy_mps": -4.973062152122035,
+          "yaw_rate_radps": 1.117255771744241
+        },
+        {
+          "query_timestamp_us": 1623267532600452.0,
+          "solution_id": "solution_ab713fcd7b0fdab7",
+          "vx_mps": 0.5416583060075889,
+          "vy_mps": 0.8537531828177103,
+          "yaw_rate_radps": 0.20123415657825047
+        },
+        {
+          "query_timestamp_us": 1623267533100624.0,
+          "solution_id": "solution_a6b416eba4cf71c9",
+          "vx_mps": 1.3348954404613813,
+          "vy_mps": 0.2860908821672492,
+          "yaw_rate_radps": 0.039774965676670944
+        }
+      ],
+      "excluded_tail_samples": 3,
+      "first_spin_rel_time_s": 8.500425,
+      "initial_speed_mps": 15.0,
+      "maneuver_type": "pass_left",
+      "max_exec_abs_vy_mps": 12.284020615312357,
+      "max_exec_abs_yaw_rate_radps": 1.6414912742021255,
+      "peak_scale": 0.3,
+      "retained_pre_spin_samples": 14,
+      "rollout_id": "rollout_e5044ae34c04d9fa",
+      "total_accepted_in_rollout": 17
+    },
+    {
+      "episode_id": "episode_c8a7cba9e7768d37",
+      "excluded_details": [
+        {
+          "query_timestamp_us": 1623267528201467.0,
+          "solution_id": "solution_08c7607991e701d2",
+          "vx_mps": 10.314855648984834,
+          "vy_mps": -4.283702282939136,
+          "yaw_rate_radps": 1.0300980882492923
+        },
+        {
+          "query_timestamp_us": 1623267532800465.0,
+          "solution_id": "solution_b90430a9d220b798",
+          "vx_mps": 0.473113313362357,
+          "vy_mps": 0.9607372492968493,
+          "yaw_rate_radps": 0.24829346613376643
+        },
+        {
+          "query_timestamp_us": 1623267533300720.0,
+          "solution_id": "solution_4c90a804ef936e17",
+          "vx_mps": 1.284270194453447,
+          "vy_mps": 0.3903996153775055,
+          "yaw_rate_radps": -0.002983032466663427
+        },
+        {
+          "query_timestamp_us": 1623267533800987.0,
+          "solution_id": "solution_c94eadc19753efcd",
+          "vx_mps": 2.0542717809429827,
+          "vy_mps": 0.0005495957833827059,
+          "yaw_rate_radps": 0.1875257858637055
+        },
+        {
+          "query_timestamp_us": 1623267533901035.0,
+          "solution_id": "solution_75e822d8c44385e0",
+          "vx_mps": 2.2083921728385403,
+          "vy_mps": -0.03809377214730181,
+          "yaw_rate_radps": 0.21219342127566912
+        }
+      ],
+      "excluded_tail_samples": 5,
+      "first_spin_rel_time_s": 8.700546,
+      "initial_speed_mps": 12.5,
+      "maneuver_type": "pass_left",
+      "max_exec_abs_vy_mps": 12.291568050364535,
+      "max_exec_abs_yaw_rate_radps": 1.6383996937275322,
+      "peak_scale": 0.3,
+      "retained_pre_spin_samples": 15,
+      "rollout_id": "rollout_fcfb16cccf08b9a5",
+      "total_accepted_in_rollout": 20
+    }
+  ],
+  "flagged_spinout_rollout_count": 4,
+  "retained_sample_count": 16233,
+  "thresholds": {
+    "max_abs_vy_mps": 1.0,
+    "max_abs_yaw_rate_radps": 0.6
+  },
+  "total_accepted_samples": 16247,
+  "total_admitted_rollouts": 941
+}

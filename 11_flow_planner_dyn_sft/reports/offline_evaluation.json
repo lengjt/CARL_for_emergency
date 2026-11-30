@@ -1,0 +1,506 @@
+{
+  "m0_nodyn": {
+    "test": {
+      "by_peak_scale": {
+        "0.3": {
+          "first_segment_speed_mae_mps": 1.7775082049993522,
+          "minADE_m": 2.0864915168423694,
+          "minFDE_m": 4.063263306380466,
+          "queries": 237
+        },
+        "0.4": {
+          "first_segment_speed_mae_mps": 1.6584300409192625,
+          "minADE_m": 1.8467418026341045,
+          "minFDE_m": 3.3258920317083813,
+          "queries": 345
+        },
+        "0.5": {
+          "first_segment_speed_mae_mps": 1.6633826738512012,
+          "minADE_m": 1.9726756093682538,
+          "minFDE_m": 3.692485435495914,
+          "queries": 355
+        },
+        "0.6": {
+          "first_segment_speed_mae_mps": 1.671818542611468,
+          "minADE_m": 1.7863622288025178,
+          "minFDE_m": 3.1258688501471266,
+          "queries": 364
+        },
+        "0.7": {
+          "first_segment_speed_mae_mps": 1.5834019230557728,
+          "minADE_m": 1.7641957888855433,
+          "minFDE_m": 3.23602648356877,
+          "queries": 462
+        },
+        "0.85": {
+          "first_segment_speed_mae_mps": 1.5868097473772205,
+          "minADE_m": 1.6541435398845648,
+          "minFDE_m": 2.9672774214335544,
+          "queries": 490
+        },
+        "1": {
+          "first_segment_speed_mae_mps": 1.6047489910852164,
+          "minADE_m": 1.741299219080247,
+          "minFDE_m": 3.201196072705443,
+          "queries": 512
+        }
+      },
+      "cand0_first_segment_speed_mae_mps": 1.6347364427814863,
+      "checkpoint": "/home/ljt23/research_ca/11_flow_planner_dyn_sft/runs/m0_nodyn/checkpoints/ema.pth",
+      "conditioning_mode": "none",
+      "diversity_ade_m": 2.921941814888235,
+      "first_segment_speed_mae_mps": 1.6358663853641875,
+      "fm_loss": {
+        "consistency_loss": 0.0001249287426855659,
+        "ego_planning_loss": 0.02881696560945811,
+        "total_loss": 0.02887942979586133
+      },
+      "minADE_m": 1.8080629631782634,
+      "minFDE_m": 3.3081726245000236,
+      "num_candidates": 8,
+      "num_queries": 2765,
+      "num_samples": 2838,
+      "split": "test"
+    },
+    "validation": {
+      "by_peak_scale": {
+        "0.3": {
+          "first_segment_speed_mae_mps": 1.64557471801663,
+          "minADE_m": 1.5283623972787843,
+          "minFDE_m": 2.598527533318085,
+          "queries": 171
+        },
+        "0.4": {
+          "first_segment_speed_mae_mps": 1.5802558371394972,
+          "minADE_m": 1.6056942531585296,
+          "minFDE_m": 2.827444399245999,
+          "queries": 301
+        },
+        "0.5": {
+          "first_segment_speed_mae_mps": 1.5168458066640362,
+          "minADE_m": 1.4546637604073172,
+          "minFDE_m": 2.3994322816631004,
+          "queries": 310
+        },
+        "0.6": {
+          "first_segment_speed_mae_mps": 1.5761221087397859,
+          "minADE_m": 1.3216951243317545,
+          "minFDE_m": 2.372653670234088,
+          "queries": 313
+        },
+        "0.7": {
+          "first_segment_speed_mae_mps": 1.4923652481808458,
+          "minADE_m": 1.6019115660099252,
+          "minFDE_m": 2.874434908902052,
+          "queries": 372
+        },
+        "0.85": {
+          "first_segment_speed_mae_mps": 1.5562423115936659,
+          "minADE_m": 1.5155593651116535,
+          "minFDE_m": 2.708124036304853,
+          "queries": 372
+        },
+        "1": {
+          "first_segment_speed_mae_mps": 1.499580622269799,
+          "minADE_m": 1.4169952829017016,
+          "minFDE_m": 2.4352664785277796,
+          "queries": 379
+        }
+      },
+      "cand0_first_segment_speed_mae_mps": 1.5265794647933129,
+      "checkpoint": "/home/ljt23/research_ca/11_flow_planner_dyn_sft/runs/m0_nodyn/checkpoints/ema.pth",
+      "conditioning_mode": "none",
+      "diversity_ade_m": 2.7027977419273075,
+      "first_segment_speed_mae_mps": 1.5432920522712392,
+      "fm_loss": {
+        "consistency_loss": 0.00013012620189333042,
+        "ego_planning_loss": 0.026410387485919246,
+        "total_loss": 0.026475450466129986
+      },
+      "minADE_m": 1.4905503509352882,
+      "minFDE_m": 2.60665081219489,
+      "num_candidates": 8,
+      "num_queries": 2218,
+      "num_samples": 2265,
+      "split": "validation"
+    }
+  },
+  "m1_ego": {
+    "test": {
+      "by_peak_scale": {
+        "0.3": {
+          "first_segment_speed_mae_mps": 1.0837951599294122,
+          "minADE_m": 0.9727778836990459,
+          "minFDE_m": 1.6747260328602314,
+          "queries": 237
+        },
+        "0.4": {
+          "first_segment_speed_mae_mps": 1.138515761192294,
+          "minADE_m": 0.8838183863007504,
+          "minFDE_m": 1.2937009223723326,
+          "queries": 345
+        },
+        "0.5": {
+          "first_segment_speed_mae_mps": 1.1168405035012205,
+          "minADE_m": 0.8095972024114199,
+          "minFDE_m": 1.2433102588470972,
+          "queries": 355
+        },
+        "0.6": {
+          "first_segment_speed_mae_mps": 1.1142547110116088,
+          "minADE_m": 0.7856495657444491,
+          "minFDE_m": 1.070415574402272,
+          "queries": 364
+        },
+        "0.7": {
+          "first_segment_speed_mae_mps": 1.121126043461102,
+          "minADE_m": 0.7551990178175819,
+          "minFDE_m": 1.0687582758497205,
+          "queries": 462
+        },
+        "0.85": {
+          "first_segment_speed_mae_mps": 1.0779492314372743,
+          "minADE_m": 0.7234223332028,
+          "minFDE_m": 0.9749344086683146,
+          "queries": 490
+        },
+        "1": {
+          "first_segment_speed_mae_mps": 1.1029161522747017,
+          "minADE_m": 0.7405601327991462,
+          "minFDE_m": 0.9971675626948127,
+          "queries": 512
+        }
+      },
+      "cand0_first_segment_speed_mae_mps": 1.1051660610581824,
+      "checkpoint": "/home/ljt23/research_ca/11_flow_planner_dyn_sft/runs/m1_ego/checkpoints/ema.pth",
+      "conditioning_mode": "ego",
+      "diversity_ade_m": 1.8795043253971375,
+      "first_segment_speed_mae_mps": 1.107617688793386,
+      "fm_loss": {
+        "consistency_loss": 0.00013078735041203353,
+        "ego_planning_loss": 0.014434567313323649,
+        "total_loss": 0.01449996101787449
+      },
+      "minADE_m": 0.792547858224855,
+      "minFDE_m": 1.1415107684518138,
+      "num_candidates": 8,
+      "num_queries": 2765,
+      "num_samples": 2838,
+      "split": "test"
+    },
+    "validation": {
+      "by_peak_scale": {
+        "0.3": {
+          "first_segment_speed_mae_mps": 1.1268569042808132,
+          "minADE_m": 0.9734082063387709,
+          "minFDE_m": 1.641914435575188,
+          "queries": 171
+        },
+        "0.4": {
+          "first_segment_speed_mae_mps": 1.135618012806902,
+          "minADE_m": 0.7041932318322485,
+          "minFDE_m": 0.9503429367414296,
+          "queries": 301
+        },
+        "0.5": {
+          "first_segment_speed_mae_mps": 1.096743451106933,
+          "minADE_m": 0.6582019503558836,
+          "minFDE_m": 0.9096354977423025,
+          "queries": 310
+        },
+        "0.6": {
+          "first_segment_speed_mae_mps": 1.171162211761688,
+          "minADE_m": 0.7229876913987219,
+          "minFDE_m": 1.0662646040725061,
+          "queries": 313
+        },
+        "0.7": {
+          "first_segment_speed_mae_mps": 1.0904195791771334,
+          "minADE_m": 0.6625319009907144,
+          "minFDE_m": 0.8531076922431908,
+          "queries": 372
+        },
+        "0.85": {
+          "first_segment_speed_mae_mps": 1.1084474118486527,
+          "minADE_m": 0.8323618478231853,
+          "minFDE_m": 1.3519959915879993,
+          "queries": 372
+        },
+        "1": {
+          "first_segment_speed_mae_mps": 1.0998134365339707,
+          "minADE_m": 0.6914015857596196,
+          "minFDE_m": 0.9975155548617676,
+          "queries": 379
+        }
+      },
+      "cand0_first_segment_speed_mae_mps": 1.1116012585818822,
+      "checkpoint": "/home/ljt23/research_ca/11_flow_planner_dyn_sft/runs/m1_ego/checkpoints/ema.pth",
+      "conditioning_mode": "ego",
+      "diversity_ade_m": 1.8253004194528697,
+      "first_segment_speed_mae_mps": 1.1162694354010014,
+      "fm_loss": {
+        "consistency_loss": 0.00014069107970904877,
+        "ego_planning_loss": 0.012423950163997036,
+        "total_loss": 0.012494295821823261
+      },
+      "minADE_m": 0.7334961197679112,
+      "minFDE_m": 1.0734469718192734,
+      "num_candidates": 8,
+      "num_queries": 2218,
+      "num_samples": 2265,
+      "split": "validation"
+    }
+  },
+  "m2_fulldyn": {
+    "test": {
+      "by_peak_scale": {
+        "0.3": {
+          "first_segment_speed_mae_mps": 1.0500948147431708,
+          "minADE_m": 0.88818687959751,
+          "minFDE_m": 1.4318507712939557,
+          "queries": 237
+        },
+        "0.4": {
+          "first_segment_speed_mae_mps": 1.0491777765578119,
+          "minADE_m": 0.8391411574422449,
+          "minFDE_m": 1.17512288528395,
+          "queries": 345
+        },
+        "0.5": {
+          "first_segment_speed_mae_mps": 1.0397781009405431,
+          "minADE_m": 0.777136402891975,
+          "minFDE_m": 1.1623548006455244,
+          "queries": 355
+        },
+        "0.6": {
+          "first_segment_speed_mae_mps": 1.051122749408523,
+          "minADE_m": 0.7807986271659751,
+          "minFDE_m": 1.0630353399383539,
+          "queries": 364
+        },
+        "0.7": {
+          "first_segment_speed_mae_mps": 1.0658967685905887,
+          "minADE_m": 0.7532650625163858,
+          "minFDE_m": 1.0716500261363078,
+          "queries": 462
+        },
+        "0.85": {
+          "first_segment_speed_mae_mps": 1.0457213828150107,
+          "minADE_m": 0.7223088859523438,
+          "minFDE_m": 0.9978698728435046,
+          "queries": 490
+        },
+        "1": {
+          "first_segment_speed_mae_mps": 1.0864319137763232,
+          "minADE_m": 0.7816710083206999,
+          "minFDE_m": 1.112768257222342,
+          "queries": 512
+        }
+      },
+      "cand0_first_segment_speed_mae_mps": 1.0497424292521278,
+      "checkpoint": "/home/ljt23/research_ca/11_flow_planner_dyn_sft/runs/m2_fulldyn/checkpoints/ema.pth",
+      "conditioning_mode": "full_dyn",
+      "diversity_ade_m": 1.8516125907626333,
+      "first_segment_speed_mae_mps": 1.0573850398361144,
+      "fm_loss": {
+        "consistency_loss": 0.000132061090637681,
+        "ego_planning_loss": 0.014385284715508642,
+        "total_loss": 0.01445131522089432
+      },
+      "minADE_m": 0.7820084927148888,
+      "minFDE_m": 1.1204856215741348,
+      "num_candidates": 8,
+      "num_queries": 2765,
+      "num_samples": 2838,
+      "split": "test"
+    },
+    "validation": {
+      "by_peak_scale": {
+        "0.3": {
+          "first_segment_speed_mae_mps": 1.0816891860892202,
+          "minADE_m": 0.9231142525000182,
+          "minFDE_m": 1.4632438901506843,
+          "queries": 171
+        },
+        "0.4": {
+          "first_segment_speed_mae_mps": 1.0326751053729326,
+          "minADE_m": 0.746440858317174,
+          "minFDE_m": 1.065529598328486,
+          "queries": 301
+        },
+        "0.5": {
+          "first_segment_speed_mae_mps": 0.9977102921855066,
+          "minADE_m": 0.650588718285003,
+          "minFDE_m": 0.8894517725633998,
+          "queries": 310
+        },
+        "0.6": {
+          "first_segment_speed_mae_mps": 1.0784100948240811,
+          "minADE_m": 0.7103881929724362,
+          "minFDE_m": 1.0380116584204946,
+          "queries": 313
+        },
+        "0.7": {
+          "first_segment_speed_mae_mps": 1.023898578699558,
+          "minADE_m": 0.7028848194487153,
+          "minFDE_m": 0.9767819389760974,
+          "queries": 372
+        },
+        "0.85": {
+          "first_segment_speed_mae_mps": 1.0579405448609782,
+          "minADE_m": 0.8360166003506991,
+          "minFDE_m": 1.3409742052211195,
+          "queries": 372
+        },
+        "1": {
+          "first_segment_speed_mae_mps": 1.0476180168758282,
+          "minADE_m": 0.6873818623752267,
+          "minFDE_m": 1.006363190518874,
+          "queries": 379
+        }
+      },
+      "cand0_first_segment_speed_mae_mps": 1.0380853584911287,
+      "checkpoint": "/home/ljt23/research_ca/11_flow_planner_dyn_sft/runs/m2_fulldyn/checkpoints/ema.pth",
+      "conditioning_mode": "full_dyn",
+      "diversity_ade_m": 1.8201750395458436,
+      "first_segment_speed_mae_mps": 1.0433399414591578,
+      "fm_loss": {
+        "consistency_loss": 0.000143222863529963,
+        "ego_planning_loss": 0.012527780724837389,
+        "total_loss": 0.012599392169284702
+      },
+      "minADE_m": 0.739203920922132,
+      "minFDE_m": 1.0889015995225104,
+      "num_candidates": 8,
+      "num_queries": 2218,
+      "num_samples": 2265,
+      "split": "validation"
+    }
+  },
+  "official": {
+    "test": {
+      "by_peak_scale": {
+        "0.3": {
+          "first_segment_speed_mae_mps": 4.376224014829483,
+          "minADE_m": 21.131432398587844,
+          "minFDE_m": 40.022132705787065,
+          "queries": 237
+        },
+        "0.4": {
+          "first_segment_speed_mae_mps": 4.468419964935468,
+          "minADE_m": 19.00093460653139,
+          "minFDE_m": 35.1155090086702,
+          "queries": 345
+        },
+        "0.5": {
+          "first_segment_speed_mae_mps": 4.397766112945449,
+          "minADE_m": 18.78750377423327,
+          "minFDE_m": 34.63371929857932,
+          "queries": 355
+        },
+        "0.6": {
+          "first_segment_speed_mae_mps": 4.393087185346163,
+          "minADE_m": 19.028888326752316,
+          "minFDE_m": 34.93445828745326,
+          "queries": 364
+        },
+        "0.7": {
+          "first_segment_speed_mae_mps": 4.133995428874895,
+          "minADE_m": 17.984776035015717,
+          "minFDE_m": 33.38001261761178,
+          "queries": 462
+        },
+        "0.85": {
+          "first_segment_speed_mae_mps": 4.023452151551538,
+          "minADE_m": 17.14308880640536,
+          "minFDE_m": 31.839662061844553,
+          "queries": 490
+        },
+        "1": {
+          "first_segment_speed_mae_mps": 4.039173098164611,
+          "minADE_m": 17.40384743839968,
+          "minFDE_m": 32.23746330069844,
+          "queries": 512
+        }
+      },
+      "cand0_first_segment_speed_mae_mps": 4.262110865474502,
+      "checkpoint": "/home/ljt23/research_ca/11_flow_planner_dyn_sft/runs/official_wrapped/ema.pth",
+      "conditioning_mode": "none",
+      "diversity_ade_m": 3.090311659792367,
+      "first_segment_speed_mae_mps": 4.227310941641844,
+      "fm_loss": {
+        "consistency_loss": 0.00031198276295003413,
+        "ego_planning_loss": 0.5072969677920406,
+        "total_loss": 0.5074529591120827
+      },
+      "minADE_m": 18.365063667372812,
+      "minFDE_m": 34.04694057015894,
+      "num_candidates": 8,
+      "num_queries": 2765,
+      "num_samples": 2838,
+      "split": "test"
+    },
+    "validation": {
+      "by_peak_scale": {
+        "0.3": {
+          "first_segment_speed_mae_mps": 4.234691442104808,
+          "minADE_m": 20.907308678529414,
+          "minFDE_m": 39.75669652729007,
+          "queries": 171
+        },
+        "0.4": {
+          "first_segment_speed_mae_mps": 4.571219889824572,
+          "minADE_m": 19.678638453697445,
+          "minFDE_m": 36.45032868016994,
+          "queries": 301
+        },
+        "0.5": {
+          "first_segment_speed_mae_mps": 4.492033641953622,
+          "minADE_m": 19.15311924449859,
+          "minFDE_m": 35.3709772687886,
+          "queries": 310
+        },
+        "0.6": {
+          "first_segment_speed_mae_mps": 4.640878884937055,
+          "minADE_m": 19.89150976463438,
+          "minFDE_m": 36.92970061316467,
+          "queries": 313
+        },
+        "0.7": {
+          "first_segment_speed_mae_mps": 4.2724918074184846,
+          "minADE_m": 18.683217461391163,
+          "minFDE_m": 34.52284114255059,
+          "queries": 372
+        },
+        "0.85": {
+          "first_segment_speed_mae_mps": 4.273498225276188,
+          "minADE_m": 18.439012220469856,
+          "minFDE_m": 34.04663546317287,
+          "queries": 372
+        },
+        "1": {
+          "first_segment_speed_mae_mps": 4.293945071879667,
+          "minADE_m": 18.373044798273526,
+          "minFDE_m": 33.85063224629865,
+          "queries": 379
+        }
+      },
+      "cand0_first_segment_speed_mae_mps": 4.426858628082204,
+      "checkpoint": "/home/ljt23/research_ca/11_flow_planner_dyn_sft/runs/official_wrapped/ema.pth",
+      "conditioning_mode": "none",
+      "diversity_ade_m": 3.210188728418769,
+      "first_segment_speed_mae_mps": 4.396622370528788,
+      "fm_loss": {
+        "consistency_loss": 0.0003309867778206018,
+        "ego_planning_loss": 0.555266928975419,
+        "total_loss": 0.5554324194295517
+      },
+      "minADE_m": 19.132003111323062,
+      "minFDE_m": 35.45138782814205,
+      "num_candidates": 8,
+      "num_queries": 2218,
+      "num_samples": 2265,
+      "split": "validation"
+    }
+  }
+}

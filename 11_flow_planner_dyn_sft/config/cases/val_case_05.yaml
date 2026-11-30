@@ -1,0 +1,60 @@
+project:
+  flow_planner_root: /home/ljt23/research_ca/01_flow_planner
+  upstream_run_config: /home/ljt23/research_ca/01_flow_planner/artifacts/nuplan/exp/simulation/closed_loop_nonreactive_agents/flow_planner_mini/2026-10-13_21-31-26/code/hydra/config.yaml
+  inference_config: /home/ljt23/research_ca/01_flow_planner/artifacts/nuplan/inference_config.yaml
+  checkpoint: /home/ljt23/research_ca/01_flow_planner/checkpoints/model.pth
+  data_root: /home/ljt23/research_ca/01_flow_planner/data
+  maps_root: /home/ljt23/research_ca/01_flow_planner/data/maps
+  results_dir: /home/ljt23/research_ca/11_flow_planner_dyn_sft/runs/UNUSED
+scenario:
+  token: 7cb415c2eabd5885
+  database: /home/ljt23/research_ca/01_flow_planner/data/nuplan-v1.1/splits/mini/2021.06.09.14.58.55_veh-35_01894_02311.db
+  expected_map: us-nv-las-vegas-strip
+  expected_type: high_magnitude_speed
+  simulation_history_seconds: 2.0
+  remove_invalid_goals: true
+planner:
+  seed: 0
+  cfg_weight: 1.0
+  sample_steps: 4
+  future_horizon_seconds: 8.0
+  future_poses: 80
+  past_horizon_seconds: 2.0
+  past_poses: 20
+  device: cuda
+simulation:
+  dt_seconds: 0.1
+  duration_seconds: 14.900338
+  traffic_mode: injected_obstacle_only
+  tracker: official_nuplan_lqr
+  motion_model: open_car_dynamics_double_track_mf52
+  ocd_physics_step_seconds: 0.001
+  ocd_internal_peak_scale: 0.4
+road:
+  same_direction_lane_ids:
+  - '67633'
+  - '67738'
+  - '67817'
+  pass_margin_after_obstacle_m: 10.0
+obstacle:
+  enabled_variant: obstacle
+  category: VEHICLE
+  representation: dynamic_agent
+  placement: global
+  center_x_m: 664479.3990117942
+  center_y_m: 3996553.5183107792
+  heading_rad: 1.5930775451117343
+  velocity_x_mps: 0.0
+  velocity_y_mps: 0.0
+  length_m: 4.8
+  width_m: 2.0
+  height_m: 1.5
+  token: three-lane-scale-left-40-+0
+  display_name: stopped vehicle
+ego_override:
+  lane_id: '67738'
+  lane_role: left
+  rear_axle_x_m: 664480.2901867849
+  rear_axle_y_m: 3996513.5282394225
+  heading_rad: 1.5930775451117343
+  speed_mps: 10.0
