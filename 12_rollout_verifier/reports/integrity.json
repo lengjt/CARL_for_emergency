@@ -1,0 +1,14 @@
+{
+  "all_prior_stages_unmodified": true,
+  "dataset_baseline_sha256": "df72c77c72bf2ed8ac78426e7349672a35a0c4329b47aa8f6f31ac7b9660c529",
+  "frozen_expert_selection_passed": true,
+  "official_checkpoint_sha256": "9231b4c02968c9e42dd2881ad3e7dd4bd362796f7b2c0158e0458c4ab3bde88e",
+  "official_model_config_sha256": "2914c4f174e7fba8baf9ee7d42300c640a285f9d6fa13d36b78f0a3cbb9a03fe",
+  "stage08_accepted_manifest_sha256": "b033e8e6c90b94d13bbf8247f8bf4fcfe06539bb1d5b4c4166959dba5d361401",
+  "stage09_protocol_sha256": "c8bc9dbc95fb4cbf398cef1857d53235e13c0a19fb6983fd23a3d6e9fed145a8",
+  "stage11_closed_loop_results_sha256": "cdd5329ab7fb12a83e0caa28ea538ce60b1dbb8e7841b0abda37dbe217504940",
+  "stage11_cohort_manifest_sha256": "a5a16a3b60e91f96b9f2f7c6d0b1a8f5d60d850d9d3a4cee5073ee33cfc84a55",
+  "stage11_m0_ema_sha256": "38d0bfd92772ef156bcb035176254234ccf23c485db8fecdb7df31cc31b952a8",
+  "stage11_m1_ema_sha256": "d6a67657b94d0d4c840fb5a33285311184ce727b13b5edbc1bd40f28cf5e163f",
+  "stage11_m2_ema_sha256": "e436124a159344331b9ad58808563181097657079e8ba46f3b3fc4b3f1734c9b"
+}

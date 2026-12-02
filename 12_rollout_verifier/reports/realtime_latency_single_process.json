@@ -1,0 +1,47 @@
+{
+  "case_id": "val_case_11",
+  "model": "m2_fulldyn_rollout_k8",
+  "num_candidates": 8,
+  "steady_frames_evaluated": 147,
+  "completion": "completed_pass",
+  "final_speed_mps": 14.291951797079928,
+  "collision": false,
+  "corridor_departure": false,
+  "adapter_cached_map": {
+    "mean_ms": 11.264183213237395,
+    "p50_ms": 11.0603803768754,
+    "p95_ms": 12.714353157207368,
+    "p99_ms": 17.237253226339803,
+    "max_ms": 18.44967622309923
+  },
+  "network_ode_4step_k8": {
+    "mean_ms": 44.67483885827012,
+    "p50_ms": 44.52513996511698,
+    "p95_ms": 45.15921073034406,
+    "p99_ms": 47.226605731993914,
+    "max_ms": 52.18775104731321
+  },
+  "rollout_physics_7s_k8": {
+    "mean_ms": 2.7925326127787025,
+    "p50_ms": 2.7829259634017944,
+    "p95_ms": 2.866401942446828,
+    "p99_ms": 2.91317624039948,
+    "max_ms": 2.962708007544279
+  },
+  "selector_total_k8": {
+    "mean_ms": 25.454266022155885,
+    "p50_ms": 19.227453973144293,
+    "p95_ms": 38.834283873438835,
+    "p99_ms": 39.65929061174393,
+    "max_ms": 39.82565924525261
+  },
+  "end_to_end_planning_call": {
+    "mean_ms": 84.1203658322037,
+    "p50_ms": 80.43122012168169,
+    "p95_ms": 97.57029614411294,
+    "p99_ms": 98.68074527010322,
+    "max_ms": 103.10923215001822
+  },
+  "under_100ms_deadline_rate": 0.9931972789115646,
+  "under_80ms_deadline_rate": 0.4897959183673469
+}
